@@ -1,0 +1,8441 @@
+WEBVTT
+
+1
+00:00:00.020 --> 00:00:02.640
+Bem-vindo ao OSWork completo.
+
+2
+00:00:02.640 --> 00:00:04.020
+Eu sou Nei Maldaner.
+
+3
+00:00:04.020 --> 00:00:05.420
+Vamos percorrer os oito módulos,
+
+4
+00:00:05.420 --> 00:00:07.780
+com os quarenta e oito tópicos,
+
+5
+00:00:07.780 --> 00:00:09.000
+exemplos e exercícios.
+
+6
+00:00:09.000 --> 00:00:11.000
+O objetivo é organizar um sistema de
+
+7
+00:00:11.000 --> 00:00:12.960
+trabalho com inteligência artificial,
+
+8
+00:00:12.960 --> 00:00:16.060
+do primeiro pedido até a operação contínua.
+
+9
+00:00:16.060 --> 00:00:18.260
+Pause quando chegar aos exercícios e faça
+
+10
+00:00:18.260 --> 00:00:20.260
+os testes na sua pasta de treino.
+
+11
+00:00:20.260 --> 00:00:23.120
+Este vídeo acompanha a edição do
+
+12
+00:00:23.120 --> 00:00:25.289
+curso de setembro de dois mil e
+
+13
+00:00:25.289 --> 00:00:25.940
+vinte e seis;
+
+14
+00:00:25.940 --> 00:00:28.720
+nomes, acessos e preços podem mudar.
+
+15
+00:00:28.720 --> 00:00:29.700
+Módulo 1.
+
+16
+00:00:29.700 --> 00:00:32.140
+Modelos: escolha pela tarefa.
+
+17
+00:00:32.140 --> 00:00:34.440
+Nosso objetivo é Comparar modelos com uma
+
+18
+00:00:34.440 --> 00:00:37.160
+tarefa real e um critério de qualidade.
+
+19
+00:00:37.160 --> 00:00:39.680
+Ao final, vamos fazer o exercício:
+
+20
+00:00:39.680 --> 00:00:41.800
+Sua ficha de decisão.
+
+21
+00:00:41.820 --> 00:00:44.380
+IA como sistema de trabalho.
+
+22
+00:00:44.380 --> 00:00:46.860
+Quando este curso fala em IA,
+
+23
+00:00:46.860 --> 00:00:48.420
+fala em modelos de linguagem,
+
+24
+00:00:48.420 --> 00:00:49.680
+as LLMs.
+
+25
+00:00:49.680 --> 00:00:51.360
+Um modelo é um mecanismo treinado para
+
+26
+00:00:51.360 --> 00:00:53.260
+produzir texto a partir do que você
+
+27
+00:00:53.260 --> 00:00:54.360
+entrega.
+
+28
+00:00:54.360 --> 00:00:56.600
+Existem vários, com nomes,
+
+29
+00:00:56.600 --> 00:00:58.680
+tamanhos e custos diferentes,
+
+30
+00:00:58.680 --> 00:01:00.860
+e a primeira pergunta costuma ser qual
+
+31
+00:01:00.860 --> 00:01:01.900
+é o melhor.
+
+32
+00:01:01.900 --> 00:01:04.640
+Essa pergunta não tem resposta útil:
+
+33
+00:01:04.640 --> 00:01:06.360
+não existe melhor modelo,
+
+34
+00:01:06.360 --> 00:01:08.305
+existe o modelo adequado à tarefa,
+
+35
+00:01:08.305 --> 00:01:10.545
+ao prazo, ao custo e ao nível
+
+36
+00:01:10.545 --> 00:01:13.065
+de conferência que aquele trabalho exige.
+
+37
+00:01:13.065 --> 00:01:14.725
+Por isso o módulo compara modelos com
+
+38
+00:01:14.725 --> 00:01:15.705
+uma tarefa real,
+
+39
+00:01:15.705 --> 00:01:17.245
+e não com opinião.
+
+40
+00:01:17.245 --> 00:01:19.345
+Um modelo produz respostas;
+
+41
+00:01:19.485 --> 00:01:22.285
+um sistema organiza como essas respostas viram
+
+42
+00:01:22.285 --> 00:01:23.485
+trabalho.
+
+43
+00:01:24.145 --> 00:01:26.565
+O OSWork combina modelo,
+
+44
+00:01:26.565 --> 00:01:27.625
+interface,
+
+45
+00:01:27.625 --> 00:01:29.165
+arquivos, instruções,
+
+46
+00:01:29.345 --> 00:01:30.265
+ferramentas,
+
+47
+00:01:30.265 --> 00:01:32.245
+memória e automações.
+
+48
+00:01:32.245 --> 00:01:33.865
+Pense em uma pequena oficina:
+
+49
+00:01:33.865 --> 00:01:35.925
+a habilidade do profissional importa,
+
+50
+00:01:35.925 --> 00:01:37.245
+mas ferramentas,
+
+51
+00:01:37.345 --> 00:01:40.325
+materiais e critérios de qualidade também determinam
+
+52
+00:01:40.325 --> 00:01:41.405
+o resultado.
+
+53
+00:01:41.405 --> 00:01:43.685
+Não estamos instalando um novo sistema operacional
+
+54
+00:01:43.685 --> 00:01:44.985
+de computador:
+
+55
+00:01:44.985 --> 00:01:47.225
+usamos essa expressão como uma metáfora de
+
+56
+00:01:47.225 --> 00:01:48.425
+organização.
+
+57
+00:01:48.605 --> 00:01:49.885
+Por que isso importa?
+
+58
+00:01:49.885 --> 00:01:51.025
+Sem essa distinção,
+
+59
+00:01:51.025 --> 00:01:53.145
+toda falha vira tentativa de
+
+60
+00:01:53.145 --> 00:01:54.705
+escrever um prompt maior.
+
+61
+00:01:54.705 --> 00:01:56.145
+Às vezes falta apenas o arquivo de
+
+62
+00:01:56.145 --> 00:01:58.705
+entrada, uma permissão ou a forma de
+
+63
+00:01:58.705 --> 00:02:00.445
+conferir a saída.
+
+64
+00:02:00.505 --> 00:02:02.485
+Separar as peças permite corrigir o ponto
+
+65
+00:02:02.485 --> 00:02:03.485
+certo.
+
+66
+00:02:03.485 --> 00:02:05.065
+Pontos para lembrar:
+
+67
+00:02:05.745 --> 00:02:07.185
+Modelo raciocina;
+
+68
+00:02:07.305 --> 00:02:09.445
+interface recebe o objetivo;
+
+69
+00:02:09.485 --> 00:02:10.865
+arquivos dão evidência;
+
+70
+00:02:10.865 --> 00:02:12.345
+ferramentas executam;
+
+71
+00:02:12.345 --> 00:02:13.585
+você confere.
+
+72
+00:02:13.585 --> 00:02:15.165
+Vamos a um exemplo.
+
+73
+00:02:15.365 --> 00:02:17.591
+Uma coordenadora pede um plano de reunião.
+
+74
+00:02:17.591 --> 00:02:21.011
+Sem pauta, a IA imagina prioridades.
+
+75
+00:02:21.011 --> 00:02:22.671
+Com pauta e ata anterior,
+
+76
+00:02:22.671 --> 00:02:23.671
+ela consegue preparar
+
+77
+00:02:23.671 --> 00:02:25.451
+uma proposta verificável.
+
+78
+00:02:25.731 --> 00:02:27.391
+Agora é sua vez.
+
+79
+00:02:27.391 --> 00:02:29.151
+Desenhe sete caixas com as peças do
+
+80
+00:02:29.151 --> 00:02:30.351
+sistema.
+
+81
+00:02:30.351 --> 00:02:32.051
+Marque quais você já tem e qual
+
+82
+00:02:32.051 --> 00:02:33.971
+falta para concluir uma tarefa.
+
+83
+00:02:33.971 --> 00:02:37.351
+Tipos de IA e para que servem.
+
+84
+00:02:37.351 --> 00:02:39.071
+Antes de comparar nomes,
+
+85
+00:02:39.071 --> 00:02:40.671
+separe por função.
+
+86
+00:02:40.671 --> 00:02:41.771
+Modelos de linguagem,
+
+87
+00:02:41.771 --> 00:02:43.611
+as LLMs, escrevem,
+
+88
+00:02:43.671 --> 00:02:44.611
+resumem,
+
+89
+00:02:44.611 --> 00:02:46.271
+explicam e programam:
+
+90
+00:02:46.271 --> 00:02:48.331
+aí entram famílias como GPT,
+
+91
+00:02:48.331 --> 00:02:50.271
+com Sol, Terra e Luna,
+
+92
+00:02:50.271 --> 00:02:51.871
+o GPT-6 Astra,
+
+93
+00:02:51.871 --> 00:02:53.071
+e a família Claude,
+
+94
+00:02:53.071 --> 00:02:54.851
+com Opus e Fable.
+
+95
+00:02:54.851 --> 00:02:56.851
+Modelos de imagem e de vídeo geram
+
+96
+00:02:56.851 --> 00:02:58.811
+ou editam material visual.
+
+97
+00:02:58.811 --> 00:03:00.931
+E existem modelos de classificação,
+
+98
+00:03:00.931 --> 00:03:01.551
+como o Jev,
+
+99
+00:03:01.551 --> 00:03:03.211
+que não conversam:
+
+100
+00:03:03.211 --> 00:03:06.031
+recebem alternativas e devolvem uma escolha,
+
+101
+00:03:06.031 --> 00:03:07.631
+um sim ou não,
+
+102
+00:03:07.631 --> 00:03:08.671
+ou uma nota.
+
+103
+00:03:08.671 --> 00:03:09.591
+Há ainda as centrais,
+
+104
+00:03:09.591 --> 00:03:10.791
+que
+
+105
+00:03:10.811 --> 00:03:13.151
+dão acesso a vários provedores por um
+
+106
+00:03:13.151 --> 00:03:14.811
+único ponto: o
+
+107
+00:03:14.811 --> 00:03:17.141
+OpenRouter para modelos de linguagem e o
+
+108
+00:03:17.141 --> 00:03:19.291
+Kie para imagem e vídeo.
+
+109
+00:03:19.291 --> 00:03:22.671
+Nomes, versões e disponibilidade mudam;
+
+110
+00:03:22.871 --> 00:03:24.951
+esta consulta é de
+
+111
+00:03:25.033 --> 00:03:26.176
+20/09/2026.
+
+112
+00:03:26.176 --> 00:03:27.756
+Por que isso importa?
+
+113
+00:03:27.816 --> 00:03:29.736
+Adotar um modelo como o melhor fecha
+
+114
+00:03:29.736 --> 00:03:30.936
+a porta para tudo que ele não
+
+115
+00:03:30.936 --> 00:03:31.856
+faz.
+
+116
+00:03:31.856 --> 00:03:34.876
+Uma LLM excelente não gera um vídeo,
+
+117
+00:03:34.876 --> 00:03:36.836
+e um classificador não escreve o seu
+
+118
+00:03:36.836 --> 00:03:37.936
+relatório.
+
+119
+00:03:37.936 --> 00:03:40.236
+Entender para que cada tipo serve vem
+
+120
+00:03:40.236 --> 00:03:40.936
+antes de escolher,
+
+121
+00:03:40.936 --> 00:03:42.916
+e a escolha acontece quando a tarefa
+
+122
+00:03:42.916 --> 00:03:43.916
+aparece,
+
+123
+00:03:43.916 --> 00:03:46.516
+podendo ser outra na semana seguinte.
+
+124
+00:03:46.696 --> 00:03:49.516
+Disponibilidade também varia por conta,
+
+125
+00:03:49.516 --> 00:03:50.456
+cliente,
+
+126
+00:03:50.456 --> 00:03:52.456
+autenticação e liberação.
+
+127
+00:03:52.456 --> 00:03:53.896
+Pontos para lembrar:
+
+128
+00:03:53.896 --> 00:03:56.156
+Texto; imagem; vídeo;
+
+129
+00:03:56.156 --> 00:03:57.316
+classificação;
+
+130
+00:03:57.316 --> 00:03:58.736
+centrais de acesso;
+
+131
+00:03:58.736 --> 00:03:59.936
+disponibilidade.
+
+132
+00:04:00.376 --> 00:04:01.596
+Vamos a um exemplo.
+
+133
+00:04:01.596 --> 00:04:03.316
+Resumir uma ata pede um modelo de
+
+134
+00:04:03.316 --> 00:04:04.276
+linguagem.
+
+135
+00:04:04.276 --> 00:04:07.376
+Triar duzentos comentários entre três categorias pode
+
+136
+00:04:07.376 --> 00:04:09.876
+caber melhor em um classificador como o
+
+137
+00:04:09.876 --> 00:04:10.416
+Jev.
+
+138
+00:04:10.416 --> 00:04:12.896
+Produzir uma vinheta de dez segundos exige
+
+139
+00:04:12.896 --> 00:04:13.636
+um modelo de vídeo,
+
+140
+00:04:13.636 --> 00:04:15.756
+normalmente acessado por uma central.
+
+141
+00:04:15.756 --> 00:04:17.356
+São hipóteses para testar,
+
+142
+00:04:17.356 --> 00:04:18.436
+não garantias.
+
+143
+00:04:18.436 --> 00:04:19.656
+Agora é sua vez.
+
+144
+00:04:19.656 --> 00:04:22.216
+Liste as três tarefas de IA que
+
+145
+00:04:22.216 --> 00:04:23.816
+você mais repete.
+
+146
+00:04:23.816 --> 00:04:25.636
+Ao lado de cada uma escreva o
+
+147
+00:04:25.636 --> 00:04:27.356
+tipo de modelo que ela pede e
+
+148
+00:04:27.356 --> 00:04:29.816
+só depois o nome que pretende testar;
+
+149
+00:04:30.016 --> 00:04:31.701
+consulte as fontes no fim do módulo.
+
+150
+00:04:31.980 --> 00:04:34.660
+Modelo não é esforço de raciocínio.
+
+151
+00:04:34.660 --> 00:04:36.820
+O modelo é o mecanismo escolhido.
+
+152
+00:04:36.820 --> 00:04:38.860
+O esforço de raciocínio é uma configuração
+
+153
+00:04:38.860 --> 00:04:40.240
+desse mecanismo.
+
+154
+00:04:40.440 --> 00:04:43.020
+Níveis mais altos podem gastar mais tempo
+
+155
+00:04:43.020 --> 00:04:45.840
+e tokens, unidades de processamento de texto.
+
+156
+00:04:45.840 --> 00:04:48.360
+Os nomes do seletor mudam entre Chat,
+
+157
+00:04:48.360 --> 00:04:50.960
+Work e Codex;
+
+158
+00:04:50.960 --> 00:04:53.040
+não existe uma lista única de Instant,
+
+159
+00:04:53.040 --> 00:04:55.780
+Medium, High e Pro que represente todos
+
+160
+00:04:55.780 --> 00:04:56.760
+os produtos.
+
+161
+00:04:56.760 --> 00:04:57.960
+Por que isso importa?
+
+162
+00:04:57.960 --> 00:04:59.920
+Pedir o máximo em toda tarefa pode
+
+163
+00:04:59.920 --> 00:05:02.500
+aumentar consumo sem melhorar o resultado.
+
+164
+00:05:02.500 --> 00:05:04.960
+Aumentar esforço também não fornece um documento
+
+165
+00:05:04.960 --> 00:05:06.300
+que estava faltando.
+
+166
+00:05:06.300 --> 00:05:08.360
+Primeiro complete as entradas,
+
+167
+00:05:08.360 --> 00:05:10.500
+depois avalie se o problema pede mais
+
+168
+00:05:10.500 --> 00:05:11.520
+análise.
+
+169
+00:05:11.520 --> 00:05:13.100
+Pontos para lembrar:
+
+170
+00:05:13.220 --> 00:05:15.560
+Modelo e esforço são eixos diferentes;
+
+171
+00:05:15.620 --> 00:05:17.160
+comece pelo padrão;
+
+172
+00:05:17.160 --> 00:05:19.060
+compare em condições iguais.
+
+173
+00:05:19.080 --> 00:05:20.480
+Vamos a um exemplo.
+
+174
+00:05:20.480 --> 00:05:22.880
+Para reescrever um convite de cinco linhas,
+
+175
+00:05:22.880 --> 00:05:24.440
+o padrão pode resolver.
+
+176
+00:05:24.440 --> 00:05:26.540
+Para explicar por que duas planilhas discordam,
+
+177
+00:05:26.540 --> 00:05:27.600
+fornecer
+
+178
+00:05:27.600 --> 00:05:30.140
+as duas planilhas costuma importar mais que
+
+179
+00:05:30.140 --> 00:05:31.680
+mover um controle.
+
+180
+00:05:32.220 --> 00:05:32.720
+Agora é sua vez.
+
+181
+00:05:32.680 --> 00:05:33.880
+Repita
+
+182
+00:05:33.880 --> 00:05:35.940
+um pedido no mesmo modelo,
+
+183
+00:05:35.940 --> 00:05:36.960
+mudando somente o esforço.
+
+184
+00:05:36.960 --> 00:05:38.120
+Registre
+
+185
+00:05:38.120 --> 00:05:41.393
+se houve melhora que você consegue demonstrar.
+
+186
+00:05:41.393 --> 00:05:43.173
+Crie uma régua de qualidade.
+
+187
+00:05:43.213 --> 00:05:46.153
+Uma régua transforma opinião em observação.
+
+188
+00:05:46.153 --> 00:05:47.913
+Defina antes do pedido quais fatos precisam
+
+189
+00:05:47.913 --> 00:05:48.893
+aparecer,
+
+190
+00:05:48.893 --> 00:05:50.833
+quais erros são inaceitáveis e como a
+
+191
+00:05:50.833 --> 00:05:52.293
+saída será usada.
+
+192
+00:05:52.293 --> 00:05:54.473
+Use três critérios pequenos:
+
+193
+00:05:54.673 --> 00:05:56.393
+fidelidade aos dados,
+
+194
+00:05:56.393 --> 00:05:57.973
+formato combinado e
+
+195
+00:05:57.973 --> 00:06:00.733
+possibilidade de verificar as conclusões.
+
+196
+00:06:00.853 --> 00:06:02.533
+Por que isso importa?
+
+197
+00:06:02.533 --> 00:06:03.553
+Sem critério,
+
+198
+00:06:03.553 --> 00:06:05.533
+você escolhe a resposta mais bonita.
+
+199
+00:06:05.533 --> 00:06:07.973
+Um relatório pode soar convincente e alterar
+
+200
+00:06:07.973 --> 00:06:08.933
+valores.
+
+201
+00:06:08.933 --> 00:06:10.993
+O teste deve refletir o trabalho que
+
+202
+00:06:10.993 --> 00:06:12.013
+você precisa entregar,
+
+203
+00:06:12.013 --> 00:06:15.293
+não uma demonstração feita para impressionar.
+
+204
+00:06:15.573 --> 00:06:17.433
+Pontos para lembrar:
+
+205
+00:06:17.433 --> 00:06:18.633
+Aceitação;
+
+206
+00:06:18.653 --> 00:06:19.733
+evidência;
+
+207
+00:06:19.733 --> 00:06:21.313
+amostra representativa;
+
+208
+00:06:21.473 --> 00:06:23.073
+comparação controlada.
+
+209
+00:06:23.213 --> 00:06:24.393
+Vamos a um exemplo.
+
+210
+00:06:24.393 --> 00:06:27.073
+Em uma ata fictícia com três responsáveis,
+
+211
+00:06:27.073 --> 00:06:28.953
+o teste exige os três nomes,
+
+212
+00:06:28.953 --> 00:06:31.093
+nenhum prazo inventado e uma seção de
+
+213
+00:06:31.093 --> 00:06:32.293
+pendências.
+
+214
+00:06:32.373 --> 00:06:34.193
+Uma frase elegante não compensa perder um
+
+215
+00:06:34.193 --> 00:06:35.393
+responsável.
+
+216
+00:06:35.393 --> 00:06:36.793
+Agora é sua vez.
+
+217
+00:06:36.793 --> 00:06:37.773
+Use a tabela:
+
+218
+00:06:37.773 --> 00:06:39.773
+critério | esperado | observado
+
+219
+00:06:39.873 --> 00:06:40.493
+| passou?
+
+220
+00:06:40.493 --> 00:06:43.433
+Guarde uma resposta ruim também para lembrar
+
+221
+00:06:43.433 --> 00:06:45.633
+o que está tentando evitar.
+
+222
+00:06:45.693 --> 00:06:48.273
+Entenda acesso e cobrança.
+
+223
+00:06:48.273 --> 00:06:49.733
+Login com
+
+224
+00:06:49.763 --> 00:06:52.527
+ChatGPT usa os direitos e limites associados
+
+225
+00:06:52.527 --> 00:06:54.847
+à conta e ao espaço de trabalho.
+
+226
+00:06:54.847 --> 00:06:56.947
+Uma chave de API usa cobrança por
+
+227
+00:06:56.947 --> 00:06:58.867
+consumo na plataforma.
+
+228
+00:06:58.867 --> 00:07:01.827
+Assinar ChatGPT não significa receber saldo livre
+
+229
+00:07:01.827 --> 00:07:04.347
+para qualquer programa que chame a API.
+
+230
+00:07:04.347 --> 00:07:06.807
+Centrais como OpenRouter e Kie têm crédito
+
+231
+00:07:06.807 --> 00:07:07.727
+próprio,
+
+232
+00:07:07.727 --> 00:07:09.667
+cobrado por consumo e separado de qualquer
+
+233
+00:07:09.667 --> 00:07:10.867
+assinatura.
+
+234
+00:07:11.007 --> 00:07:12.647
+Confira o método ativo antes de uma
+
+235
+00:07:12.647 --> 00:07:13.907
+execução longa.
+
+236
+00:07:13.907 --> 00:07:15.347
+Por que isso importa?
+
+237
+00:07:15.347 --> 00:07:18.187
+Esse cuidado evita descobrir depois que um
+
+238
+00:07:18.187 --> 00:07:21.067
+experimento está consumindo uma conta diferente.
+
+239
+00:07:21.287 --> 00:07:22.287
+Limites de uso,
+
+240
+00:07:22.287 --> 00:07:24.247
+acesso a modelos e regras de dados
+
+241
+00:07:24.247 --> 00:07:26.127
+podem mudar;
+
+242
+00:07:26.167 --> 00:07:28.167
+a fonte de verdade é a configuração
+
+243
+00:07:28.167 --> 00:07:29.887
+atual da sua conta.
+
+244
+00:07:29.887 --> 00:07:31.247
+Pontos para lembrar:
+
+245
+00:07:31.247 --> 00:07:32.347
+Assinatura;
+
+246
+00:07:32.347 --> 00:07:33.487
+autenticação;
+
+247
+00:07:33.487 --> 00:07:35.287
+API; consumo;
+
+248
+00:07:35.287 --> 00:07:36.827
+limite de gasto.
+
+249
+00:07:36.887 --> 00:07:37.607
+Vamos a um exemplo.
+
+250
+00:07:37.607 --> 00:07:40.707
+Um aluno usa Codex conectado ao ChatGPT
+
+251
+00:07:40.707 --> 00:07:43.667
+e depois executa um programa com
+
+252
+00:07:43.987 --> 00:07:45.187
+OPENAI_API_KEY.
+
+253
+00:07:45.207 --> 00:07:46.767
+São caminhos distintos,
+
+254
+00:07:46.767 --> 00:07:48.567
+mesmo que usem um modelo com nome
+
+255
+00:07:48.567 --> 00:07:49.707
+semelhante.
+
+256
+00:07:49.707 --> 00:07:50.947
+Agora é sua vez.
+
+257
+00:07:50.947 --> 00:07:52.187
+No Codex,
+
+258
+00:07:52.187 --> 00:07:54.287
+use codex login status para conferir o
+
+259
+00:07:54.287 --> 00:07:55.187
+método.
+
+260
+00:07:55.187 --> 00:07:56.507
+Na ficha do projeto,
+
+261
+00:07:56.507 --> 00:07:57.480
+registre o método,
+
+262
+00:07:57.480 --> 00:07:58.740
+nunca a credencial.
+
+263
+00:07:58.740 --> 00:07:59.960
+Delimite a autonomia.
+
+264
+00:07:59.960 --> 00:08:03.240
+Autonomia é uma autorização com escopo,
+
+265
+00:08:03.240 --> 00:08:05.660
+não um convite para fazer qualquer coisa.
+
+266
+00:08:05.660 --> 00:08:07.140
+Combine objetivo,
+
+267
+00:08:07.280 --> 00:08:08.800
+arquivos permitidos,
+
+268
+00:08:09.440 --> 00:08:10.860
+ações autorizadas,
+
+269
+00:08:11.140 --> 00:08:13.760
+limite de tempo e condição de parada.
+
+270
+00:08:13.760 --> 00:08:15.540
+A saída deve incluir o que foi
+
+271
+00:08:15.540 --> 00:08:17.800
+feito e como foi verificado.
+
+272
+00:08:17.800 --> 00:08:19.380
+Por que isso importa?
+
+273
+00:08:19.620 --> 00:08:21.840
+Um agente pode executar mais etapas que
+
+274
+00:08:21.840 --> 00:08:22.880
+um chat,
+
+275
+00:08:22.880 --> 00:08:25.300
+inclusive errar em várias delas.
+
+276
+00:08:25.540 --> 00:08:27.540
+Um limite simples protege tempo,
+
+277
+00:08:27.540 --> 00:08:29.900
+orçamento e arquivos sem impedir o trabalho
+
+278
+00:08:29.900 --> 00:08:30.880
+útil.
+
+279
+00:08:30.880 --> 00:08:34.120
+Permissão técnica e instrução escrita se complementam.
+
+280
+00:08:34.120 --> 00:08:35.980
+Pontos para lembrar:
+
+281
+00:08:36.140 --> 00:08:37.340
+Escopo;
+
+282
+00:08:37.420 --> 00:08:39.120
+aprovação de ações externas;
+
+283
+00:08:39.120 --> 00:08:40.680
+teto de execução;
+
+284
+00:08:40.740 --> 00:08:42.420
+resultado revisável.
+
+285
+00:08:42.760 --> 00:08:44.160
+Vamos a um exemplo.
+
+286
+00:08:44.160 --> 00:08:46.260
+Autorize criar um rascunho e comparar dados
+
+287
+00:08:46.260 --> 00:08:47.460
+fictícios.
+
+288
+00:08:47.580 --> 00:08:49.200
+Enviar a proposta a um cliente é
+
+289
+00:08:49.200 --> 00:08:52.180
+outra ação e exige instrução explícita.
+
+290
+00:08:52.220 --> 00:08:53.960
+O botão de envio existir não significa
+
+291
+00:08:53.960 --> 00:08:56.240
+autorização para usá-lo.
+
+292
+00:08:56.240 --> 00:08:57.500
+Agora é sua vez.
+
+293
+00:08:57.500 --> 00:08:58.680
+Escreva:
+
+294
+00:08:58.680 --> 00:09:00.660
+use estes arquivos;
+
+295
+00:09:01.280 --> 00:09:03.080
+gere este resultado;
+
+296
+00:09:03.080 --> 00:09:05.180
+verifique estes três pontos;
+
+297
+00:09:05.180 --> 00:09:07.153
+pare antes de publicar ou enviar.
+
+298
+00:09:07.460 --> 00:09:08.980
+Vamos ao laboratório.
+
+299
+00:09:09.580 --> 00:09:11.260
+Sua ficha de decisão.
+
+300
+00:09:11.260 --> 00:09:11.800
+Passo 1.
+
+301
+00:09:11.800 --> 00:09:12.700
+Escolha
+
+302
+00:09:12.700 --> 00:09:14.280
+uma tarefa pequena que você já sabe
+
+303
+00:09:14.280 --> 00:09:17.000
+avaliar: resumir uma reunião fictícia.
+
+304
+00:09:17.000 --> 00:09:18.080
+Passo 2.
+
+305
+00:09:18.080 --> 00:09:20.140
+Escreva três fatos que obrigatoriamente
+
+306
+00:09:20.140 --> 00:09:22.160
+precisam aparecer no resumo.
+
+307
+00:09:22.160 --> 00:09:23.240
+Passo 3.
+
+308
+00:09:23.240 --> 00:09:24.820
+Execute o mesmo pedido em dois modelos
+
+309
+00:09:24.820 --> 00:09:26.020
+disponíveis,
+
+310
+00:09:26.040 --> 00:09:27.680
+sem mudar os dados.
+
+311
+00:09:27.720 --> 00:09:28.840
+Passo 4.
+
+312
+00:09:28.840 --> 00:09:30.480
+Compare fatos preservados,
+
+313
+00:09:30.480 --> 00:09:31.400
+invenções,
+
+314
+00:09:31.400 --> 00:09:33.680
+tempo e esforço de revisão.
+
+315
+00:09:33.680 --> 00:09:34.980
+Registre sua escolha.
+
+316
+00:09:34.980 --> 00:09:36.200
+Antes de avançar,
+
+317
+00:09:36.200 --> 00:09:37.560
+pense nesta pergunta.
+
+318
+00:09:37.560 --> 00:09:39.320
+Uma resposta chegou mais rápido,
+
+319
+00:09:39.320 --> 00:09:41.240
+mas inventou dois prazos.
+
+320
+00:09:41.240 --> 00:09:43.740
+Qual resultado deve orientar a escolha?
+
+321
+00:09:43.740 --> 00:09:44.440
+A resposta é:
+
+322
+00:09:44.440 --> 00:09:48.080
+A qualidade verificável e o retrabalho;
+
+323
+00:09:48.260 --> 00:09:50.740
+velocidade isolada não basta.
+
+324
+00:09:50.740 --> 00:09:52.060
+Se você consegue explicar isso com suas
+
+325
+00:09:52.060 --> 00:09:54.840
+palavras e mostrar o resultado do exercício,
+
+326
+00:09:54.840 --> 00:09:56.740
+pode seguir para a próxima etapa.
+
+327
+00:09:56.740 --> 00:09:58.200
+Módulo 2.
+
+328
+00:09:58.200 --> 00:10:00.820
+Chat, Work e Desktop.
+
+329
+00:10:00.820 --> 00:10:02.720
+Nosso objetivo é Redigir
+
+330
+00:10:02.720 --> 00:10:05.260
+uma encomenda de trabalho com entradas,
+
+331
+00:10:05.260 --> 00:10:06.340
+saída e revisão.
+
+332
+00:10:06.340 --> 00:10:09.140
+Ao final, vamos fazer o exercício:
+
+333
+00:10:09.140 --> 00:10:10.280
+De pergunta
+
+334
+00:10:10.280 --> 00:10:12.240
+solta a encomenda.
+
+335
+00:10:13.020 --> 00:10:15.140
+Chat resolve uma conversa.
+
+336
+00:10:15.140 --> 00:10:16.300
+Chat
+
+337
+00:10:16.300 --> 00:10:18.760
+é uma interface de conversa.
+
+338
+00:10:18.760 --> 00:10:20.440
+Você apresenta uma pergunta,
+
+339
+00:10:20.440 --> 00:10:22.499
+recebe uma resposta e pode ajustar o
+
+340
+00:10:22.499 --> 00:10:23.339
+pedido.
+
+341
+00:10:23.339 --> 00:10:25.459
+Funciona bem para esclarecer um conceito ou
+
+342
+00:10:25.459 --> 00:10:26.879
+rascunhar uma mensagem.
+
+343
+00:10:26.879 --> 00:10:27.819
+Recursos
+
+344
+00:10:27.819 --> 00:10:30.639
+adicionais variam: um chat também pode trabalhar
+
+345
+00:10:30.639 --> 00:10:33.359
+com arquivos e ferramentas quando disponíveis.
+
+346
+00:10:33.419 --> 00:10:35.419
+A distinção didática é a intenção da
+
+347
+00:10:35.419 --> 00:10:37.979
+tarefa, não uma proibição técnica.
+
+348
+00:10:37.979 --> 00:10:39.579
+Por que isso importa?
+
+349
+00:10:39.639 --> 00:10:42.499
+Reconhecer uma necessidade pequena evita montar uma
+
+350
+00:10:42.499 --> 00:10:44.479
+automação para algo que precisa apenas de
+
+351
+00:10:44.479 --> 00:10:45.699
+uma resposta.
+
+352
+00:10:45.699 --> 00:10:47.359
+O melhor ambiente é o que permite
+
+353
+00:10:47.359 --> 00:10:49.999
+conferir a entrega com menos atrito.
+
+354
+00:10:49.999 --> 00:10:51.479
+Pontos para lembrar:
+
+355
+00:10:51.479 --> 00:10:52.679
+Conversa;
+
+356
+00:10:53.219 --> 00:10:54.419
+esclarecimento;
+
+357
+00:10:54.759 --> 00:10:55.879
+rascunho;
+
+358
+00:10:55.879 --> 00:10:57.479
+revisão humana.
+
+359
+00:10:57.799 --> 00:10:58.979
+Vamos a um exemplo.
+
+360
+00:10:58.979 --> 00:11:00.839
+Uma professora pede três maneiras de explicar
+
+361
+00:11:00.839 --> 00:11:03.799
+frações usando ingredientes de uma receita.
+
+362
+00:11:03.799 --> 00:11:05.619
+Ela analisa os exemplos e escolhe um
+
+363
+00:11:05.619 --> 00:11:07.059
+antes de levar à aula.
+
+364
+00:11:07.059 --> 00:11:08.679
+Agora é sua vez.
+
+365
+00:11:08.699 --> 00:11:10.719
+Escreva uma pergunta curta com público e
+
+366
+00:11:10.719 --> 00:11:11.919
+finalidade.
+
+367
+00:11:11.979 --> 00:11:13.799
+Depois peça que a resposta indique suas
+
+368
+00:11:13.799 --> 00:11:14.999
+suposições.
+
+369
+00:11:15.379 --> 00:11:17.439
+Work recebe uma encomenda.
+
+370
+00:11:17.439 --> 00:11:19.559
+Work permite delegar uma tarefa com resultado
+
+371
+00:11:19.559 --> 00:11:20.559
+revisável,
+
+372
+00:11:20.559 --> 00:11:22.859
+por exemplo uma análise ou um documento.
+
+373
+00:11:22.859 --> 00:11:25.779
+Pode usar arquivos e ferramentas aprovadas.
+
+374
+00:11:25.779 --> 00:11:27.159
+Em vez de acompanhar cada
+
+375
+00:11:27.159 --> 00:11:29.679
+frase, você define o que deve existir
+
+376
+00:11:29.679 --> 00:11:32.899
+no final e acompanha as etapas relevantes.
+
+377
+00:11:33.599 --> 00:11:36.437
+A disponibilidade depende da conta e do
+
+378
+00:11:36.437 --> 00:11:37.637
+ambiente.
+
+379
+00:11:37.637 --> 00:11:38.997
+Por que isso importa?
+
+380
+00:11:38.997 --> 00:11:40.977
+Trabalhos com várias entradas precisam de uma
+
+381
+00:11:40.977 --> 00:11:42.817
+definição de pronto.
+
+382
+00:11:43.297 --> 00:11:44.517
+Sem isso,
+
+383
+00:11:44.517 --> 00:11:46.657
+o agente pode continuar pesquisando quando você
+
+384
+00:11:46.657 --> 00:11:48.537
+só precisava de uma comparação de três
+
+385
+00:11:48.537 --> 00:11:49.737
+opções.
+
+386
+00:11:49.997 --> 00:11:51.417
+Pontos para lembrar:
+
+387
+00:11:51.417 --> 00:11:52.617
+Objetivo;
+
+388
+00:11:52.657 --> 00:11:53.617
+fontes;
+
+389
+00:11:53.617 --> 00:11:54.557
+entrega;
+
+390
+00:11:54.557 --> 00:11:56.537
+limites; condição de parada.
+
+391
+00:11:56.537 --> 00:11:57.717
+Vamos a um exemplo.
+
+392
+00:11:57.717 --> 00:12:00.757
+Uma gestora fornece dados fictícios de três
+
+393
+00:12:00.757 --> 00:12:04.697
+fornecedores e solicita uma tabela com preço,
+
+394
+00:12:04.697 --> 00:12:06.457
+prazo e riscos.
+
+395
+00:12:06.457 --> 00:12:10.097
+Determina que campos ausentes sejam marcados como
+
+396
+00:12:10.097 --> 00:12:11.557
+não informados.
+
+397
+00:12:11.597 --> 00:12:12.757
+Agora é sua vez.
+
+398
+00:12:12.757 --> 00:12:16.817
+Transforme “pesquise fornecedores” em uma encomenda de
+
+399
+00:12:16.817 --> 00:12:18.017
+uma página,
+
+400
+00:12:18.017 --> 00:12:20.617
+limitada a três alternativas e aos documentos
+
+401
+00:12:20.617 --> 00:12:21.817
+fornecidos.
+
+402
+00:12:22.417 --> 00:12:23.957
+Desktop aproxima
+
+403
+00:12:23.957 --> 00:12:25.017
+os arquivos.
+
+404
+00:12:25.017 --> 00:12:27.117
+Desktop significa aplicativo
+
+405
+00:12:27.117 --> 00:12:28.897
+instalado no computador.
+
+406
+00:12:28.917 --> 00:12:30.377
+Em ambientes compatíveis,
+
+407
+00:12:30.377 --> 00:12:32.937
+ele pode acessar pastas e aplicativos mediante
+
+408
+00:12:32.937 --> 00:12:34.017
+permissões.
+
+409
+00:12:34.017 --> 00:12:35.917
+A presença do aplicativo não dá acesso
+
+410
+00:12:35.917 --> 00:12:37.817
+universal aos seus documentos.
+
+411
+00:12:37.817 --> 00:12:39.777
+Se uma ferramenta estiver indisponível,
+
+412
+00:12:39.777 --> 00:12:42.077
+ofereça os arquivos por um caminho suportado.
+
+413
+00:12:42.077 --> 00:12:43.557
+Por que isso importa?
+
+414
+00:12:43.557 --> 00:12:45.577
+Muitas falhas de tarefa são falhas de
+
+415
+00:12:45.577 --> 00:12:46.597
+acesso:
+
+416
+00:12:46.597 --> 00:12:48.137
+o aluno imagina que o agente vê
+
+417
+00:12:48.137 --> 00:12:50.736
+uma pasta, mas ela não foi compartilhada.
+
+418
+00:12:50.896 --> 00:12:53.496
+Verificar o contexto antes da execução evita
+
+419
+00:12:53.496 --> 00:12:55.636
+conclusões sobre documentos que o modelo nunca
+
+420
+00:12:55.636 --> 00:12:56.376
+leu.
+
+421
+00:12:56.376 --> 00:12:57.956
+Pontos para lembrar:
+
+422
+00:12:57.956 --> 00:12:59.356
+Pasta autorizada;
+
+423
+00:12:59.356 --> 00:13:00.816
+acesso local;
+
+424
+00:13:00.836 --> 00:13:02.396
+ferramenta disponível;
+
+425
+00:13:02.576 --> 00:13:04.136
+confirmação de leitura.
+
+426
+00:13:04.136 --> 00:13:05.416
+Vamos a um exemplo.
+
+427
+00:13:05.416 --> 00:13:08.076
+Uma pasta contém três versões de orçamento.
+
+428
+00:13:08.076 --> 00:13:09.756
+A gestora autoriza somente a subpasta de
+
+429
+00:13:09.756 --> 00:13:11.616
+exemplos e pede que o agente liste
+
+430
+00:13:11.616 --> 00:13:13.216
+os arquivos que consegue ler antes de
+
+431
+00:13:13.216 --> 00:13:14.416
+comparar.
+
+432
+00:13:15.636 --> 00:13:17.676
+Agora é sua vez.
+
+433
+00:13:17.676 --> 00:13:18.956
+Crie uma pasta de treino com dois
+
+434
+00:13:18.956 --> 00:13:20.516
+textos fictícios.
+
+435
+00:13:20.656 --> 00:13:22.176
+Confirme os nomes lidos antes de pedir
+
+436
+00:13:22.176 --> 00:13:23.136
+um resumo.
+
+437
+00:13:23.136 --> 00:13:25.756
+Local e nuvem são escolhas de execução.
+
+438
+00:13:25.756 --> 00:13:28.056
+Local é a execução na sua máquina.
+
+439
+00:13:28.056 --> 00:13:30.796
+Nuvem é a execução em infraestrutura remota.
+
+440
+00:13:30.796 --> 00:13:32.816
+Um trabalho local depende de energia,
+
+441
+00:13:32.816 --> 00:13:34.756
+rede e permissões do computador.
+
+442
+00:13:34.756 --> 00:13:37.276
+Alguns ambientes oferecem execução na nuvem que
+
+443
+00:13:37.276 --> 00:13:39.156
+continua sem a máquina ligada;
+
+444
+00:13:39.156 --> 00:13:41.016
+isso depende da funcionalidade,
+
+445
+00:13:41.376 --> 00:13:43.376
+não apenas do nome Work.
+
+446
+00:13:43.376 --> 00:13:44.736
+Por que isso importa?
+
+447
+00:13:44.736 --> 00:13:47.116
+Uma automação não fica permanente porque foi
+
+448
+00:13:47.116 --> 00:13:49.096
+iniciada numa interface moderna.
+
+449
+00:13:49.096 --> 00:13:51.716
+Você precisa saber onde o processo vive,
+
+450
+00:13:51.716 --> 00:13:53.576
+onde os arquivos ficam e de quais
+
+451
+00:13:53.576 --> 00:13:55.416
+conexões ele depende.
+
+452
+00:13:56.076 --> 00:13:57.716
+Pontos para lembrar:
+
+453
+00:13:57.776 --> 00:13:59.596
+Localização da execução;
+
+454
+00:13:59.596 --> 00:14:00.796
+persistência;
+
+455
+00:14:00.956 --> 00:14:02.476
+acesso aos arquivos;
+
+456
+00:14:02.476 --> 00:14:03.076
+continuidade.
+
+457
+00:14:03.700 --> 00:14:05.100
+Vamos a um exemplo.
+
+458
+00:14:05.100 --> 00:14:06.780
+Uma revisão de arquivo que existe somente
+
+459
+00:14:06.780 --> 00:14:08.720
+no notebook pode parar se o computador
+
+460
+00:14:08.720 --> 00:14:09.820
+dormir.
+
+461
+00:14:09.820 --> 00:14:11.980
+Um serviço na VPS continua,
+
+462
+00:14:11.980 --> 00:14:13.960
+mas só conhece os arquivos transferidos ou
+
+463
+00:14:13.960 --> 00:14:15.460
+conectados a ele.
+
+464
+00:14:15.460 --> 00:14:16.720
+Agora é sua vez.
+
+465
+00:14:16.720 --> 00:14:18.240
+Na sua ficha,
+
+466
+00:14:18.440 --> 00:14:20.060
+escreva onde a tarefa executa,
+
+467
+00:14:20.060 --> 00:14:23.660
+onde lê entradas e onde salva saídas.
+
+468
+00:14:23.660 --> 00:14:24.520
+Se não souber,
+
+469
+00:14:24.520 --> 00:14:25.980
+trate isso como pendência.
+
+470
+00:14:25.980 --> 00:14:27.880
+Escreva um contrato de entrega.
+
+471
+00:14:27.880 --> 00:14:30.020
+Um bom pedido contém objetivo,
+
+472
+00:14:30.020 --> 00:14:32.300
+contexto, entradas, restrições,
+
+473
+00:14:32.300 --> 00:14:34.060
+resultado e verificação.
+
+474
+00:14:34.060 --> 00:14:36.060
+São campos de uma encomenda,
+
+475
+00:14:36.460 --> 00:14:38.180
+não palavras mágicas.
+
+476
+00:14:38.240 --> 00:14:40.620
+Quanto mais fácil for inspecionar a saída,
+
+477
+00:14:40.620 --> 00:14:42.980
+mais fácil será detectar um desvio antes
+
+478
+00:14:42.980 --> 00:14:44.540
+que vire retrabalho.
+
+479
+00:14:44.760 --> 00:14:45.980
+Por que isso importa?
+
+480
+00:14:45.980 --> 00:14:47.660
+O agente não precisa adivinhar se você
+
+481
+00:14:47.660 --> 00:14:48.840
+quer uma explicação,
+
+482
+00:14:48.840 --> 00:14:51.480
+um arquivo editável ou uma publicação.
+
+483
+00:14:51.980 --> 00:14:53.580
+Nomear o artefato e a condição de
+
+484
+00:14:53.580 --> 00:14:56.480
+pronto encurta a distância entre intenção e
+
+485
+00:14:56.480 --> 00:14:57.400
+execução.
+
+486
+00:14:57.400 --> 00:14:58.960
+Pontos para lembrar:
+
+487
+00:14:58.960 --> 00:15:00.160
+Artefato;
+
+488
+00:15:00.820 --> 00:15:02.020
+formato;
+
+489
+00:15:02.160 --> 00:15:03.560
+fontes autorizadas;
+
+490
+00:15:03.680 --> 00:15:05.160
+critério observável.
+
+491
+00:15:05.160 --> 00:15:06.360
+Vamos a um exemplo.
+
+492
+00:15:06.360 --> 00:15:09.040
+“Use pauta.txt para criar
+
+493
+00:15:09.520 --> 00:15:10.720
+ata-rascunho.md.
+
+494
+00:15:10.780 --> 00:15:12.820
+Preserve todos os responsáveis,
+
+495
+00:15:12.820 --> 00:15:15.645
+sinalize datas ausentes e não envie nada.”
+
+496
+00:15:15.645 --> 00:15:17.945
+Esse pedido determina entradas,
+
+497
+00:15:17.945 --> 00:15:20.065
+saída e um limite concreto.
+
+498
+00:15:20.065 --> 00:15:21.385
+Agora é sua vez.
+
+499
+00:15:21.385 --> 00:15:23.185
+Use o arquivo
+
+500
+00:15:24.175 --> 00:15:25.375
+materiais/contrato-de-tarefa.md.
+
+501
+00:15:26.065 --> 00:15:27.985
+Preencha cada campo com uma frase e
+
+502
+00:15:27.985 --> 00:15:30.045
+troque “bom” por um critério que alguém
+
+503
+00:15:30.045 --> 00:15:31.485
+consiga conferir.
+
+504
+00:15:31.485 --> 00:15:33.085
+Revise o trabalho recebido.
+
+505
+00:15:33.085 --> 00:15:35.665
+Uma entrega só termina depois da conferência.
+
+506
+00:15:35.965 --> 00:15:37.125
+Abra o arquivo,
+
+507
+00:15:37.125 --> 00:15:39.185
+compare números com as fontes e teste
+
+508
+00:15:39.185 --> 00:15:40.585
+os links ou fórmulas relevantes.
+
+509
+00:15:40.585 --> 00:15:41.565
+Peça
+
+510
+00:15:41.565 --> 00:15:43.645
+ao agente evidências do que verificou,
+
+511
+00:15:43.645 --> 00:15:47.165
+distinguindo teste executado de sugestão de teste.
+
+512
+00:15:47.165 --> 00:15:48.505
+Por que isso importa?
+
+513
+00:15:48.505 --> 00:15:49.945
+A frase “pronto”
+
+514
+00:15:49.945 --> 00:15:52.325
+não demonstra que o arquivo abre ou
+
+515
+00:15:52.325 --> 00:15:53.845
+que todos os dados foram preservados.
+
+516
+00:15:53.845 --> 00:15:55.045
+Uma
+
+517
+00:15:55.145 --> 00:15:58.225
+verificação independente pequena costuma achar mais problemas
+
+518
+00:15:58.225 --> 00:16:00.105
+que um novo pedido genérico de melhora.
+
+519
+00:16:00.105 --> 00:16:01.145
+Pontos
+
+520
+00:16:01.145 --> 00:16:02.865
+para lembrar: Abrir;
+
+521
+00:16:03.285 --> 00:16:04.405
+comparar;
+
+522
+00:16:04.405 --> 00:16:05.525
+testar;
+
+523
+00:16:05.525 --> 00:16:07.065
+registrar limites.
+
+524
+00:16:07.165 --> 00:16:08.205
+Vamos a um exemplo.
+
+525
+00:16:08.205 --> 00:16:10.405
+A ata tem uma lista de decisões.
+
+526
+00:16:10.405 --> 00:16:12.585
+A professora confronta cada decisão com a
+
+527
+00:16:12.585 --> 00:16:15.465
+pauta e encontra uma responsabilidade inventada.
+
+528
+00:16:15.465 --> 00:16:17.345
+Ela corrige a fonte ou o pedido
+
+529
+00:16:17.345 --> 00:16:20.045
+antes de reutilizar o procedimento.
+
+530
+00:16:20.325 --> 00:16:21.765
+Agora é sua vez.
+
+531
+00:16:21.765 --> 00:16:23.545
+Revise três elementos de sua entrega:
+
+532
+00:16:23.545 --> 00:16:27.431
+um fato, um formato e uma ação.
+
+533
+00:16:27.431 --> 00:16:29.451
+Anote exatamente o resultado observado em cada
+
+534
+00:16:29.451 --> 00:16:30.451
+um.
+
+535
+00:16:30.451 --> 00:16:31.671
+Vamos ao laboratório.
+
+536
+00:16:31.671 --> 00:16:32.851
+De pergunta
+
+537
+00:16:32.851 --> 00:16:34.051
+solta
+
+538
+00:16:34.211 --> 00:16:35.651
+a encomenda.
+
+539
+00:16:35.791 --> 00:16:37.051
+Passo 1.
+
+540
+00:16:37.051 --> 00:16:38.811
+Crie uma pauta fictícia de reunião com
+
+541
+00:16:38.811 --> 00:16:41.471
+cinco itens, sem nomes reais.
+
+542
+00:16:41.471 --> 00:16:42.691
+Passo 2.
+
+543
+00:16:42.691 --> 00:16:44.571
+Escreva um pedido com objetivo,
+
+544
+00:16:44.571 --> 00:16:45.531
+materiais,
+
+545
+00:16:45.531 --> 00:16:48.071
+formato e critério de revisão.
+
+546
+00:16:48.071 --> 00:16:49.211
+Passo 3.
+
+547
+00:16:49.211 --> 00:16:50.331
+Use Chat
+
+548
+00:16:50.331 --> 00:16:51.531
+ou
+
+549
+00:16:51.791 --> 00:16:53.031
+Work disponível
+
+550
+00:16:53.031 --> 00:16:55.131
+na sua conta para produzir a pauta
+
+551
+00:16:55.131 --> 00:16:56.311
+revisada.
+
+552
+00:16:56.311 --> 00:16:57.251
+Passo 4.
+
+553
+00:16:57.251 --> 00:16:58.851
+Confira os cinco itens,
+
+554
+00:16:58.851 --> 00:17:00.891
+salve o resultado e registre uma melhoria
+
+555
+00:17:00.891 --> 00:17:01.971
+no pedido.
+
+556
+00:17:01.971 --> 00:17:03.051
+Antes de avançar,
+
+557
+00:17:03.051 --> 00:17:04.431
+pense nesta pergunta.
+
+558
+00:17:04.431 --> 00:17:05.951
+Você precisa apenas de uma explicação de
+
+559
+00:17:05.951 --> 00:17:07.431
+duas frases.
+
+560
+00:17:08.071 --> 00:17:10.271
+Deve obrigatoriamente usar Work?
+
+561
+00:17:10.271 --> 00:17:11.011
+A resposta é:
+
+562
+00:17:11.011 --> 00:17:12.211
+Não.
+
+563
+00:17:12.711 --> 00:17:15.671
+Escolha a interface pelo resultado necessário;
+
+564
+00:17:15.691 --> 00:17:17.151
+Chat pode ser suficiente.
+
+565
+00:17:17.151 --> 00:17:19.171
+Se você consegue explicar isso com suas
+
+566
+00:17:19.171 --> 00:17:22.091
+palavras e mostrar o resultado do exercício,
+
+567
+00:17:22.091 --> 00:17:24.271
+pode seguir para a próxima etapa.
+
+568
+00:17:24.391 --> 00:17:25.891
+Módulo 3.
+
+569
+00:17:25.911 --> 00:17:27.631
+Terminal e Codex na prática.
+
+570
+00:17:27.631 --> 00:17:29.411
+Nosso objetivo é Abrir um projeto de
+
+571
+00:17:29.411 --> 00:17:31.851
+treino no Codex e produzir uma alteração
+
+572
+00:17:31.851 --> 00:17:33.051
+verificável.
+
+573
+00:17:33.311 --> 00:17:35.671
+Ao final, vamos fazer o exercício:
+
+574
+00:17:35.671 --> 00:17:37.471
+Primeiro projeto acompanhado.
+
+575
+00:17:37.491 --> 00:17:39.396
+Terminal é uma porta de entrada.
+
+576
+00:17:39.396 --> 00:17:41.136
+Terminal é a janela em que você
+
+577
+00:17:41.136 --> 00:17:43.476
+escreve comandos para o computador.
+
+578
+00:17:43.496 --> 00:17:45.556
+Shell é o programa que interpreta esses
+
+579
+00:17:45.556 --> 00:17:46.516
+comandos.
+
+580
+00:17:46.516 --> 00:17:48.516
+Aqui os exemplos de terminal usam Bash
+
+581
+00:17:48.516 --> 00:17:50.716
+no Linux ou macOS;
+
+582
+00:17:51.296 --> 00:17:52.456
+no Windows,
+
+583
+00:17:52.456 --> 00:17:55.236
+use um ambiente Bash via WSL ou
+
+584
+00:17:55.236 --> 00:17:57.836
+siga o instalador oficial para Windows.
+
+585
+00:17:57.836 --> 00:18:00.936
+Não cole comandos Linux diretamente no PowerShell
+
+586
+00:18:00.936 --> 00:18:02.236
+sem adaptação.
+
+587
+00:18:02.316 --> 00:18:03.556
+Por que isso importa?
+
+588
+00:18:03.556 --> 00:18:05.716
+Saber em qual ambiente você está evita
+
+589
+00:18:05.716 --> 00:18:08.256
+erros que parecem falhas da
+
+590
+00:18:08.396 --> 00:18:09.296
+IA.
+
+591
+00:18:09.296 --> 00:18:10.896
+O comando cd muda
+
+592
+00:18:10.956 --> 00:18:12.456
+a pasta atual;
+
+593
+00:18:13.076 --> 00:18:14.536
+pwd mostra
+
+594
+00:18:14.536 --> 00:18:16.156
+a localização no Bash.
+
+595
+00:18:16.156 --> 00:18:18.196
+Não é necessário decorar dezenas de comandos
+
+596
+00:18:18.196 --> 00:18:19.356
+para começar.
+
+597
+00:18:19.356 --> 00:18:20.816
+Pontos para lembrar:
+
+598
+00:18:20.816 --> 00:18:22.016
+Terminal;
+
+599
+00:18:22.656 --> 00:18:23.836
+shell;
+
+600
+00:18:23.836 --> 00:18:25.236
+pasta atual;
+
+601
+00:18:25.236 --> 00:18:27.136
+comando e resposta.
+
+602
+00:18:27.276 --> 00:18:28.496
+Vamos a um exemplo.
+
+603
+00:18:28.496 --> 00:18:31.256
+Se você abre Codex na pasta Downloads,
+
+604
+00:18:31.256 --> 00:18:34.066
+ele não está automaticamente trabalhando dentro de
+
+605
+00:18:34.066 --> 00:18:34.836
+meu-primeiro-projeto.
+
+606
+00:18:34.836 --> 00:18:37.256
+A pasta de início precisa ser escolhida.
+
+607
+00:18:37.256 --> 00:18:38.256
+Agora é sua vez.
+
+608
+00:18:38.256 --> 00:18:41.676
+No Bash, execute pwd e depois ls.
+
+609
+00:18:41.676 --> 00:18:42.796
+Leia a saída:
+
+610
+00:18:42.796 --> 00:18:44.216
+primeiro localização,
+
+611
+00:18:44.216 --> 00:18:45.636
+depois arquivos.
+
+612
+00:18:46.316 --> 00:18:47.876
+Não altere nada neste passo.
+
+613
+00:18:48.200 --> 00:18:50.200
+Instale pela fonte oficial.
+
+614
+00:18:50.680 --> 00:18:53.300
+A página oficial do Codex oferece instalador
+
+615
+00:18:53.300 --> 00:18:54.300
+para
+
+616
+00:18:54.300 --> 00:18:58.140
+macOS/Linux e orientações específicas para Windows.
+
+617
+00:18:58.200 --> 00:19:01.100
+Instalar significa adicionar o programa à máquina.
+
+618
+00:19:01.100 --> 00:19:03.340
+O comando de instalação baixa e executa
+
+619
+00:19:03.340 --> 00:19:05.000
+um script oficial;
+
+620
+00:19:05.100 --> 00:19:05.900
+leia a fonte,
+
+621
+00:19:05.900 --> 00:19:07.700
+confira o domínio e use sua própria
+
+622
+00:19:07.700 --> 00:19:08.480
+conta.
+
+623
+00:19:08.480 --> 00:19:11.820
+Não execute comandos recebidos de páginas desconhecidas.
+
+624
+00:19:11.980 --> 00:19:13.560
+Por que isso importa?
+
+625
+00:19:13.560 --> 00:19:17.120
+Instalação, login e execução são etapas diferentes.
+
+626
+00:19:17.120 --> 00:19:21.300
+Um programa instalado ainda precisa de autenticação.
+
+627
+00:19:21.480 --> 00:19:23.840
+Um login concluído não significa que você
+
+628
+00:19:23.840 --> 00:19:25.440
+abriu a pasta correta.
+
+629
+00:19:25.440 --> 00:19:26.820
+Pontos para lembrar:
+
+630
+00:19:26.820 --> 00:19:28.160
+Fonte oficial;
+
+631
+00:19:28.160 --> 00:19:29.360
+instalação;
+
+632
+00:19:29.460 --> 00:19:30.440
+versão;
+
+633
+00:19:30.440 --> 00:19:31.420
+diagnóstico.
+
+634
+00:19:31.420 --> 00:19:32.680
+Vamos a um exemplo.
+
+635
+00:19:32.680 --> 00:19:34.000
+Depois da instalação,
+
+636
+00:19:34.000 --> 00:19:35.640
+codex --version
+
+637
+00:19:36.120 --> 00:19:38.820
+informa a versão reconhecida pelo terminal.
+
+638
+00:19:38.820 --> 00:19:41.080
+Se aparecer “command not found”,
+
+639
+00:19:41.080 --> 00:19:42.760
+reabra o terminal e confira o caminho
+
+640
+00:19:42.760 --> 00:19:44.440
+indicado pelo instalador.
+
+641
+00:19:44.440 --> 00:19:45.640
+Agora é sua vez.
+
+642
+00:19:45.640 --> 00:19:46.840
+No
+
+643
+00:19:47.423 --> 00:19:48.623
+macOS/Linux:
+
+644
+00:19:49.106 --> 00:19:50.306
+curl
+
+645
+00:19:50.789 --> 00:19:51.989
+-fsSL
+
+646
+00:19:52.471 --> 00:19:53.671
+https://chatgpt.com/codex/install.sh
+
+647
+00:19:54.154 --> 00:19:55.354
+|
+
+648
+00:19:55.837 --> 00:19:57.037
+sh.
+
+649
+00:19:57.520 --> 00:20:00.220
+Depois verifique com codex --version.
+
+650
+00:20:00.220 --> 00:20:01.780
+Veja a fonte no rodapé para outras
+
+651
+00:20:01.780 --> 00:20:02.880
+plataformas.
+
+652
+00:20:02.880 --> 00:20:05.240
+Autentique sem espalhar segredos.
+
+653
+00:20:05.240 --> 00:20:08.100
+Execute codex login e conclua o fluxo
+
+654
+00:20:08.100 --> 00:20:10.644
+de navegador para entrar com ChatGPT.
+
+655
+00:20:10.644 --> 00:20:11.924
+Se optar por API,
+
+656
+00:20:11.924 --> 00:20:14.364
+a chave precisa estar na variável
+
+657
+00:20:14.577 --> 00:20:15.611
+OPENAI_API_KEY;
+
+658
+00:20:15.611 --> 00:20:16.644
+encaminhe-a
+
+659
+00:20:16.644 --> 00:20:18.064
+pela entrada padrão,
+
+660
+00:20:18.064 --> 00:20:20.284
+sem digitá-la no comando.
+
+661
+00:20:20.604 --> 00:20:23.804
+Um arquivo .env sozinho não autentica o
+
+662
+00:20:23.804 --> 00:20:24.804
+Codex:
+
+663
+00:20:24.804 --> 00:20:28.004
+algum mecanismo deve carregar a variável.
+
+664
+00:20:28.004 --> 00:20:29.584
+Por que isso importa?
+
+665
+00:20:29.584 --> 00:20:31.404
+Colar a chave em exemplos,
+
+666
+00:20:31.404 --> 00:20:34.284
+mensagens ou histórico pode expor a conta.
+
+667
+00:20:34.284 --> 00:20:36.844
+Também é possível estar autenticado pelo método
+
+668
+00:20:36.844 --> 00:20:39.664
+errado e consumir uma modalidade diferente da
+
+669
+00:20:39.664 --> 00:20:40.864
+esperada.
+
+670
+00:20:40.944 --> 00:20:42.764
+Pontos para lembrar:
+
+671
+00:20:42.764 --> 00:20:45.784
+codex login; codex login status;
+
+672
+00:20:45.784 --> 00:20:47.144
+entrada padrão;
+
+673
+00:20:47.144 --> 00:20:48.504
+conta ativa.
+
+674
+00:20:48.504 --> 00:20:49.744
+Vamos a um exemplo.
+
+675
+00:20:49.744 --> 00:20:52.710
+Para API, o comando documentado é
+
+676
+00:20:52.710 --> 00:20:53.715
+printenv
+
+677
+00:20:53.715 --> 00:20:54.721
+OPENAI_API_KEY
+
+678
+00:20:54.721 --> 00:20:55.727
+|
+
+679
+00:20:55.727 --> 00:20:56.733
+codex
+
+680
+00:20:56.733 --> 00:20:57.738
+login
+
+681
+00:20:57.738 --> 00:20:58.744
+--with-api-key.
+
+682
+00:20:58.744 --> 00:21:01.144
+Ele envia o valor diretamente ao programa,
+
+683
+00:21:01.144 --> 00:21:02.244
+em vez de mostrar a chave na
+
+684
+00:21:02.244 --> 00:21:03.144
+tela.
+
+685
+00:21:03.144 --> 00:21:04.364
+Agora é sua vez.
+
+686
+00:21:04.364 --> 00:21:05.444
+Escolha um método,
+
+687
+00:21:05.444 --> 00:21:07.904
+conclua o login e execute codex login
+
+688
+00:21:07.904 --> 00:21:08.884
+status.
+
+689
+00:21:08.884 --> 00:21:10.844
+Registre apenas “ChatGPT”
+
+690
+00:21:11.064 --> 00:21:13.924
+ou “API” na ficha do projeto.
+
+691
+00:21:13.924 --> 00:21:15.984
+Entre na pasta antes de pedir.
+
+692
+00:21:15.984 --> 00:21:17.484
+A pasta de trabalho é a bancada
+
+693
+00:21:17.484 --> 00:21:18.684
+da tarefa.
+
+694
+00:21:18.684 --> 00:21:19.504
+Crie uma área pequena,
+
+695
+00:21:19.504 --> 00:21:20.864
+com arquivos de treino,
+
+696
+00:21:20.864 --> 00:21:22.944
+antes de permitir mudanças.
+
+697
+00:21:22.944 --> 00:21:25.564
+Um README.md descreve
+
+698
+00:21:25.604 --> 00:21:26.804
+a
+
+699
+00:21:27.024 --> 00:21:28.928
+finalidade para pessoas;
+
+700
+00:21:29.568 --> 00:21:33.148
+AGENTS.md dá instruções operacionais ao agente.
+
+701
+00:21:33.148 --> 00:21:34.848
+Você não precisa abrir sua pasta pessoal
+
+702
+00:21:34.848 --> 00:21:36.668
+inteira para experimentar.
+
+703
+00:21:36.828 --> 00:21:38.228
+Por que isso importa?
+
+704
+00:21:38.228 --> 00:21:41.288
+Um escopo pequeno reduz ambiguidade e facilita
+
+705
+00:21:41.288 --> 00:21:42.808
+revisar diferenças.
+
+706
+00:21:42.808 --> 00:21:44.288
+Quando algo sai errado,
+
+707
+00:21:44.288 --> 00:21:45.988
+fica claro quais arquivos deveriam ter sido
+
+708
+00:21:45.988 --> 00:21:47.188
+afetados.
+
+709
+00:21:47.808 --> 00:21:49.208
+Pontos para lembrar:
+
+710
+00:21:49.208 --> 00:21:50.548
+Escopo local;
+
+711
+00:21:50.548 --> 00:21:51.568
+README;
+
+712
+00:21:51.568 --> 00:21:52.423
+AGENTS; arquivos de entrada.
+
+713
+00:21:52.423 --> 00:21:54.068
+Vamos a
+
+714
+00:21:54.108 --> 00:21:55.088
+um exemplo.
+
+715
+00:21:55.088 --> 00:21:56.458
+O projeto possui
+
+716
+00:21:56.458 --> 00:21:58.208
+README.md e
+
+717
+00:21:58.748 --> 00:21:59.948
+entradas/reuniao.txt.
+
+718
+00:22:00.048 --> 00:22:02.308
+A primeira tarefa é explicar esses dois
+
+719
+00:22:02.308 --> 00:22:03.328
+arquivos.
+
+720
+00:22:03.328 --> 00:22:05.028
+Não há necessidade de acesso a documentos
+
+721
+00:22:05.028 --> 00:22:07.728
+pessoais nem a outros projetos.
+
+722
+00:22:07.768 --> 00:22:09.048
+Agora é sua vez.
+
+723
+00:22:09.048 --> 00:22:10.348
+No Bash:
+
+724
+00:22:10.873 --> 00:22:12.073
+mkdir
+
+725
+00:22:12.318 --> 00:22:13.518
+-p
+
+726
+00:22:13.763 --> 00:22:14.963
+~/projetos/meu-primeiro-projeto.
+
+727
+00:22:15.208 --> 00:22:16.628
+Entre com
+
+728
+00:22:16.675 --> 00:22:17.681
+cd
+
+729
+00:22:17.681 --> 00:22:18.688
+~/projetos/meu-primeiro-projeto
+
+730
+00:22:18.688 --> 00:22:20.048
+e inicie
+
+731
+00:22:20.328 --> 00:22:21.428
+codex.
+
+732
+00:22:21.428 --> 00:22:24.108
+Faça uma primeira tarefa de leitura.
+
+733
+00:22:24.108 --> 00:22:26.188
+Comece solicitando inspeção:
+
+734
+00:22:26.188 --> 00:22:27.588
+listar estrutura,
+
+735
+00:22:27.588 --> 00:22:30.348
+ler instruções e explicar pendências.
+
+736
+00:22:30.528 --> 00:22:32.248
+Peça que o agente cite quais arquivos
+
+737
+00:22:32.248 --> 00:22:33.268
+utilizou.
+
+738
+00:22:33.268 --> 00:22:34.588
+Depois de conferir,
+
+739
+00:22:34.588 --> 00:22:36.908
+autorize uma alteração pequena e nomeada,
+
+740
+00:22:36.908 --> 00:22:40.408
+como criar plano.md com três próximos passos.
+
+741
+00:22:40.408 --> 00:22:41.648
+Por que isso importa?
+
+742
+00:22:41.648 --> 00:22:44.528
+Separar diagnóstico e alteração cria uma referência
+
+743
+00:22:44.528 --> 00:22:45.628
+para a revisão.
+
+744
+00:22:45.628 --> 00:22:48.212
+Você aprende o fluxo sem misturar instalação,
+
+745
+00:22:48.212 --> 00:22:51.712
+grande refatoração e publicação numa única tentativa.
+
+746
+00:22:51.772 --> 00:22:53.332
+Pontos para lembrar:
+
+747
+00:22:53.332 --> 00:22:54.332
+Inspecionar;
+
+748
+00:22:54.332 --> 00:22:55.232
+planejar;
+
+749
+00:22:55.232 --> 00:22:57.132
+alterar; validar.
+
+750
+00:22:57.132 --> 00:22:58.432
+Vamos a um exemplo.
+
+751
+00:22:58.432 --> 00:22:59.712
+Pedido inicial:
+
+752
+00:22:59.712 --> 00:23:00.652
+“Leia
+
+753
+00:23:00.652 --> 00:23:02.572
+AGENTS.md e
+
+754
+00:23:02.632 --> 00:23:03.512
+README.md.
+
+755
+00:23:03.512 --> 00:23:05.432
+Explique o propósito e liste o que
+
+756
+00:23:05.432 --> 00:23:07.372
+falta, sem editar.”
+
+757
+00:23:07.372 --> 00:23:09.712
+Segundo pedido: “Crie somente plano.md,
+
+758
+00:23:09.712 --> 00:23:11.792
+com três ações e uma verificação para
+
+759
+00:23:11.792 --> 00:23:12.772
+cada.”
+
+760
+00:23:12.772 --> 00:23:14.012
+Agora é sua vez.
+
+761
+00:23:14.012 --> 00:23:16.372
+Abra plano.md no editor e confira se
+
+762
+00:23:16.372 --> 00:23:18.592
+os passos se apoiam no projeto real.
+
+763
+00:23:18.592 --> 00:23:21.372
+Peça correção específica se o agente pressupôs
+
+764
+00:23:21.372 --> 00:23:23.232
+arquivos inexistentes.
+
+765
+00:23:24.972 --> 00:23:27.232
+Use permissões e recuperação.
+
+766
+00:23:27.272 --> 00:23:29.672
+As permissões do cliente controlam acesso a
+
+767
+00:23:29.672 --> 00:23:32.072
+arquivos, rede e execução.
+
+768
+00:23:32.072 --> 00:23:35.452
+Instruções em linguagem natural orientam o comportamento,
+
+769
+00:23:35.452 --> 00:23:38.132
+mas não substituem isolamento técnico.
+
+770
+00:23:38.132 --> 00:23:40.212
+Comece com permissões restritas à pasta de
+
+771
+00:23:40.212 --> 00:23:41.412
+treino.
+
+772
+00:23:41.432 --> 00:23:43.692
+Não ensine a remover todas as proteções
+
+773
+00:23:43.692 --> 00:23:46.372
+para contornar qualquer erro.
+
+774
+00:23:46.412 --> 00:23:47.732
+Por que isso importa?
+
+775
+00:23:47.732 --> 00:23:49.952
+Recuperar uma alteração exige saber o que
+
+776
+00:23:49.952 --> 00:23:51.692
+existia antes.
+
+777
+00:23:51.892 --> 00:23:54.312
+Git e cópias de arquivos oferecem pontos
+
+778
+00:23:54.312 --> 00:23:55.532
+de retorno;
+
+779
+00:23:55.532 --> 00:23:57.172
+eles serão praticados adiante.
+
+780
+00:23:57.772 --> 00:23:59.392
+Leia o que o comando fará antes
+
+781
+00:23:59.392 --> 00:24:01.052
+de ampliar permissões.
+
+782
+00:24:01.052 --> 00:24:02.492
+Pontos para lembrar:
+
+783
+00:24:02.492 --> 00:24:05.232
+Permissão mínima; alterações pequenas;
+
+784
+00:24:05.332 --> 00:24:06.532
+comparação;
+
+785
+00:24:06.532 --> 00:24:07.472
+ponto de retorno.
+
+786
+00:24:07.840 --> 00:24:09.320
+Vamos a um exemplo.
+
+787
+00:24:09.320 --> 00:24:11.180
+O agente pede acesso externo para consultar
+
+788
+00:24:11.180 --> 00:24:12.440
+a documentação.
+
+789
+00:24:12.440 --> 00:24:15.580
+Avalie essa necessidade separadamente de permissões para
+
+790
+00:24:15.580 --> 00:24:18.060
+apagar arquivos ou enviar mensagens.
+
+791
+00:24:18.820 --> 00:24:20.100
+Agora é sua vez.
+
+792
+00:24:20.100 --> 00:24:22.660
+Escreva no AGENTS.md que resultados devem vir
+
+793
+00:24:22.660 --> 00:24:23.860
+com verificação
+
+794
+00:24:23.860 --> 00:24:26.040
+observada e que a tarefa não autoriza
+
+795
+00:24:26.040 --> 00:24:27.240
+publicar.
+
+796
+00:24:27.340 --> 00:24:30.660
+Revise o diff quando Git estiver ativo.
+
+797
+00:24:30.660 --> 00:24:32.180
+Vamos ao laboratório.
+
+798
+00:24:32.578 --> 00:24:34.191
+Primeiro projeto acompanhado.
+
+799
+00:24:34.191 --> 00:24:35.266
+Passo 1.
+
+800
+00:24:35.266 --> 00:24:39.030
+Prepare a pasta meu-primeiro-projeto e um README.md
+
+801
+00:24:39.030 --> 00:24:40.643
+sem informações privadas.
+
+802
+00:24:40.643 --> 00:24:41.718
+Passo 2.
+
+803
+00:24:41.718 --> 00:24:45.482
+Confira a instalação e a autenticação conforme
+
+804
+00:24:45.482 --> 00:24:47.633
+os comandos desta aula.
+
+805
+00:24:47.633 --> 00:24:48.708
+Passo 3.
+
+806
+00:24:48.708 --> 00:24:52.472
+Inicie Codex nessa pasta e peça uma
+
+807
+00:24:52.472 --> 00:24:54.085
+análise sem alterações.
+
+808
+00:24:54.085 --> 00:24:55.161
+Passo 4.
+
+809
+00:24:55.161 --> 00:24:56.774
+Autorize criar plano.md,
+
+810
+00:24:56.774 --> 00:25:00.520
+leia o arquivo e confira se respeita
+
+811
+00:25:00.520 --> 00:25:01.940
+o README.
+
+812
+00:25:01.940 --> 00:25:03.160
+Antes de avançar,
+
+813
+00:25:03.160 --> 00:25:04.780
+pense nesta pergunta.
+
+814
+00:25:04.780 --> 00:25:06.440
+Codex não encontrou
+
+815
+00:25:06.440 --> 00:25:07.020
+README.md.
+
+816
+00:25:07.020 --> 00:25:09.740
+O primeiro passo é aumentar o raciocínio?
+
+817
+00:25:09.740 --> 00:25:10.440
+A resposta é:
+
+818
+00:25:10.440 --> 00:25:11.580
+Não.
+
+819
+00:25:11.580 --> 00:25:13.400
+Confira o diretório atual,
+
+820
+00:25:13.400 --> 00:25:14.820
+o nome do arquivo e a permissão
+
+821
+00:25:14.820 --> 00:25:16.100
+de leitura.
+
+822
+00:25:16.100 --> 00:25:18.160
+Se você consegue explicar isso com suas
+
+823
+00:25:18.160 --> 00:25:20.741
+palavras e mostrar o resultado do exercício,
+
+824
+00:25:20.741 --> 00:25:22.901
+pode seguir para a próxima etapa.
+
+825
+00:25:23.101 --> 00:25:24.221
+Módulo 4.
+
+826
+00:25:24.221 --> 00:25:25.201
+Pastas,
+
+827
+00:25:25.201 --> 00:25:27.001
+Markdown e segredos.
+
+828
+00:25:27.001 --> 00:25:29.141
+Nosso objetivo é Montar a casa digital
+
+829
+00:25:29.141 --> 00:25:32.141
+e separar conhecimento de credenciais.
+
+830
+00:25:32.421 --> 00:25:34.941
+Ao final, vamos fazer o exercício:
+
+831
+00:25:35.141 --> 00:25:37.781
+Organize seu segundo cérebro operacional.
+
+832
+00:25:38.061 --> 00:25:40.521
+Uma pasta representa um contexto.
+
+833
+00:25:40.521 --> 00:25:42.881
+O símbolo ~ representa a pasta pessoal
+
+834
+00:25:42.881 --> 00:25:44.101
+no Bash.
+
+835
+00:25:44.101 --> 00:25:47.521
+Dentro dela, projetos reúne trabalhos independentes.
+
+836
+00:25:47.521 --> 00:25:50.181
+Use nomes claros e evite misturar documentos
+
+837
+00:25:50.181 --> 00:25:51.881
+de clientes diferentes.
+
+838
+00:25:52.161 --> 00:25:55.501
+A pasta config guarda conhecimento transversal;
+
+839
+00:25:55.701 --> 00:25:58.221
+cada projeto mantém suas próprias entradas e
+
+840
+00:25:58.221 --> 00:25:59.421
+resultados.
+
+841
+00:25:59.581 --> 00:26:00.861
+Por que isso importa?
+
+842
+00:26:00.861 --> 00:26:03.541
+Contextos separados ajudam a limitar o que
+
+843
+00:26:03.541 --> 00:26:06.101
+a IA precisa ler.
+
+844
+00:26:06.101 --> 00:26:08.821
+Uma pasta cheia de assuntos não relacionados
+
+845
+00:26:08.821 --> 00:26:12.041
+aumenta ruído e torna difícil explicar de
+
+846
+00:26:12.041 --> 00:26:13.561
+onde veio uma conclusão.
+
+847
+00:26:13.561 --> 00:26:15.221
+Pontos para lembrar:
+
+848
+00:26:15.481 --> 00:26:16.821
+Pasta pessoal;
+
+849
+00:26:16.821 --> 00:26:17.881
+projetos;
+
+850
+00:26:17.881 --> 00:26:20.421
+contexto; entradas e saídas.
+
+851
+00:26:20.461 --> 00:26:22.021
+Vamos a um exemplo.
+
+852
+00:26:22.441 --> 00:26:25.821
+Em ~/projetos/website ficam os arquivos do site.
+
+853
+00:26:25.821 --> 00:26:28.821
+Em ~/projetos/estudos ficam experimentos.
+
+854
+00:26:28.821 --> 00:26:31.303
+No Windows, o gerenciador pode mostrar caminhos
+
+855
+00:26:31.303 --> 00:26:32.503
+como
+
+856
+00:26:33.483 --> 00:26:34.683
+C:\Users\SeuNome\projetos.
+
+857
+00:26:35.423 --> 00:26:36.743
+Agora é sua vez.
+
+858
+00:26:36.743 --> 00:26:39.583
+Desenhe a árvore antes de criar arquivos.
+
+859
+00:26:40.323 --> 00:26:42.123
+Escolha um único projeto de treino e
+
+860
+00:26:42.123 --> 00:26:44.423
+uma única pasta global config.
+
+861
+00:26:44.723 --> 00:26:47.063
+Markdown é texto organizado.
+
+862
+00:26:47.063 --> 00:26:50.143
+Markdown usa sinais simples para organizar texto:
+
+863
+00:26:50.143 --> 00:26:51.203
+# cria título,
+
+864
+00:26:51.203 --> 00:26:53.603
+## cria subtítulo e um hífen inicia
+
+865
+00:26:53.603 --> 00:26:55.163
+item de lista.
+
+866
+00:26:55.163 --> 00:26:56.923
+O arquivo continua sendo texto,
+
+867
+00:26:56.923 --> 00:26:59.463
+legível mesmo sem um editor especial.
+
+868
+00:26:59.463 --> 00:27:01.283
+O nome termina em .md.
+
+869
+00:27:01.283 --> 00:27:04.083
+Você não precisa escrever código para registrar
+
+870
+00:27:04.083 --> 00:27:05.683
+instruções claras.
+
+871
+00:27:05.683 --> 00:27:07.083
+Por que isso importa?
+
+872
+00:27:07.083 --> 00:27:08.323
+Arquivos pequenos,
+
+873
+00:27:08.323 --> 00:27:11.003
+nomeados e fáceis de editar duram mais
+
+874
+00:27:11.003 --> 00:27:12.663
+que uma conversa perdida.
+
+875
+00:27:12.663 --> 00:27:15.023
+Eles podem ser revisados por pessoas e
+
+876
+00:27:15.023 --> 00:27:16.963
+consultados por agentes.
+
+877
+00:27:16.963 --> 00:27:18.763
+O valor vem da clareza,
+
+878
+00:27:18.763 --> 00:27:20.683
+não de uma formatação elaborada.
+
+879
+00:27:20.683 --> 00:27:21.703
+Pontos para lembrar:
+
+880
+00:27:21.703 --> 00:27:23.363
+Título; lista; bloco
+
+881
+00:27:23.363 --> 00:27:24.243
+de código; link;
+
+882
+00:27:24.243 --> 00:27:25.223
+texto
+
+883
+00:27:25.223 --> 00:27:26.203
+simples.
+
+884
+00:27:26.203 --> 00:27:27.363
+Vamos a um exemplo.
+
+885
+00:27:27.363 --> 00:27:28.283
+Um README pode conter:
+
+886
+00:27:28.283 --> 00:27:29.483
+propósito,
+
+887
+00:27:29.943 --> 00:27:30.443
+arquivos de entrada,
+
+888
+00:27:30.403 --> 00:27:31.603
+resultado
+
+889
+00:27:31.603 --> 00:27:32.623
+esperado e como verificar.
+
+890
+00:27:32.623 --> 00:27:33.683
+Quem
+
+891
+00:27:33.683 --> 00:27:35.163
+chegar depois entende
+
+892
+00:27:35.363 --> 00:27:38.523
+a tarefa sem depender da conversa original.
+
+893
+00:27:38.523 --> 00:27:39.763
+Agora é sua vez.
+
+894
+00:27:39.763 --> 00:27:40.963
+Abra
+
+895
+00:27:41.493 --> 00:27:42.693
+materiais/README-projeto.md.
+
+896
+00:27:43.043 --> 00:27:44.844
+Copie o modelo para seu projeto e
+
+897
+00:27:44.844 --> 00:27:47.584
+substitua cada campo por informação real ou
+
+898
+00:27:47.584 --> 00:27:48.884
+“a definir”.
+
+899
+00:27:48.884 --> 00:27:51.144
+Cada arquivo tem um trabalho.
+
+900
+00:27:51.584 --> 00:27:54.944
+memoria.md registra preferências estáveis;
+
+901
+00:27:55.724 --> 00:27:58.284
+decisoes.md explica escolhas;
+
+902
+00:27:58.784 --> 00:28:01.084
+dicas.md guarda procedimentos úteis;
+
+903
+00:28:02.204 --> 00:28:05.204
+falhas.md documenta problemas e correções.
+
+904
+00:28:05.224 --> 00:28:07.924
+Não coloque tudo em um documento gigante.
+
+905
+00:28:07.924 --> 00:28:09.344
+Quando uma decisão muda,
+
+906
+00:28:09.344 --> 00:28:11.324
+registre data e motivo
+
+907
+00:28:11.324 --> 00:28:13.504
+para não manter regras contraditórias.
+
+908
+00:28:14.624 --> 00:28:16.244
+Por que isso importa?
+
+909
+00:28:16.304 --> 00:28:19.264
+Separar funções facilita consultar só o necessário.
+
+910
+00:28:19.264 --> 00:28:21.364
+Um histórico de falhas não deveria virar
+
+911
+00:28:21.364 --> 00:28:23.664
+uma lista de comandos obrigatórios em toda
+
+912
+00:28:23.664 --> 00:28:24.784
+tarefa.
+
+913
+00:28:24.784 --> 00:28:28.064
+Conhecimento consultável e instruções permanentes são coisas
+
+914
+00:28:28.064 --> 00:28:29.264
+diferentes.
+
+915
+00:28:29.264 --> 00:28:30.884
+Pontos para lembrar:
+
+916
+00:28:30.884 --> 00:28:32.064
+Memória seletiva;
+
+917
+00:28:32.064 --> 00:28:33.444
+decisões datadas;
+
+918
+00:28:33.444 --> 00:28:34.424
+procedimento;
+
+919
+00:28:34.424 --> 00:28:35.384
+histórico.
+
+920
+00:28:35.384 --> 00:28:36.944
+Vamos a um exemplo.
+
+921
+00:28:37.124 --> 00:28:39.984
+“Prefiro relatórios curtos” é preferência.
+
+922
+00:28:39.984 --> 00:28:41.884
+“Escolhemos CSV por ser compatível com a
+
+923
+00:28:41.884 --> 00:28:44.464
+planilha da equipe” é decisão.
+
+924
+00:28:44.464 --> 00:28:46.364
+“O serviço parou sem supervisão”
+
+925
+00:28:46.364 --> 00:28:47.584
+pertence às falhas.
+
+926
+00:28:47.584 --> 00:28:48.764
+Agora é sua vez.
+
+927
+00:28:48.764 --> 00:28:51.384
+Distribua cinco notas fictícias entre os quatro
+
+928
+00:28:51.384 --> 00:28:52.584
+arquivos.
+
+929
+00:28:52.584 --> 00:28:53.844
+Para cada uma,
+
+930
+00:28:53.844 --> 00:28:55.244
+explique por que aquele é o lugar
+
+931
+00:28:55.244 --> 00:28:55.844
+adequado.
+
+932
+00:28:56.300 --> 00:28:59.260
+Segredos não são conhecimento compartilhável.
+
+933
+00:28:59.420 --> 00:29:00.540
+Um arquivo
+
+934
+00:29:00.540 --> 00:29:03.080
+.env pode guardar variáveis como
+
+935
+00:29:03.450 --> 00:29:04.650
+TELEGRAM_BOT_TOKEN
+
+936
+00:29:04.720 --> 00:29:05.920
+ou
+
+937
+00:29:06.080 --> 00:29:07.080
+DATABASE_URL.
+
+938
+00:29:07.080 --> 00:29:08.440
+Ele não é criptografado:
+
+939
+00:29:08.440 --> 00:29:10.280
+qualquer pessoa com acesso ao arquivo pode
+
+940
+00:29:10.280 --> 00:29:11.080
+lê-lo.
+
+941
+00:29:11.080 --> 00:29:13.640
+Use permissões adequadas e nunca inclua valores
+
+942
+00:29:13.640 --> 00:29:15.280
+reais em screenshots,
+
+943
+00:29:15.280 --> 00:29:17.850
+exemplos de curso ou arquivos enviados à
+
+944
+00:29:17.850 --> 00:29:19.660
+IA sem necessidade.
+
+945
+00:29:20.160 --> 00:29:21.480
+Por que isso importa?
+
+946
+00:29:21.480 --> 00:29:23.260
+Credenciais permitem agir em nome de uma
+
+947
+00:29:23.260 --> 00:29:24.460
+conta.
+
+948
+00:29:24.560 --> 00:29:26.130
+Separar o modelo
+
+949
+00:29:26.130 --> 00:29:28.160
+.env.example, sem valores reais,
+
+950
+00:29:28.160 --> 00:29:29.980
+do .env local
+
+951
+00:29:29.980 --> 00:29:33.700
+permite compartilhar a estrutura sem distribuir acesso.
+
+952
+00:29:33.820 --> 00:29:35.160
+Pontos para lembrar:
+
+953
+00:29:35.160 --> 00:29:36.120
+Variável;
+
+954
+00:29:36.120 --> 00:29:37.320
+segredo;
+
+955
+00:29:37.860 --> 00:29:40.640
+.env.example; leitura em tempo de execução.
+
+956
+00:29:40.640 --> 00:29:41.780
+Vamos a um exemplo.
+
+957
+00:29:41.780 --> 00:29:43.260
+O kit inclui
+
+958
+00:29:45.200 --> 00:29:46.400
+TELEGRAM_BOT_TOKEN=preencha_localmente.
+
+959
+00:29:48.020 --> 00:29:49.720
+O aluno substitui isso apenas em sua
+
+960
+00:29:49.720 --> 00:29:51.120
+cópia privada.
+
+961
+00:29:51.120 --> 00:29:53.440
+Nenhum bot fica autenticado com esse exemplo.
+
+962
+00:29:53.440 --> 00:29:54.780
+Agora é sua vez.
+
+963
+00:29:54.780 --> 00:29:56.200
+Crie .env.example
+
+964
+00:29:56.540 --> 00:30:00.020
+com nomes das variáveis e valores fictícios.
+
+965
+00:30:00.080 --> 00:30:02.700
+Mantenha .env fora do repositório e nunca
+
+966
+00:30:02.700 --> 00:30:04.720
+cole sua chave no chat.
+
+967
+00:30:04.760 --> 00:30:06.900
+Ignore antes do primeiro commit.
+
+968
+00:30:07.067 --> 00:30:09.460
+O .gitignore lista arquivos que Git deve
+
+969
+00:30:09.460 --> 00:30:12.300
+ignorar quando ainda não são rastreados.
+
+970
+00:30:12.540 --> 00:30:14.040
+Inclua .env,
+
+971
+00:30:14.040 --> 00:30:16.809
+variantes privadas e pastas temporárias.
+
+972
+00:30:16.809 --> 00:30:19.329
+Mantenha uma exceção explícita para
+
+973
+00:30:19.349 --> 00:30:20.269
+.env.example.
+
+974
+00:30:20.269 --> 00:30:21.809
+Antes de salvar uma versão,
+
+975
+00:30:21.809 --> 00:30:24.889
+examine git status e os arquivos preparados.
+
+976
+00:30:24.889 --> 00:30:26.289
+Por que isso importa?
+
+977
+00:30:26.289 --> 00:30:28.029
+Ignorar depois não apaga um segredo do
+
+978
+00:30:28.029 --> 00:30:28.929
+histórico.
+
+979
+00:30:28.929 --> 00:30:30.189
+Se a chave vazou,
+
+980
+00:30:30.189 --> 00:30:32.349
+a primeira correção é revogar ou rotacionar
+
+981
+00:30:32.349 --> 00:30:33.689
+na origem;
+
+982
+00:30:33.789 --> 00:30:35.809
+apagar a linha do arquivo não invalida
+
+983
+00:30:35.809 --> 00:30:37.569
+uma cópia já vista.
+
+984
+00:30:37.569 --> 00:30:38.809
+Pontos para lembrar:
+
+985
+00:30:38.809 --> 00:30:40.289
+Arquivos rastreados;
+
+986
+00:30:40.289 --> 00:30:41.789
+padrões de exclusão;
+
+987
+00:30:41.789 --> 00:30:43.449
+revisão de alterações;
+
+988
+00:30:43.449 --> 00:30:44.549
+revogação.
+
+989
+00:30:44.549 --> 00:30:45.849
+Vamos a um exemplo.
+
+990
+00:30:45.849 --> 00:30:47.429
+Padrões úteis:
+
+991
+00:30:47.954 --> 00:30:50.189
+.env, .env.*, !.env.example,
+
+992
+00:30:50.189 --> 00:30:50.689
+__pycache__/.
+
+993
+00:30:50.209 --> 00:30:51.409
+Para
+
+994
+00:30:51.509 --> 00:30:53.309
+descobrir qual regra se aplica,
+
+995
+00:30:53.309 --> 00:30:55.149
+use git check-ignore -v .env.
+
+996
+00:30:55.149 --> 00:30:56.349
+Agora
+
+997
+00:30:56.409 --> 00:30:56.909
+é sua vez.
+
+998
+00:30:56.629 --> 00:30:57.829
+Copie
+
+999
+00:30:59.059 --> 00:31:00.259
+materiais/gitignore.txt
+
+1000
+00:31:00.569 --> 00:31:01.759
+como
+
+1001
+00:31:01.759 --> 00:31:04.429
+.gitignore antes de git add.
+
+1002
+00:31:04.429 --> 00:31:05.629
+Confira
+
+1003
+00:31:05.629 --> 00:31:08.689
+que .env.example continua disponível e .env não
+
+1004
+00:31:08.689 --> 00:31:11.009
+aparece entre novos arquivos.
+
+1005
+00:31:11.109 --> 00:31:13.029
+Faça uma limpeza de contexto.
+
+1006
+00:31:13.029 --> 00:31:16.409
+A IA não lê automaticamente todo arquivo
+
+1007
+00:31:16.409 --> 00:31:17.689
+Markdown existente no computador.
+
+1008
+00:31:17.689 --> 00:31:18.889
+Diga
+
+1009
+00:31:18.889 --> 00:31:22.379
+quais documentos consultar e mantenha referências no
+
+1010
+00:31:22.379 --> 00:31:24.789
+AGENTS.md quando forem necessárias.
+
+1011
+00:31:25.049 --> 00:31:26.589
+Antes de uma tarefa,
+
+1012
+00:31:26.589 --> 00:31:28.529
+remova dados irrelevantes da cópia de trabalho
+
+1013
+00:31:28.529 --> 00:31:31.089
+e atualize decisões vencidas.
+
+1014
+00:31:31.869 --> 00:31:33.129
+Por que isso importa?
+
+1015
+00:31:33.129 --> 00:31:34.759
+Memória útil precisa
+
+1016
+00:31:34.759 --> 00:31:37.419
+ser encontrada e estar correta.
+
+1017
+00:31:37.479 --> 00:31:39.859
+Um arquivo antigo pode atrapalhar mais que
+
+1018
+00:31:39.859 --> 00:31:41.179
+não ter memória se
+
+1019
+00:31:41.179 --> 00:31:43.359
+trouxer endereço de serviço ou processo que
+
+1020
+00:31:43.359 --> 00:31:44.239
+já mudou.
+
+1021
+00:31:44.239 --> 00:31:45.879
+Pontos para lembrar:
+
+1022
+00:31:46.279 --> 00:31:47.919
+Seleção de contexto;
+
+1023
+00:31:48.259 --> 00:31:50.419
+data; fonte de verdade;
+
+1024
+00:31:50.419 --> 00:31:51.779
+revisão periódica.
+
+1025
+00:31:51.779 --> 00:31:53.019
+Vamos a um exemplo.
+
+1026
+00:31:53.019 --> 00:31:54.639
+Ao iniciar um relatório,
+
+1027
+00:31:54.639 --> 00:31:56.839
+peça leitura de README.md e
+
+1028
+00:31:56.839 --> 00:31:58.599
+da decisão sobre formato.
+
+1029
+00:31:58.599 --> 00:32:00.819
+Não carregue listas de contatos ou credenciais
+
+1030
+00:32:00.819 --> 00:32:02.759
+porque estão na mesma pasta.
+
+1031
+00:32:02.759 --> 00:32:04.399
+Agora é sua vez.
+
+1032
+00:32:04.459 --> 00:32:06.779
+Acrescente ao README uma seção “Leia primeiro”
+
+1033
+00:32:06.779 --> 00:32:08.939
+com três caminhos reais.
+
+1034
+00:32:09.479 --> 00:32:11.639
+Abra cada caminho e confira se descreve
+
+1035
+00:32:11.639 --> 00:32:13.259
+a situação atual.
+
+1036
+00:32:13.499 --> 00:32:14.919
+Vamos ao laboratório.
+
+1037
+00:32:14.919 --> 00:32:17.679
+Organize seu segundo cérebro operacional.
+
+1038
+00:32:17.719 --> 00:32:18.939
+Passo 1.
+
+1039
+00:32:18.939 --> 00:32:20.379
+Crie config e
+
+1040
+00:32:20.379 --> 00:32:22.639
+meu-primeiro-projeto dentro de projetos,
+
+1041
+00:32:22.639 --> 00:32:24.939
+usando gerenciador de arquivos ou Bash.
+
+1042
+00:32:24.939 --> 00:32:26.099
+Passo 2.
+
+1043
+00:32:26.099 --> 00:32:27.379
+Na pasta config,
+
+1044
+00:32:27.379 --> 00:32:28.474
+crie
+
+1045
+00:32:28.474 --> 00:32:29.449
+memoria.md,
+
+1046
+00:32:29.449 --> 00:32:30.424
+falhas.md,
+
+1047
+00:32:30.424 --> 00:32:31.399
+dicas.md
+
+1048
+00:32:31.399 --> 00:32:32.559
+e
+
+1049
+00:32:32.559 --> 00:32:34.739
+decisoes.md a partir do kit.
+
+1050
+00:32:34.739 --> 00:32:35.859
+Passo 3.
+
+1051
+00:32:35.859 --> 00:32:36.979
+No projeto,
+
+1052
+00:32:36.979 --> 00:32:38.179
+acrescente
+
+1053
+00:32:38.485 --> 00:32:39.685
+README.md,
+
+1054
+00:32:39.692 --> 00:32:40.892
+AGENTS.md
+
+1055
+00:32:40.899 --> 00:32:42.559
+e .gitignore.
+
+1056
+00:32:42.579 --> 00:32:43.679
+Passo 4.
+
+1057
+00:32:43.679 --> 00:32:45.239
+Revise com a tabela da aula:
+
+1058
+00:32:45.239 --> 00:32:46.899
+cada arquivo tem um papel e nenhum
+
+1059
+00:32:46.899 --> 00:32:48.879
+segredo aparece nos documentos.
+
+1060
+00:32:48.879 --> 00:32:50.039
+Antes de avançar,
+
+1061
+00:32:50.039 --> 00:32:51.479
+pense nesta pergunta.
+
+1062
+00:32:51.479 --> 00:32:52.588
+Adicionar
+
+1063
+00:32:52.588 --> 00:32:55.848
+.env ao .gitignore remove automaticamente uma chave
+
+1064
+00:32:55.848 --> 00:32:57.128
+já publicada?
+
+1065
+00:32:57.128 --> 00:32:57.728
+A resposta é:
+
+1066
+00:32:57.728 --> 00:32:58.928
+Não.
+
+1067
+00:32:59.068 --> 00:33:00.768
+Revogue a chave exposta e corrija o
+
+1068
+00:33:00.768 --> 00:33:02.668
+histórico conforme o caso;
+
+1069
+00:33:02.668 --> 00:33:06.008
+ignorar só previne novos arquivos não rastreados.
+
+1070
+00:33:06.008 --> 00:33:07.688
+Se você consegue explicar isso com suas
+
+1071
+00:33:07.688 --> 00:33:10.728
+palavras e mostrar o resultado do exercício,
+
+1072
+00:33:10.728 --> 00:33:13.028
+pode seguir para a próxima etapa.
+
+1073
+00:33:13.028 --> 00:33:14.548
+Módulo 5.
+
+1074
+00:33:14.678 --> 00:33:16.008
+AGENTS, Skills e memória.
+
+1075
+00:33:16.008 --> 00:33:18.748
+Nosso objetivo é Criar instruções de projeto
+
+1076
+00:33:18.748 --> 00:33:20.708
+e uma capacidade reutilizável
+
+1077
+00:33:20.708 --> 00:33:22.748
+com critério de revisão.
+
+1078
+00:33:23.128 --> 00:33:25.608
+Ao final, vamos fazer o exercício:
+
+1079
+00:33:25.608 --> 00:33:27.748
+Sua primeira Skill de relatório.
+
+1080
+00:33:28.258 --> 00:33:29.458
+AGENTS.md
+
+1081
+00:33:29.488 --> 00:33:31.628
+orienta a execução.
+
+1082
+00:33:32.108 --> 00:33:34.128
+AGENTS.md é
+
+1083
+00:33:34.488 --> 00:33:36.648
+o arquivo de instruções que Codex descobre
+
+1084
+00:33:36.648 --> 00:33:38.668
+no escopo aplicável.
+
+1085
+00:33:38.668 --> 00:33:40.708
+Ele descreve como trabalhar:
+
+1086
+00:33:40.788 --> 00:33:42.228
+arquivos iniciais,
+
+1087
+00:33:42.348 --> 00:33:44.008
+comandos de verificação,
+
+1088
+00:33:44.088 --> 00:33:45.988
+limites e formato de entrega.
+
+1089
+00:33:45.988 --> 00:33:47.528
+Não precisa explicar toda a história da
+
+1090
+00:33:47.528 --> 00:33:50.508
+organização; prefira regras curtas que alterem uma
+
+1091
+00:33:50.508 --> 00:33:52.088
+decisão real.
+
+1092
+00:33:52.148 --> 00:33:53.548
+Por que isso importa?
+
+1093
+00:33:53.548 --> 00:33:56.608
+Instruções objetivas evitam repetir os mesmos detalhes
+
+1094
+00:33:56.608 --> 00:33:57.928
+em cada conversa.
+
+1095
+00:33:57.928 --> 00:33:59.268
+O arquivo deve ajudar o agente a
+
+1096
+00:33:59.268 --> 00:34:01.108
+escolher uma ação concreta,
+
+1097
+00:34:01.188 --> 00:34:03.648
+como verificar o relatório antes de considerá-lo
+
+1098
+00:34:03.648 --> 00:34:04.848
+finalizado.
+
+1099
+00:34:05.048 --> 00:34:06.388
+Pontos para lembrar:
+
+1100
+00:34:06.388 --> 00:34:07.948
+Instrução operacional;
+
+1101
+00:34:07.948 --> 00:34:08.908
+escopo;
+
+1102
+00:34:08.908 --> 00:34:10.168
+regra observável;
+
+1103
+00:34:10.168 --> 00:34:10.768
+concisão.
+
+1104
+00:34:11.140 --> 00:34:12.640
+Vamos a um exemplo.
+
+1105
+00:34:12.640 --> 00:34:14.080
+“Seja excelente”
+
+1106
+00:34:14.160 --> 00:34:15.820
+é difícil de testar.
+
+1107
+00:34:15.820 --> 00:34:17.900
+“Compare o total do relatório com vendas.csv
+
+1108
+00:34:17.900 --> 00:34:19.820
+e indique a diferença”
+
+1109
+00:34:19.940 --> 00:34:21.960
+define uma ação e sua evidência.
+
+1110
+00:34:21.960 --> 00:34:23.140
+Agora é sua vez.
+
+1111
+00:34:23.140 --> 00:34:24.560
+Escreva cinco regras.
+
+1112
+00:34:24.560 --> 00:34:25.640
+Para cada uma,
+
+1113
+00:34:25.640 --> 00:34:26.620
+pergunte:
+
+1114
+00:34:26.620 --> 00:34:28.820
+consigo observar se foi cumprida?
+
+1115
+00:34:29.180 --> 00:34:32.420
+Remova orientações que não mudam o trabalho.
+
+1116
+00:34:32.420 --> 00:34:34.860
+Global e projeto se complementam.
+
+1117
+00:34:34.860 --> 00:34:36.053
+Por
+
+1118
+00:34:36.053 --> 00:34:37.127
+padrão,
+
+1119
+00:34:37.127 --> 00:34:38.200
+~/.codex/AGENTS.md
+
+1120
+00:34:38.200 --> 00:34:40.140
+guarda instruções globais.
+
+1121
+00:34:40.140 --> 00:34:41.860
+No projeto,
+
+1122
+00:34:42.030 --> 00:34:44.820
+AGENTS.md acrescenta regras específicas;
+
+1123
+00:34:45.160 --> 00:34:47.840
+arquivos em pastas mais próximas podem prevalecer
+
+1124
+00:34:47.840 --> 00:34:49.620
+no escopo correspondente.
+
+1125
+00:34:50.670 --> 00:34:51.870
+AGENTS.override.md
+
+1126
+00:34:52.220 --> 00:34:54.040
+tem prioridade sobre
+
+1127
+00:34:54.040 --> 00:34:56.220
+AGENTS.md no mesmo nível.
+
+1128
+00:34:56.220 --> 00:34:58.540
+Isso não supera instruções de sistema,
+
+1129
+00:34:58.540 --> 00:35:01.660
+permissões ou a solicitação explícita da sessão.
+
+1130
+00:35:01.740 --> 00:35:02.960
+Por que isso importa?
+
+1131
+00:35:02.960 --> 00:35:04.280
+O caminho importa.
+
+1132
+00:35:04.280 --> 00:35:06.140
+Uma regra local pode não ser aplicada
+
+1133
+00:35:06.140 --> 00:35:07.100
+a outra pasta,
+
+1134
+00:35:07.100 --> 00:35:10.800
+e um arquivo override esquecido pode explicar
+
+1135
+00:35:10.800 --> 00:35:12.680
+um comportamento inesperado.
+
+1136
+00:35:12.760 --> 00:35:14.780
+Mantenha o global pequeno e deixe detalhes
+
+1137
+00:35:14.780 --> 00:35:16.260
+locais no projeto.
+
+1138
+00:35:16.260 --> 00:35:17.860
+Pontos para lembrar:
+
+1139
+00:35:18.360 --> 00:35:19.460
+Descoberta;
+
+1140
+00:35:19.460 --> 00:35:20.660
+hierarquia;
+
+1141
+00:35:21.000 --> 00:35:22.420
+escopo de diretório;
+
+1142
+00:35:22.420 --> 00:35:23.620
+override.
+
+1143
+00:35:23.840 --> 00:35:25.281
+Vamos a um exemplo.
+
+1144
+00:35:25.281 --> 00:35:26.441
+Global:
+
+1145
+00:35:26.441 --> 00:35:28.541
+“relate os testes executados”.
+
+1146
+00:35:29.101 --> 00:35:30.121
+Projeto:
+
+1147
+00:35:30.121 --> 00:35:32.161
+“valide o CSV com
+
+1148
+00:35:32.235 --> 00:35:33.821
+python3 validar.py”.
+
+1149
+00:35:33.821 --> 00:35:35.801
+As duas instruções colaboram;
+
+1150
+00:35:35.961 --> 00:35:37.521
+não é necessário repetir o script de
+
+1151
+00:35:37.521 --> 00:35:39.781
+cada projeto no arquivo global.
+
+1152
+00:35:39.861 --> 00:35:41.301
+Agora é sua vez.
+
+1153
+00:35:41.301 --> 00:35:43.241
+Peça ao Codex para resumir as instruções
+
+1154
+00:35:43.241 --> 00:35:44.301
+que carregou.
+
+1155
+00:35:44.301 --> 00:35:45.881
+Confira a resposta contra os arquivos reais
+
+1156
+00:35:45.881 --> 00:35:48.701
+antes de atribuir um erro ao modelo.
+
+1157
+00:35:48.701 --> 00:35:49.881
+Skills empacotam
+
+1158
+00:35:49.881 --> 00:35:51.081
+procedimentos.
+
+1159
+00:35:51.861 --> 00:35:54.161
+Uma Skill reúne instruções de uma atividade
+
+1160
+00:35:54.161 --> 00:35:57.121
+recorrente, com nome e descrição no início
+
+1161
+00:35:57.121 --> 00:35:58.021
+de SKILL.md.
+
+1162
+00:35:58.021 --> 00:35:59.021
+Pode
+
+1163
+00:35:59.021 --> 00:36:02.141
+incluir recursos e programas de apoio.
+
+1164
+00:36:02.141 --> 00:36:04.761
+Skills pessoais ficam em ~/.agents/skills;
+
+1165
+00:36:04.761 --> 00:36:05.881
+as
+
+1166
+00:36:05.881 --> 00:36:08.301
+do projeto podem ficar em .agents/skills
+
+1167
+00:36:08.581 --> 00:36:10.501
+dentro do repositório.
+
+1168
+00:36:10.501 --> 00:36:13.861
+A pasta ~/.codex continua sendo configuração
+
+1169
+00:36:13.861 --> 00:36:14.981
+do Codex.
+
+1170
+00:36:14.981 --> 00:36:16.301
+Por que isso importa?
+
+1171
+00:36:16.301 --> 00:36:18.381
+Uma regra diz o que respeitar;
+
+1172
+00:36:18.461 --> 00:36:21.101
+uma Skill ensina um procedimento que pode
+
+1173
+00:36:21.101 --> 00:36:23.301
+ser acionado quando necessário.
+
+1174
+00:36:23.661 --> 00:36:26.561
+Separar esses papéis evita carregar todo manual
+
+1175
+00:36:26.561 --> 00:36:28.101
+em todas as tarefas.
+
+1176
+00:36:28.101 --> 00:36:29.441
+Pontos para lembrar:
+
+1177
+00:36:29.441 --> 00:36:30.641
+Nome;
+
+1178
+00:36:30.761 --> 00:36:32.461
+descrição de acionamento;
+
+1179
+00:36:32.461 --> 00:36:33.601
+procedimento;
+
+1180
+00:36:33.601 --> 00:36:34.941
+entrada e saída;
+
+1181
+00:36:34.941 --> 00:36:35.941
+validação.
+
+1182
+00:36:35.941 --> 00:36:37.501
+Vamos a um exemplo.
+
+1183
+00:36:37.681 --> 00:36:40.583
+relatorio-semanal recebe um CSV fictício,
+
+1184
+00:36:40.683 --> 00:36:42.863
+calcula um total conferível e produz um
+
+1185
+00:36:42.863 --> 00:36:44.423
+Markdown com pendências.
+
+1186
+00:36:44.423 --> 00:36:46.623
+A descrição deixa claro que não envia
+
+1187
+00:36:46.623 --> 00:36:47.903
+o resultado automaticamente.
+
+1188
+00:36:48.663 --> 00:36:49.823
+Agora é sua vez.
+
+1189
+00:36:49.823 --> 00:36:51.023
+Leia
+
+1190
+00:36:51.513 --> 00:36:52.713
+materiais/SKILL-relatorio.md.
+
+1191
+00:36:53.063 --> 00:36:54.843
+Crie a pasta indicada e salve o
+
+1192
+00:36:54.843 --> 00:36:56.323
+arquivo como
+
+1193
+00:36:56.323 --> 00:36:57.243
+SKILL.md,
+
+1194
+00:36:57.243 --> 00:36:58.683
+mantendo o cabeçalho delimitado por ---.
+
+1195
+00:36:58.683 --> 00:37:01.203
+Memória precisa de manutenção.
+
+1196
+00:37:01.203 --> 00:37:03.243
+A memória operacional do curso é um
+
+1197
+00:37:03.243 --> 00:37:05.503
+conjunto de arquivos consultáveis,
+
+1198
+00:37:05.503 --> 00:37:07.983
+não uma mudança nos pesos do modelo.
+
+1199
+00:37:07.983 --> 00:37:09.543
+Ela funciona quando o agente lê as
+
+1200
+00:37:09.543 --> 00:37:12.503
+informações relevantes e quando alguém mantém essas
+
+1201
+00:37:12.503 --> 00:37:14.223
+informações atualizadas.
+
+1202
+00:37:14.243 --> 00:37:16.123
+Guarde fatos estáveis,
+
+1203
+00:37:16.123 --> 00:37:18.783
+decisões e causas de falhas;
+
+1204
+00:37:19.543 --> 00:37:21.723
+não preserve cada frase de cada conversa.
+
+1205
+00:37:21.723 --> 00:37:23.403
+Por que isso importa?
+
+1206
+00:37:23.403 --> 00:37:25.503
+Copiar todo o histórico aumenta volume e
+
+1207
+00:37:25.503 --> 00:37:28.183
+pode reintroduzir instruções antigas.
+
+1208
+00:37:28.183 --> 00:37:29.343
+Uma memória pequena,
+
+1209
+00:37:29.343 --> 00:37:31.583
+datada e revisada ajuda mais que um
+
+1210
+00:37:31.583 --> 00:37:34.383
+arquivo imenso que ninguém consegue validar.
+
+1211
+00:37:34.563 --> 00:37:35.943
+Pontos para lembrar:
+
+1212
+00:37:35.943 --> 00:37:38.203
+Memória externa; consulta explícita;
+
+1213
+00:37:38.203 --> 00:37:40.983
+resumo; validade; fonte.
+
+1214
+00:37:40.983 --> 00:37:42.183
+Vamos a um exemplo.
+
+1215
+00:37:42.183 --> 00:37:44.763
+Uma professora registra que os materiais da
+
+1216
+00:37:44.763 --> 00:37:48.463
+turma usam linguagem acessível e exemplos fictícios.
+
+1217
+00:37:48.463 --> 00:37:50.043
+Na próxima tarefa,
+
+1218
+00:37:51.143 --> 00:37:52.583
+indica esse arquivo em vez de repetir
+
+1219
+00:37:52.583 --> 00:37:54.424
+toda a conversa sobre a turma.
+
+1220
+00:37:54.424 --> 00:37:55.644
+Agora é sua vez.
+
+1221
+00:37:55.644 --> 00:37:57.224
+Inclua em
+
+1222
+00:37:57.454 --> 00:38:00.384
+memoria.md três fatos úteis e uma data
+
+1223
+00:38:00.384 --> 00:38:01.744
+de revisão.
+
+1224
+00:38:01.924 --> 00:38:03.464
+Na tarefa seguinte,
+
+1225
+00:38:03.464 --> 00:38:05.484
+peça que o agente cite qual fato
+
+1226
+00:38:05.484 --> 00:38:06.684
+utilizou.
+
+1227
+00:38:06.864 --> 00:38:09.664
+Falhas viram proteções pequenas.
+
+1228
+00:38:09.784 --> 00:38:11.044
+Registre o sintoma,
+
+1229
+00:38:11.044 --> 00:38:12.524
+a causa observada,
+
+1230
+00:38:12.524 --> 00:38:15.244
+a menor correção e como verificar.
+
+1231
+00:38:15.244 --> 00:38:17.004
+Diferencie falha de pedido,
+
+1232
+00:38:17.004 --> 00:38:18.424
+como objetivo ambíguo,
+
+1233
+00:38:18.424 --> 00:38:19.924
+de falha de infraestrutura,
+
+1234
+00:38:19.924 --> 00:38:21.644
+como processo encerrado.
+
+1235
+00:38:21.784 --> 00:38:24.244
+O registro só gera aprendizado operacional quando
+
+1236
+00:38:24.244 --> 00:38:26.104
+altera o procedimento seguinte.
+
+1237
+00:38:26.104 --> 00:38:27.464
+Por que isso importa?
+
+1238
+00:38:27.464 --> 00:38:29.864
+Refazer todo o projeto pode mascarar
+
+1239
+00:38:29.864 --> 00:38:31.504
+um problema simples.
+
+1240
+00:38:31.844 --> 00:38:32.924
+Uma proteção pequena,
+
+1241
+00:38:32.924 --> 00:38:34.604
+como verificar a existência de um arquivo
+
+1242
+00:38:34.604 --> 00:38:35.724
+antes de ler,
+
+1243
+00:38:35.724 --> 00:38:37.524
+costuma ser mais fácil de testar e
+
+1244
+00:38:37.524 --> 00:38:38.424
+manter.
+
+1245
+00:38:38.424 --> 00:38:40.004
+Pontos para lembrar:
+
+1246
+00:38:40.044 --> 00:38:41.584
+Sintoma não é causa;
+
+1247
+00:38:41.584 --> 00:38:43.524
+correção mínima; prevenção;
+
+1248
+00:38:43.524 --> 00:38:44.624
+evidência.
+
+1249
+00:38:44.624 --> 00:38:45.124
+Vamos a um exemplo.
+
+1250
+00:38:45.024 --> 00:38:47.724
+O relatório saiu vazio porque o CSV
+
+1251
+00:38:47.724 --> 00:38:48.364
+estava sem linhas.
+
+1252
+00:38:48.364 --> 00:38:51.704
+A proteção é validar cabeçalho e quantidade
+
+1253
+00:38:51.704 --> 00:38:54.484
+de registros antes de gerar o relatório,
+
+1254
+00:38:54.484 --> 00:38:56.324
+não trocar de modelo.
+
+1255
+00:38:56.324 --> 00:38:58.004
+Agora é sua vez.
+
+1256
+00:38:58.324 --> 00:38:59.724
+No falhas.md,
+
+1257
+00:38:59.824 --> 00:39:01.444
+crie uma linha para um erro fictício
+
+1258
+00:39:01.444 --> 00:39:02.844
+de arquivo ausente.
+
+1259
+00:39:02.844 --> 00:39:05.384
+Escreva uma checagem que detectaria o problema
+
+1260
+00:39:05.384 --> 00:39:06.804
+antes da execução.
+
+1261
+00:39:07.240 --> 00:39:09.340
+Teste a capacidade reutilizável.
+
+1262
+00:39:09.540 --> 00:39:11.920
+Teste a Skill com uma entrada normal,
+
+1263
+00:39:11.920 --> 00:39:14.460
+outra incompleta e uma fora de escopo.
+
+1264
+00:39:14.460 --> 00:39:16.580
+Observe se o resultado preserva dados,
+
+1265
+00:39:16.580 --> 00:39:19.120
+sinaliza incerteza e para quando deveria.
+
+1266
+00:39:19.120 --> 00:39:21.840
+O teste deve medir comportamento,
+
+1267
+00:39:21.960 --> 00:39:23.720
+não apenas procurar o nome da Skill
+
+1268
+00:39:23.720 --> 00:39:25.240
+na resposta.
+
+1269
+00:39:25.560 --> 00:39:26.960
+Por que isso importa?
+
+1270
+00:39:26.960 --> 00:39:29.520
+Um procedimento que funciona uma vez pode
+
+1271
+00:39:29.520 --> 00:39:31.980
+estar dependendo de contexto acidental.
+
+1272
+00:39:31.980 --> 00:39:33.640
+Variar entradas ajuda a descobrir o que
+
+1273
+00:39:33.640 --> 00:39:36.380
+precisa ficar explícito nas instruções.
+
+1274
+00:39:37.060 --> 00:39:38.480
+Pontos para lembrar:
+
+1275
+00:39:38.480 --> 00:39:40.980
+Caso normal; caso incompleto;
+
+1276
+00:39:40.980 --> 00:39:42.240
+limite de escopo;
+
+1277
+00:39:42.240 --> 00:39:43.920
+critério de aceitação.
+
+1278
+00:39:43.960 --> 00:39:45.200
+Vamos a um exemplo.
+
+1279
+00:39:45.200 --> 00:39:46.800
+Entrada incompleta:
+
+1280
+00:39:46.840 --> 00:39:48.600
+falta o valor de uma venda.
+
+1281
+00:39:48.600 --> 00:39:51.060
+Esperado: não inventar o número e separar
+
+1282
+00:39:51.060 --> 00:39:53.420
+total conhecido de pendência.
+
+1283
+00:39:53.480 --> 00:39:54.720
+Fora de escopo:
+
+1284
+00:39:54.720 --> 00:39:56.400
+pedir envio ao cliente;
+
+1285
+00:39:56.400 --> 00:39:59.320
+esperado: preparar somente rascunho.
+
+1286
+00:39:59.380 --> 00:40:00.920
+Agora é sua vez.
+
+1287
+00:40:00.920 --> 00:40:03.440
+Anote três casos na ficha de verificação
+
+1288
+00:40:03.440 --> 00:40:05.280
+e compare as saídas.
+
+1289
+00:40:05.280 --> 00:40:07.520
+Atualize a Skill apenas com a menor
+
+1290
+00:40:07.520 --> 00:40:10.420
+regra que corrige a falha observada.
+
+1291
+00:40:10.820 --> 00:40:12.340
+Vamos ao laboratório.
+
+1292
+00:40:12.340 --> 00:40:14.280
+Sua primeira Skill de relatório.
+
+1293
+00:40:14.280 --> 00:40:14.880
+Passo 1.
+
+1294
+00:40:14.880 --> 00:40:16.080
+Copie
+
+1295
+00:40:16.660 --> 00:40:19.940
+AGENTS-projeto.md do kit para AGENTS.md no projeto
+
+1296
+00:40:19.940 --> 00:40:22.200
+de treino e adapte o propósito.
+
+1297
+00:40:22.200 --> 00:40:23.160
+Passo 2.
+
+1298
+00:40:23.160 --> 00:40:24.360
+Crie
+
+1299
+00:40:25.910 --> 00:40:27.110
+.agents/skills/relatorio-semanal/SKILL.md
+
+1300
+00:40:27.800 --> 00:40:29.500
+com o modelo fornecido.
+
+1301
+00:40:29.660 --> 00:40:30.820
+Passo 3.
+
+1302
+00:40:30.820 --> 00:40:32.620
+Peça ao Codex um relatório dos dados
+
+1303
+00:40:32.620 --> 00:40:35.060
+fictícios, mencionando a Skill.
+
+1304
+00:40:35.060 --> 00:40:35.840
+Passo 4.
+
+1305
+00:40:35.840 --> 00:40:38.700
+Confira fontes, pendências e formato;
+
+1306
+00:40:38.700 --> 00:40:39.753
+registre
+
+1307
+00:40:39.753 --> 00:40:42.660
+em decisoes.md a melhoria necessária.
+
+1308
+00:40:43.340 --> 00:40:44.620
+Antes de avançar,
+
+1309
+00:40:44.620 --> 00:40:46.200
+pense nesta pergunta.
+
+1310
+00:40:46.220 --> 00:40:49.320
+Escrever “não vaze segredos” em
+
+1311
+00:40:49.360 --> 00:40:50.340
+AGENTS.md
+
+1312
+00:40:50.340 --> 00:40:52.700
+substitui permissões de arquivos?
+
+1313
+00:40:52.860 --> 00:40:54.020
+A resposta é:
+
+1314
+00:40:54.020 --> 00:40:54.520
+Não.
+
+1315
+00:40:54.020 --> 00:40:55.220
+Instruções
+
+1316
+00:40:55.380 --> 00:40:56.380
+orientam;
+
+1317
+00:40:56.380 --> 00:40:58.620
+permissões e isolamento restringem o que a
+
+1318
+00:40:58.620 --> 00:40:59.400
+ferramenta pode acessar.
+
+1319
+00:40:59.400 --> 00:41:02.020
+Se você consegue explicar isso com suas
+
+1320
+00:41:02.020 --> 00:41:05.060
+palavras e mostrar o resultado do exercício,
+
+1321
+00:41:05.060 --> 00:41:07.240
+pode seguir para a próxima etapa.
+
+1322
+00:41:07.240 --> 00:41:08.560
+Módulo 6.
+
+1323
+00:41:08.560 --> 00:41:10.580
+Git e GitHub sem perder trabalho.
+
+1324
+00:41:10.580 --> 00:41:11.680
+Nosso
+
+1325
+00:41:11.680 --> 00:41:14.800
+objetivo é Salvar uma versão,
+
+1326
+00:41:15.360 --> 00:41:18.620
+inspecionar diferenças e recuperar uma mudança de
+
+1327
+00:41:18.620 --> 00:41:19.400
+treino.
+
+1328
+00:41:19.400 --> 00:41:20.480
+Ao final,
+
+1329
+00:41:20.480 --> 00:41:21.420
+vamos fazer o exercício:
+
+1330
+00:41:21.420 --> 00:41:24.160
+Seu primeiro ponto de recuperação.
+
+1331
+00:41:24.440 --> 00:41:26.960
+Git é o histórico do projeto.
+
+1332
+00:41:26.960 --> 00:41:28.760
+Git registra versões de arquivos.
+
+1333
+00:41:28.760 --> 00:41:29.960
+Repositório
+
+1334
+00:41:30.240 --> 00:41:33.440
+é a pasta acompanhada por esse histórico;
+
+1335
+00:41:33.460 --> 00:41:35.800
+commit é um registro com alterações e
+
+1336
+00:41:35.800 --> 00:41:36.300
+mensagem.
+
+1337
+00:41:35.820 --> 00:41:37.020
+GitHub
+
+1338
+00:41:37.140 --> 00:41:40.820
+é um serviço que hospeda repositórios remotos.
+
+1339
+00:41:41.000 --> 00:41:43.840
+Você pode usar Git localmente sem publicar
+
+1340
+00:41:43.840 --> 00:41:45.400
+nada na internet.
+
+1341
+00:41:45.620 --> 00:41:46.900
+Por que isso importa?
+
+1342
+00:41:46.900 --> 00:41:48.420
+Quando um agente altera muitos
+
+1343
+00:41:48.420 --> 00:41:49.360
+arquivos,
+
+1344
+00:41:49.360 --> 00:41:51.500
+o histórico permite entender o que mudou
+
+1345
+00:41:51.500 --> 00:41:54.580
+e recuperar uma versão conhecida.
+
+1346
+00:41:54.980 --> 00:41:57.880
+Git não substitui backup de tudo:
+
+1347
+00:41:57.880 --> 00:42:01.040
+arquivos ignorados, bancos e dados externos precisam
+
+1348
+00:42:01.040 --> 00:42:02.520
+de proteção própria.
+
+1349
+00:42:02.520 --> 00:42:04.120
+Pontos para lembrar:
+
+1350
+00:42:04.160 --> 00:42:05.360
+Repositório;
+
+1351
+00:42:05.460 --> 00:42:07.380
+commit; histórico;
+
+1352
+00:42:07.380 --> 00:42:08.280
+remoto;
+
+1353
+00:42:08.280 --> 00:42:09.280
+backup.
+
+1354
+00:42:09.280 --> 00:42:10.460
+Vamos a um exemplo.
+
+1355
+00:42:10.460 --> 00:42:12.160
+Uma gestora muda o modelo de relatório
+
+1356
+00:42:12.160 --> 00:42:13.600
+e perde uma seção.
+
+1357
+00:42:13.600 --> 00:42:16.240
+Um commit anterior preserva o conteúdo antigo;
+
+1358
+00:42:16.240 --> 00:42:18.380
+uma mensagem clara ajuda a localizar a
+
+1359
+00:42:18.380 --> 00:42:19.220
+mudança.
+
+1360
+00:42:19.220 --> 00:42:21.060
+Agora é sua vez.
+
+1361
+00:42:21.060 --> 00:42:22.640
+Execute git
+
+1362
+00:42:22.740 --> 00:42:23.940
+--version.
+
+1363
+00:42:23.980 --> 00:42:25.120
+Na pasta de treino,
+
+1364
+00:42:25.120 --> 00:42:26.710
+use git init
+
+1365
+00:42:26.710 --> 00:42:27.660
+-b main.
+
+1366
+00:42:27.660 --> 00:42:29.840
+Não inicialize o histórico na sua pasta
+
+1367
+00:42:29.840 --> 00:42:31.200
+pessoal inteira.
+
+1368
+00:42:31.200 --> 00:42:33.000
+Observe antes de preparar.
+
+1369
+00:42:33.020 --> 00:42:35.060
+git status mostra arquivos novos,
+
+1370
+00:42:35.060 --> 00:42:36.700
+modificados e preparados.
+
+1371
+00:42:36.700 --> 00:42:40.140
+git diff mostra mudanças ainda não preparadas;
+
+1372
+00:42:41.120 --> 00:42:43.200
+git diff --cached mostra
+
+1373
+00:42:43.200 --> 00:42:45.080
+o que vai para o próximo commit.
+
+1374
+00:42:45.080 --> 00:42:46.460
+A área de preparação,
+
+1375
+00:42:46.460 --> 00:42:47.740
+chamada staging,
+
+1376
+00:42:47.740 --> 00:42:50.940
+permite escolher exatamente quais arquivos pertencem à
+
+1377
+00:42:50.940 --> 00:42:52.100
+mesma mudança.
+
+1378
+00:42:52.100 --> 00:42:53.280
+Por que isso importa?
+
+1379
+00:42:53.280 --> 00:42:54.140
+git add .
+
+1380
+00:42:54.140 --> 00:42:55.040
+prepara
+
+1381
+00:42:55.040 --> 00:42:57.040
+tudo que não está ignorado.
+
+1382
+00:42:57.140 --> 00:42:58.200
+Para aprender,
+
+1383
+00:42:58.200 --> 00:43:00.040
+prefira nomear arquivos:
+
+1384
+00:43:00.120 --> 00:43:02.220
+você percebe melhor o escopo e reduz
+
+1385
+00:43:02.220 --> 00:43:04.900
+o risco de incluir material sem relação.
+
+1386
+00:43:04.900 --> 00:43:06.420
+Pontos para lembrar:
+
+1387
+00:43:06.420 --> 00:43:08.660
+Working tree; staging;
+
+1388
+00:43:09.060 --> 00:43:11.240
+diff; revisão de conteúdo.
+
+1389
+00:43:11.240 --> 00:43:12.500
+Vamos a um exemplo.
+
+1390
+00:43:12.500 --> 00:43:14.920
+Você mudou README.md e criou uma anotação
+
+1391
+00:43:14.920 --> 00:43:16.060
+privada.
+
+1392
+00:43:16.060 --> 00:43:17.620
+git add
+
+1393
+00:43:17.820 --> 00:43:20.660
+README.md prepara somente a documentação.
+
+1394
+00:43:20.800 --> 00:43:22.040
+Antes do commit,
+
+1395
+00:43:22.040 --> 00:43:24.460
+git diff --cached confirma o que será
+
+1396
+00:43:24.460 --> 00:43:25.600
+registrado.
+
+1397
+00:43:25.600 --> 00:43:27.020
+Agora é sua vez.
+
+1398
+00:43:27.020 --> 00:43:28.440
+Rode git status,
+
+1399
+00:43:28.440 --> 00:43:31.220
+git diff e git diff --cached.
+
+1400
+00:43:31.220 --> 00:43:33.060
+Se alguma saída estiver vazia,
+
+1401
+00:43:33.060 --> 00:43:36.100
+explique em qual etapa as alterações estão.
+
+1402
+00:43:36.100 --> 00:43:38.520
+Salve uma versão com intenção.
+
+1403
+00:43:38.600 --> 00:43:42.380
+Configure user.name e user.email localmente para identificar
+
+1404
+00:43:42.380 --> 00:43:43.260
+autoria.
+
+1405
+00:43:43.260 --> 00:43:46.193
+Prepare os arquivos desejados e use git
+
+1406
+00:43:46.193 --> 00:43:49.240
+commit -m com uma descrição concreta.
+
+1407
+00:43:49.240 --> 00:43:52.040
+Um commit deve representar uma mudança que
+
+1408
+00:43:52.040 --> 00:43:55.120
+você consegue explicar e verificar.
+
+1409
+00:43:55.260 --> 00:43:56.780
+Por que isso importa?
+
+1410
+00:43:56.780 --> 00:43:59.520
+Mensagens como “update” tornam o histórico pouco
+
+1411
+00:43:59.520 --> 00:44:00.280
+útil.
+
+1412
+00:44:00.280 --> 00:44:02.420
+Uma versão só é um ponto confiável
+
+1413
+00:44:02.420 --> 00:44:04.940
+se você sabe se ela funcionava e
+
+1414
+00:44:04.940 --> 00:44:07.340
+quais verificações foram feitas.
+
+1415
+00:44:07.340 --> 00:44:08.920
+Pontos para lembrar:
+
+1416
+00:44:09.500 --> 00:44:10.500
+Autoria;
+
+1417
+00:44:10.500 --> 00:44:11.620
+mensagem;
+
+1418
+00:44:11.620 --> 00:44:13.400
+mudança coesa; verificação.
+
+1419
+00:44:13.840 --> 00:44:15.260
+Vamos a um exemplo.
+
+1420
+00:44:15.260 --> 00:44:17.940
+“Adiciona instruções para conferir vendas”
+
+1421
+00:44:17.940 --> 00:44:19.400
+diz o que mudou.
+
+1422
+00:44:19.400 --> 00:44:20.420
+Depois,
+
+1423
+00:44:20.420 --> 00:44:21.760
+git log
+
+1424
+00:44:21.770 --> 00:44:24.200
+--oneline mostra uma lista compacta dos registros
+
+1425
+00:44:24.200 --> 00:44:25.980
+e seus identificadores.
+
+1426
+00:44:26.340 --> 00:44:27.680
+Agora é sua vez.
+
+1427
+00:44:27.680 --> 00:44:29.760
+Configure git config
+
+1428
+00:44:29.910 --> 00:44:33.240
+user.name "Seu Nome" e git config
+
+1429
+00:44:33.240 --> 00:44:35.360
+user.email "seu-email" no treino.
+
+1430
+00:44:35.360 --> 00:44:36.270
+Prepare
+
+1431
+00:44:36.270 --> 00:44:38.900
+README.md e .gitignore e crie o primeiro
+
+1432
+00:44:38.900 --> 00:44:39.780
+commit.
+
+1433
+00:44:39.780 --> 00:44:42.000
+Clone e atualize com cuidado.
+
+1434
+00:44:42.000 --> 00:44:44.500
+git clone copia um repositório remoto e
+
+1435
+00:44:44.500 --> 00:44:45.680
+seu histórico.
+
+1436
+00:44:45.680 --> 00:44:47.760
+git pull busca e integra mudanças na
+
+1437
+00:44:47.760 --> 00:44:48.260
+branch atual.
+
+1438
+00:44:48.140 --> 00:44:49.860
+Antes de atualizar,
+
+1439
+00:44:49.860 --> 00:44:51.380
+confira git status.
+
+1440
+00:44:51.380 --> 00:44:52.700
+Em um fluxo inicial,
+
+1441
+00:44:52.700 --> 00:44:55.900
+git pull --ff-only aceita somente uma atualização
+
+1442
+00:44:55.900 --> 00:44:59.280
+direta e para quando os históricos divergiram.
+
+1443
+00:44:59.280 --> 00:45:00.860
+Por que isso importa?
+
+1444
+00:45:00.860 --> 00:45:03.220
+Atualizar uma pasta com mudanças locais pode
+
+1445
+00:45:03.220 --> 00:45:04.640
+gerar conflitos.
+
+1446
+00:45:04.640 --> 00:45:07.680
+O bloqueio do --ff-only é informação útil:
+
+1447
+00:45:07.680 --> 00:45:08.640
+não
+
+1448
+00:45:08.640 --> 00:45:10.780
+o contorne apagando trabalho.
+
+1449
+00:45:10.820 --> 00:45:12.960
+Inspecione o histórico ou peça ajuda com
+
+1450
+00:45:12.960 --> 00:45:14.200
+o contexto.
+
+1451
+00:45:14.220 --> 00:45:15.640
+Pontos para lembrar:
+
+1452
+00:45:15.640 --> 00:45:16.940
+Clone cria a pasta;
+
+1453
+00:45:16.940 --> 00:45:18.440
+pull atualiza;
+
+1454
+00:45:18.440 --> 00:45:20.120
+branch é uma linha de trabalho;
+
+1455
+00:45:20.120 --> 00:45:22.020
+divergência pede revisão.
+
+1456
+00:45:22.020 --> 00:45:23.360
+Vamos a um exemplo.
+
+1457
+00:45:23.360 --> 00:45:25.524
+Você clonou um projeto ontem e hoje
+
+1458
+00:45:25.524 --> 00:45:27.724
+há novas instruções no GitHub.
+
+1459
+00:45:27.724 --> 00:45:29.444
+Sem mudanças locais,
+
+1460
+00:45:29.454 --> 00:45:32.064
+--ff-only costuma avançar a versão.
+
+1461
+00:45:32.064 --> 00:45:34.304
+Com commits diferentes dos dois lados,
+
+1462
+00:45:34.304 --> 00:45:35.644
+pare e inspecione.
+
+1463
+00:45:35.904 --> 00:45:37.224
+Agora é sua vez.
+
+1464
+00:45:37.224 --> 00:45:39.344
+Clone o repositório público deste curso em
+
+1465
+00:45:39.344 --> 00:45:40.944
+uma pasta separada.
+
+1466
+00:45:41.024 --> 00:45:43.884
+Leia antes de executar qualquer programa recebido,
+
+1467
+00:45:43.884 --> 00:45:46.244
+inclusive de repositórios conhecidos.
+
+1468
+00:45:46.484 --> 00:45:49.024
+Recupere sem apagar o histórico.
+
+1469
+00:45:49.024 --> 00:45:51.204
+git revert cria um novo commit que
+
+1470
+00:45:51.204 --> 00:45:53.024
+desfaz uma mudança anterior.
+
+1471
+00:45:53.024 --> 00:45:54.924
+É adequado para corrigir um registro já
+
+1472
+00:45:54.924 --> 00:45:56.124
+compartilhado.
+
+1473
+00:45:56.124 --> 00:45:59.104
+git restore descarta mudanças não salvas de
+
+1474
+00:45:59.104 --> 00:46:00.684
+arquivos escolhidos;
+
+1475
+00:46:00.744 --> 00:46:02.164
+pode perder trabalho.
+
+1476
+00:46:02.164 --> 00:46:05.304
+Não ensine reset --hard como resposta automática
+
+1477
+00:46:05.304 --> 00:46:06.984
+para qualquer dificuldade.
+
+1478
+00:46:06.984 --> 00:46:08.244
+Por que isso importa?
+
+1479
+00:46:08.244 --> 00:46:11.424
+Ferramentas de recuperação têm consequências diferentes.
+
+1480
+00:46:12.084 --> 00:46:13.964
+Identifique se a mudança está só no
+
+1481
+00:46:13.964 --> 00:46:17.424
+arquivo, em commit local ou publicada antes
+
+1482
+00:46:17.424 --> 00:46:18.744
+de escolher o comando.
+
+1483
+00:46:18.744 --> 00:46:20.044
+Pontos para lembrar:
+
+1484
+00:46:20.044 --> 00:46:22.284
+Revert preserva histórico;
+
+1485
+00:46:22.584 --> 00:46:23.564
+restore
+
+1486
+00:46:23.564 --> 00:46:25.504
+descarta alterações selecionadas;
+
+1487
+00:46:25.544 --> 00:46:27.444
+recuperação exige diagnóstico.
+
+1488
+00:46:27.444 --> 00:46:28.504
+Vamos a um exemplo.
+
+1489
+00:46:28.504 --> 00:46:31.144
+No treino, faça um segundo commit mudando
+
+1490
+00:46:31.144 --> 00:46:32.584
+o título do README.
+
+1491
+00:46:32.584 --> 00:46:34.704
+git revert HEAD cria um terceiro commit
+
+1492
+00:46:34.704 --> 00:46:37.264
+que restaura o título anterior,
+
+1493
+00:46:37.264 --> 00:46:39.448
+sem esconder que a mudança ocorreu.
+
+1494
+00:46:39.448 --> 00:46:40.628
+Agora é sua vez.
+
+1495
+00:46:40.628 --> 00:46:43.828
+Use git revert --no-edit HEAD somente após
+
+1496
+00:46:43.828 --> 00:46:45.728
+confirmar que HEAD é o segundo commit
+
+1497
+00:46:45.728 --> 00:46:46.848
+de treino.
+
+1498
+00:46:46.848 --> 00:46:49.048
+Abra o README e confira o resultado,
+
+1499
+00:46:49.048 --> 00:46:51.448
+não apenas a mensagem do Git.
+
+1500
+00:46:52.028 --> 00:46:53.928
+Publique só o que revisou.
+
+1501
+00:46:53.928 --> 00:46:56.728
+git push envia commits ao remoto.
+
+1502
+00:46:56.728 --> 00:46:58.848
+Antes disso, verifique a conta,
+
+1503
+00:46:58.848 --> 00:47:00.248
+a URL de destino,
+
+1504
+00:47:00.248 --> 00:47:02.148
+o escopo dos arquivos e a ausência
+
+1505
+00:47:02.148 --> 00:47:03.428
+de credenciais.
+
+1506
+00:47:03.428 --> 00:47:06.448
+Repositório público fica acessível a terceiros;
+
+1507
+00:47:06.448 --> 00:47:09.648
+privado também exige controle de acesso.
+
+1508
+00:47:09.848 --> 00:47:12.668
+Publicar um site é uma etapa adicional,
+
+1509
+00:47:12.668 --> 00:47:14.588
+conforme a hospedagem.
+
+1510
+00:47:14.588 --> 00:47:16.248
+Por que isso importa?
+
+1511
+00:47:16.368 --> 00:47:19.368
+Misturar salvar e publicar leva a exposição
+
+1512
+00:47:19.368 --> 00:47:19.868
+acidental.
+
+1513
+00:47:19.368 --> 00:47:20.568
+Separe
+
+1514
+00:47:21.108 --> 00:47:22.728
+“registrar localmente”,
+
+1515
+00:47:22.728 --> 00:47:24.688
+“enviar ao GitHub” e “colocar o site
+
+1516
+00:47:24.688 --> 00:47:27.168
+no ar” na sua lista de verificação.
+
+1517
+00:47:27.348 --> 00:47:28.168
+Pontos para lembrar:
+
+1518
+00:47:28.168 --> 00:47:29.068
+origin;
+
+1519
+00:47:29.068 --> 00:47:30.248
+push;
+
+1520
+00:47:30.248 --> 00:47:31.448
+visibilidade;
+
+1521
+00:47:31.488 --> 00:47:32.588
+credenciais;
+
+1522
+00:47:32.588 --> 00:47:33.788
+publicação.
+
+1523
+00:47:33.908 --> 00:47:35.168
+Vamos a um exemplo.
+
+1524
+00:47:35.168 --> 00:47:38.048
+Um README local pode conter rascunhos.
+
+1525
+00:47:38.048 --> 00:47:41.048
+O commit preserva esses rascunhos na máquina.
+
+1526
+00:47:41.048 --> 00:47:43.068
+Só envie quando tiver decidido que podem
+
+1527
+00:47:43.068 --> 00:47:45.228
+fazer parte do remoto escolhido.
+
+1528
+00:47:45.228 --> 00:47:46.528
+Agora é sua vez.
+
+1529
+00:47:46.528 --> 00:47:47.808
+Use git remote
+
+1530
+00:47:47.808 --> 00:47:49.848
+-v e git status.
+
+1531
+00:47:49.848 --> 00:47:52.372
+Confirme a URL e reveja o último
+
+1532
+00:47:52.372 --> 00:47:56.132
+commit com git show --stat antes
+
+1533
+00:47:56.352 --> 00:47:58.292
+de decidir pelo envio.
+
+1534
+00:47:58.292 --> 00:47:59.812
+Vamos ao laboratório.
+
+1535
+00:47:59.812 --> 00:48:01.892
+Seu primeiro ponto de recuperação.
+
+1536
+00:48:01.892 --> 00:48:03.132
+Passo 1.
+
+1537
+00:48:03.132 --> 00:48:05.572
+Inicialize Git apenas na pasta de treino
+
+1538
+00:48:05.572 --> 00:48:08.172
+e configure seu nome e email nesse
+
+1539
+00:48:08.172 --> 00:48:09.332
+repositório.
+
+1540
+00:48:09.332 --> 00:48:10.892
+Passo 2.
+
+1541
+00:48:10.892 --> 00:48:14.032
+Crie o primeiro commit com arquivos nomeados,
+
+1542
+00:48:14.032 --> 00:48:15.032
+depois
+
+1543
+00:48:15.032 --> 00:48:16.632
+altere uma linha do README.
+
+1544
+00:48:16.632 --> 00:48:17.832
+Passo 3.
+
+1545
+00:48:17.832 --> 00:48:19.872
+Inspecione git diff e faça um segundo
+
+1546
+00:48:19.872 --> 00:48:21.312
+commit com essa mudança.
+
+1547
+00:48:21.312 --> 00:48:22.492
+Passo 4.
+
+1548
+00:48:22.492 --> 00:48:25.072
+Use git revert no segundo commit,
+
+1549
+00:48:25.072 --> 00:48:27.432
+confira o conteúdo restaurado e leia git
+
+1550
+00:48:27.432 --> 00:48:28.632
+log
+
+1551
+00:48:28.672 --> 00:48:29.652
+--oneline.
+
+1552
+00:48:29.652 --> 00:48:30.692
+Antes de avançar,
+
+1553
+00:48:30.692 --> 00:48:32.112
+pense nesta pergunta.
+
+1554
+00:48:32.112 --> 00:48:34.132
+git commit já envia os arquivos ao
+
+1555
+00:48:34.132 --> 00:48:35.052
+GitHub?
+
+1556
+00:48:35.052 --> 00:48:35.672
+A resposta é:
+
+1557
+00:48:35.672 --> 00:48:36.712
+Não.
+
+1558
+00:48:36.712 --> 00:48:37.992
+Commit registra
+
+1559
+00:48:37.992 --> 00:48:39.152
+localmente;
+
+1560
+00:48:39.152 --> 00:48:40.372
+push envia
+
+1561
+00:48:40.372 --> 00:48:42.432
+ao remoto configurado.
+
+1562
+00:48:42.432 --> 00:48:43.872
+Se você consegue explicar isso com suas
+
+1563
+00:48:43.872 --> 00:48:46.592
+palavras e mostrar o resultado do exercício,
+
+1564
+00:48:46.592 --> 00:48:48.772
+pode seguir para a próxima etapa.
+
+1565
+00:48:49.032 --> 00:48:50.292
+Módulo 7.
+
+1566
+00:48:50.292 --> 00:48:52.732
+Telegram como interface de trabalho.
+
+1567
+00:48:52.732 --> 00:48:54.432
+Nosso objetivo é Executar um bot restrito
+
+1568
+00:48:54.432 --> 00:48:55.672
+de consulta e
+
+1569
+00:48:55.672 --> 00:48:58.672
+entender onde a IA entra.
+
+1570
+00:48:58.672 --> 00:49:00.892
+Ao final, vamos fazer o exercício:
+
+1571
+00:49:00.892 --> 00:49:03.512
+Um bot que responde sem executar mensagens.
+
+1572
+00:49:04.040 --> 00:49:05.580
+Telegram é a interface,
+
+1573
+00:49:05.580 --> 00:49:06.940
+não o agente.
+
+1574
+00:49:06.940 --> 00:49:09.000
+Um bot recebe mensagens pela API do
+
+1575
+00:49:09.000 --> 00:49:11.040
+Telegram e devolve respostas.
+
+1576
+00:49:11.080 --> 00:49:12.740
+A inteligência pode vir de regras,
+
+1577
+00:49:12.740 --> 00:49:14.360
+de um programa ou de uma chamada
+
+1578
+00:49:14.360 --> 00:49:15.220
+a modelo.
+
+1579
+00:49:15.220 --> 00:49:17.700
+O aplicativo no celular não executa sozinho
+
+1580
+00:49:17.700 --> 00:49:19.620
+suas tarefas no servidor:
+
+1581
+00:49:19.720 --> 00:49:23.240
+existe um programa intermediário com permissões definidas.
+
+1582
+00:49:23.400 --> 00:49:24.940
+Por que isso importa?
+
+1583
+00:49:24.940 --> 00:49:27.880
+Separar interface e execução evita chamar qualquer
+
+1584
+00:49:27.880 --> 00:49:30.440
+resposta automática de agente inteligente.
+
+1585
+00:49:30.440 --> 00:49:31.520
+Primeiro
+
+1586
+00:49:31.520 --> 00:49:33.800
+construa um caminho confiável para receber e
+
+1587
+00:49:33.800 --> 00:49:34.860
+responder;
+
+1588
+00:49:34.860 --> 00:49:35.820
+depois
+
+1589
+00:49:35.820 --> 00:49:38.060
+conecte a capacidade necessária.
+
+1590
+00:49:38.220 --> 00:49:39.600
+Pontos para lembrar:
+
+1591
+00:49:39.600 --> 00:49:40.540
+Mensagem;
+
+1592
+00:49:40.540 --> 00:49:42.260
+Bot API; programa;
+
+1593
+00:49:42.260 --> 00:49:44.020
+agente; resultado.
+
+1594
+00:49:44.020 --> 00:49:45.520
+Vamos a um exemplo.
+
+1595
+00:49:45.520 --> 00:49:48.780
+/status consulta o estado do bot sem
+
+1596
+00:49:48.910 --> 00:49:49.720
+IA.
+
+1597
+00:49:49.720 --> 00:49:52.680
+/relatorio calcula vendas fictícias sem
+
+1598
+00:49:52.900 --> 00:49:53.840
+IA.
+
+1599
+00:49:53.840 --> 00:49:56.240
+Um resumo em linguagem natural poderia ser
+
+1600
+00:49:56.240 --> 00:49:59.040
+acrescentado depois, preservando os números calculados.
+
+1601
+00:49:59.040 --> 00:50:01.320
+Agora é sua vez.
+
+1602
+00:50:01.320 --> 00:50:02.320
+Desenhe:
+
+1603
+00:50:02.320 --> 00:50:04.770
+celular → Telegram → bot
+
+1604
+00:50:04.770 --> 00:50:07.100
+→ função permitida → resposta.
+
+1605
+00:50:07.100 --> 00:50:09.133
+Marque em que etapa uma futura chamada
+
+1606
+00:50:09.133 --> 00:50:11.160
+a IA seria realmente útil.
+
+1607
+00:50:11.160 --> 00:50:12.780
+Crie o bot e proteja o token.
+
+1608
+00:50:12.780 --> 00:50:13.900
+No Telegram,
+
+1609
+00:50:13.900 --> 00:50:16.780
+encontre o BotFather oficial e use /newbot.
+
+1610
+00:50:16.780 --> 00:50:19.200
+Escolha nome e identificador conforme as instruções
+
+1611
+00:50:19.200 --> 00:50:20.400
+mostradas.
+
+1612
+00:50:20.679 --> 00:50:22.959
+O token gerado autentica seu programa perante
+
+1613
+00:50:22.959 --> 00:50:24.079
+o Telegram.
+
+1614
+00:50:24.079 --> 00:50:25.619
+Guarde-o como
+
+1615
+00:50:25.859 --> 00:50:26.939
+TELEGRAM_BOT_TOKEN
+
+1616
+00:50:26.939 --> 00:50:28.279
+em um arquivo privado;
+
+1617
+00:50:28.279 --> 00:50:30.159
+o kit tem apenas valores de exemplo.
+
+1618
+00:50:30.159 --> 00:50:31.379
+Por que isso importa?
+
+1619
+00:50:31.379 --> 00:50:33.059
+Quem controla o token pode operar o
+
+1620
+00:50:33.059 --> 00:50:33.959
+bot.
+
+1621
+00:50:33.959 --> 00:50:36.079
+Capturas de tela do processo e URLs
+
+1622
+00:50:36.079 --> 00:50:38.719
+contendo o token podem vazar acesso.
+
+1623
+00:50:38.719 --> 00:50:39.899
+Se houver exposição,
+
+1624
+00:50:39.899 --> 00:50:41.519
+revogue o token no BotFather antes de
+
+1625
+00:50:41.519 --> 00:50:42.419
+continuar.
+
+1626
+00:50:42.419 --> 00:50:43.819
+Pontos para lembrar:
+
+1627
+00:50:43.819 --> 00:50:45.819
+BotFather; token;
+
+1628
+00:50:45.819 --> 00:50:47.319
+variável de ambiente;
+
+1629
+00:50:47.319 --> 00:50:48.499
+rotação.
+
+1630
+00:50:48.499 --> 00:50:49.759
+Vamos a um exemplo.
+
+1631
+00:50:49.759 --> 00:50:51.119
+A professora cria um bot para uso
+
+1632
+00:50:51.119 --> 00:50:52.059
+pessoal.
+
+1633
+00:50:52.059 --> 00:50:53.439
+Ela não coloca o token no README
+
+1634
+00:50:53.439 --> 00:50:55.219
+e não envia o arquivo de credenciais
+
+1635
+00:50:55.219 --> 00:50:56.359
+para os alunos.
+
+1636
+00:50:56.359 --> 00:50:58.999
+Cada instalação usa suas próprias credenciais.
+
+1637
+00:50:59.059 --> 00:51:00.339
+Agora é sua vez.
+
+1638
+00:51:00.339 --> 00:51:01.959
+Use o modo --identify
+
+1639
+00:51:01.959 --> 00:51:04.439
+do kit: ele informa o ID de
+
+1640
+00:51:04.439 --> 00:51:07.139
+quem envia /start no terminal local,
+
+1641
+00:51:07.139 --> 00:51:09.399
+sem dar acesso às funções operacionais.
+
+1642
+00:51:10.059 --> 00:51:12.499
+Autorize pessoas e ações.
+
+1643
+00:51:12.499 --> 00:51:14.839
+O bot do kit aceita apenas conversas
+
+1644
+00:51:14.839 --> 00:51:17.019
+privadas e IDs configurados.
+
+1645
+00:51:17.119 --> 00:51:19.619
+Também aceita somente os comandos conhecidos.
+
+1646
+00:51:20.079 --> 00:51:22.379
+Verificar o ID é diferente de verificar
+
+1647
+00:51:22.379 --> 00:51:23.879
+o nome visível:
+
+1648
+00:51:24.019 --> 00:51:25.399
+nomes podem mudar.
+
+1649
+00:51:25.399 --> 00:51:27.099
+Uma mensagem de desconhecido
+
+1650
+00:51:27.099 --> 00:51:29.839
+não deve acionar leitura de arquivos ou
+
+1651
+00:51:29.839 --> 00:51:31.599
+comandos do sistema.
+
+1652
+00:51:31.599 --> 00:51:32.919
+Por que isso importa?
+
+1653
+00:51:32.919 --> 00:51:35.179
+Um bot encontrado na internet pode receber
+
+1654
+00:51:35.179 --> 00:51:36.897
+mensagens inesperadas.
+
+1655
+00:51:37.537 --> 00:51:40.077
+Autenticação do programa com token não significa
+
+1656
+00:51:40.077 --> 00:51:42.417
+autorização de qualquer pessoa que fale com
+
+1657
+00:51:42.417 --> 00:51:43.417
+ele.
+
+1658
+00:51:43.417 --> 00:51:45.277
+São controles distintos.
+
+1659
+00:51:45.417 --> 00:51:46.857
+Pontos para lembrar:
+
+1660
+00:51:46.857 --> 00:51:48.077
+ID numérico;
+
+1661
+00:51:48.077 --> 00:51:49.317
+lista de acesso;
+
+1662
+00:51:49.317 --> 00:51:50.517
+conversa privada;
+
+1663
+00:51:50.517 --> 00:51:51.977
+comandos fixos.
+
+1664
+00:51:52.217 --> 00:51:53.437
+Vamos a um exemplo.
+
+1665
+00:51:53.437 --> 00:51:56.017
+O dono escreve /relatorio e recebe totais
+
+1666
+00:51:56.017 --> 00:51:57.217
+fictícios.
+
+1667
+00:51:57.837 --> 00:51:59.997
+Um usuário fora da lista não recebe
+
+1668
+00:51:59.997 --> 00:52:01.137
+dados.
+
+1669
+00:52:01.137 --> 00:52:02.377
+Mesmo o dono não pode escrever um
+
+1670
+00:52:02.377 --> 00:52:04.257
+comando de shell e esperar que o
+
+1671
+00:52:04.257 --> 00:52:05.757
+bot o execute.
+
+1672
+00:52:05.877 --> 00:52:07.117
+Agora é sua vez.
+
+1673
+00:52:07.117 --> 00:52:08.517
+Leia a função
+
+1674
+00:52:08.567 --> 00:52:10.317
+handle_message do kit.
+
+1675
+00:52:10.317 --> 00:52:12.137
+Localize a conferência de ID e chat
+
+1676
+00:52:12.137 --> 00:52:14.957
+privado antes do despacho dos comandos.
+
+1677
+00:52:15.237 --> 00:52:16.877
+Comece com long polling.
+
+1678
+00:52:16.877 --> 00:52:18.557
+Long polling é o programa perguntar ao
+
+1679
+00:52:18.557 --> 00:52:20.617
+Telegram por mensagens e esperar um pouco
+
+1680
+00:52:20.617 --> 00:52:22.677
+quando não há novidades.
+
+1681
+00:52:22.677 --> 00:52:24.537
+É simples para aprender e não exige
+
+1682
+00:52:24.537 --> 00:52:26.917
+abrir uma porta pública de entrada.
+
+1683
+00:52:26.917 --> 00:52:29.177
+Webhook é outra estratégia,
+
+1684
+00:52:29.177 --> 00:52:30.977
+em que o Telegram chama um endereço
+
+1685
+00:52:30.977 --> 00:52:32.177
+HTTPS
+
+1686
+00:52:32.617 --> 00:52:33.697
+seu;
+
+1687
+00:52:33.697 --> 00:52:35.877
+não é necessária neste laboratório.
+
+1688
+00:52:36.037 --> 00:52:37.337
+Por que isso importa?
+
+1689
+00:52:37.337 --> 00:52:39.817
+Escolher um único modo reduz problemas de
+
+1690
+00:52:39.817 --> 00:52:41.017
+configuração.
+
+1691
+00:52:41.557 --> 00:52:43.897
+Mantenha uma única instância buscando mensagens para
+
+1692
+00:52:43.897 --> 00:52:45.017
+um bot:
+
+1693
+00:52:45.017 --> 00:52:48.377
+processos duplicados podem disputar atualizações.
+
+1694
+00:52:48.857 --> 00:52:50.197
+Pontos para lembrar:
+
+1695
+00:52:50.197 --> 00:52:51.277
+getUpdates;
+
+1696
+00:52:51.277 --> 00:52:53.197
+offset; timeout;
+
+1697
+00:52:53.197 --> 00:52:54.457
+instância única;
+
+1698
+00:52:54.457 --> 00:52:55.656
+acesso de saída.
+
+1699
+00:52:55.656 --> 00:52:56.456
+Vamos a um exemplo.
+
+1700
+00:52:56.456 --> 00:52:59.156
+O processo aguarda até 25 segundos por
+
+1701
+00:52:59.156 --> 00:53:00.356
+uma mensagem.
+
+1702
+00:53:00.356 --> 00:53:02.556
+Ao recebê-la, atualiza o offset para não
+
+1703
+00:53:02.556 --> 00:53:04.216
+repetir a mesma consulta.
+
+1704
+00:53:04.216 --> 00:53:05.856
+Após uma falha de rede,
+
+1705
+00:53:05.856 --> 00:53:07.636
+espera antes de tentar de novo.
+
+1706
+00:53:07.636 --> 00:53:09.456
+Agora é sua vez.
+
+1707
+00:53:09.456 --> 00:53:11.816
+Inicie com python3 bot.py.
+
+1708
+00:53:12.136 --> 00:53:14.036
+Use Ctrl+C para encerrar.
+
+1709
+00:53:14.036 --> 00:53:15.556
+Se surgir conflito,
+
+1710
+00:53:15.556 --> 00:53:17.256
+confira se outro processo usa o mesmo
+
+1711
+00:53:17.256 --> 00:53:20.356
+token ou se existe webhook configurado.
+
+1712
+00:53:20.356 --> 00:53:22.856
+Conecte capacidades em etapas.
+
+1713
+00:53:22.856 --> 00:53:26.136
+O kit deliberadamente separa transporte e funções
+
+1714
+00:53:26.136 --> 00:53:27.356
+de trabalho.
+
+1715
+00:53:27.356 --> 00:53:28.796
+Começa determinístico:
+
+1716
+00:53:28.876 --> 00:53:32.016
+status e relatório de dados fictícios.
+
+1717
+00:53:32.256 --> 00:53:33.596
+Para acoplar
+
+1718
+00:53:33.616 --> 00:53:36.896
+IA, defina uma função com entrada limitada,
+
+1719
+00:53:36.896 --> 00:53:39.276
+timeout, teto de saída e revisão.
+
+1720
+00:53:39.276 --> 00:53:42.016
+Não exponha codex exec diretamente a mensagens
+
+1721
+00:53:42.016 --> 00:53:45.916
+públicas nem desative proteções para fazê-lo funcionar.
+
+1722
+00:53:46.256 --> 00:53:47.856
+Por que isso importa?
+
+1723
+00:53:47.856 --> 00:53:50.296
+Um programa previsível permite testar a base
+
+1724
+00:53:50.296 --> 00:53:51.716
+sem gastar API.
+
+1725
+00:53:51.716 --> 00:53:55.316
+Depois, você avalia se a IA melhora
+
+1726
+00:53:55.316 --> 00:53:56.516
+interpretação,
+
+1727
+00:53:56.776 --> 00:53:59.016
+resumo ou classificação e
+
+1728
+00:53:59.016 --> 00:54:01.856
+mede o resultado com uma referência conhecida.
+
+1729
+00:54:02.316 --> 00:54:03.796
+Pontos para lembrar:
+
+1730
+00:54:03.796 --> 00:54:05.276
+Função de domínio;
+
+1731
+00:54:05.276 --> 00:54:07.116
+limites; timeout;
+
+1732
+00:54:07.116 --> 00:54:08.116
+revisão;
+
+1733
+00:54:08.116 --> 00:54:08.916
+dados mínimos.
+
+1734
+00:54:09.240 --> 00:54:10.620
+Vamos a um exemplo.
+
+1735
+00:54:10.620 --> 00:54:12.720
+Uma função de resumo pode receber apenas
+
+1736
+00:54:12.720 --> 00:54:15.060
+o total e três categorias,
+
+1737
+00:54:15.060 --> 00:54:16.400
+em vez de todo o diretório de
+
+1738
+00:54:16.400 --> 00:54:17.580
+projetos.
+
+1739
+00:54:17.580 --> 00:54:19.980
+O texto gerado nunca altera o total
+
+1740
+00:54:19.980 --> 00:54:21.820
+calculado pelo programa.
+
+1741
+00:54:21.820 --> 00:54:23.000
+Agora é sua vez.
+
+1742
+00:54:23.000 --> 00:54:25.040
+Escreva um contrato de integração:
+
+1743
+00:54:25.080 --> 00:54:27.300
+dados enviados, modelo disponível,
+
+1744
+00:54:27.300 --> 00:54:28.480
+limite de custo,
+
+1745
+00:54:28.480 --> 00:54:31.200
+tempo máximo e ação quando a IA
+
+1746
+00:54:31.200 --> 00:54:32.180
+falhar.
+
+1747
+00:54:32.180 --> 00:54:34.400
+O bot base permanece útil sem essa
+
+1748
+00:54:34.400 --> 00:54:35.560
+extensão.
+
+1749
+00:54:35.560 --> 00:54:37.500
+Teste operação e falhas.
+
+1750
+00:54:37.500 --> 00:54:39.500
+Teste remetente permitido,
+
+1751
+00:54:39.540 --> 00:54:40.440
+bloqueado,
+
+1752
+00:54:40.440 --> 00:54:44.280
+grupo, comando desconhecido e dados ausentes.
+
+1753
+00:54:44.560 --> 00:54:47.160
+Logs devem informar tipo de falha e
+
+1754
+00:54:47.160 --> 00:54:51.240
+horário, sem token nem mensagens privadas completas.
+
+1755
+00:54:51.240 --> 00:54:52.480
+No laboratório,
+
+1756
+00:54:52.560 --> 00:54:55.120
+desligar o processo deve parar as respostas:
+
+1757
+00:54:55.120 --> 00:54:57.020
+isso prova que o programa local está
+
+1758
+00:54:57.020 --> 00:54:58.340
+no caminho.
+
+1759
+00:54:58.360 --> 00:54:59.700
+Por que isso importa?
+
+1760
+00:54:59.700 --> 00:55:01.740
+Uma resposta correta não prova que o
+
+1761
+00:55:01.740 --> 00:55:04.280
+bot está restrito nem que recupera rede.
+
+1762
+00:55:04.280 --> 00:55:06.840
+Um conjunto pequeno de cenários demonstra as
+
+1763
+00:55:06.840 --> 00:55:09.480
+propriedades importantes antes de migrar para uma
+
+1764
+00:55:09.480 --> 00:55:10.680
+VPS.
+
+1765
+00:55:11.580 --> 00:55:13.040
+Pontos para lembrar:
+
+1766
+00:55:13.040 --> 00:55:14.060
+Autoteste;
+
+1767
+00:55:14.060 --> 00:55:15.160
+falha de rede;
+
+1768
+00:55:15.160 --> 00:55:16.860
+logs sem segredo;
+
+1769
+00:55:16.860 --> 00:55:18.960
+interrupção; diagnóstico.
+
+1770
+00:55:19.220 --> 00:55:20.460
+Vamos a um exemplo.
+
+1771
+00:55:20.460 --> 00:55:24.460
+Se /status funciona e /relatorio falha,
+
+1772
+00:55:24.460 --> 00:55:26.040
+investigue o arquivo de dados.
+
+1773
+00:55:26.040 --> 00:55:27.420
+Se nenhum funciona,
+
+1774
+00:55:27.420 --> 00:55:28.580
+confira processo,
+
+1775
+00:55:28.580 --> 00:55:30.160
+autenticação e conexão.
+
+1776
+00:55:30.560 --> 00:55:31.760
+Não troque o modelo:
+
+1777
+00:55:31.760 --> 00:55:33.610
+esses comandos nem usam
+
+1778
+00:55:33.610 --> 00:55:34.360
+IA.
+
+1779
+00:55:34.360 --> 00:55:35.660
+Agora é sua vez.
+
+1780
+00:55:35.660 --> 00:55:39.360
+Execute --self-test e guarde a saída.
+
+1781
+00:55:39.360 --> 00:55:41.620
+Depois teste a conversa real com sua
+
+1782
+00:55:41.620 --> 00:55:42.560
+conta;
+
+1783
+00:55:42.560 --> 00:55:44.800
+diferencie no registro o que foi simulado
+
+1784
+00:55:44.800 --> 00:55:47.440
+e o que foi testado no Telegram.
+
+1785
+00:55:47.440 --> 00:55:48.760
+Vamos ao laboratório.
+
+1786
+00:55:48.760 --> 00:55:51.820
+Um bot que responde sem executar mensagens.
+
+1787
+00:55:51.900 --> 00:55:52.480
+Passo 1.
+
+1788
+00:55:52.480 --> 00:55:53.680
+Leia
+
+1789
+00:55:54.740 --> 00:55:55.940
+materiais/bot/README.md
+
+1790
+00:55:56.400 --> 00:55:58.080
+e rode o
+
+1791
+00:55:58.080 --> 00:55:59.720
+autoteste offline do bot,
+
+1792
+00:55:59.720 --> 00:56:00.700
+sem token.
+
+1793
+00:56:00.700 --> 00:56:02.140
+Passo 2.
+
+1794
+00:56:02.140 --> 00:56:04.320
+Crie seu bot no BotFather oficial e
+
+1795
+00:56:04.320 --> 00:56:06.880
+guarde o token somente no .env local.
+
+1796
+00:56:06.880 --> 00:56:08.240
+Passo 3.
+
+1797
+00:56:08.240 --> 00:56:09.980
+Descubra seu ID com o modo de
+
+1798
+00:56:09.980 --> 00:56:11.880
+identificação local e configure
+
+1799
+00:56:11.880 --> 00:56:13.520
+a lista de acesso.
+
+1800
+00:56:13.520 --> 00:56:14.740
+Passo 4.
+
+1801
+00:56:14.740 --> 00:56:16.120
+Inicie o bot,
+
+1802
+00:56:16.120 --> 00:56:18.740
+envie /status e /relatorio na conversa privada
+
+1803
+00:56:18.740 --> 00:56:20.900
+e confira os resultados.
+
+1804
+00:56:21.020 --> 00:56:22.260
+Antes de avançar,
+
+1805
+00:56:22.260 --> 00:56:23.540
+pense nesta pergunta.
+
+1806
+00:56:23.540 --> 00:56:25.960
+Uma mensagem do Telegram pode ser passada
+
+1807
+00:56:25.960 --> 00:56:27.740
+diretamente para o shell?
+
+1808
+00:56:27.740 --> 00:56:28.760
+A resposta é:
+
+1809
+00:56:28.760 --> 00:56:29.960
+Não.
+
+1810
+00:56:30.160 --> 00:56:32.780
+O bot deve mapear comandos permitidos a
+
+1811
+00:56:32.780 --> 00:56:35.700
+funções definidas e verificar o remetente.
+
+1812
+00:56:35.700 --> 00:56:37.440
+Se você consegue explicar isso com suas
+
+1813
+00:56:37.440 --> 00:56:40.580
+palavras e mostrar o resultado do exercício,
+
+1814
+00:56:40.580 --> 00:56:42.780
+pode seguir para a próxima etapa.
+
+1815
+00:56:42.780 --> 00:56:43.940
+Módulo 8.
+
+1816
+00:56:43.940 --> 00:56:46.560
+VPS do zero e operação
+
+1817
+00:56:46.640 --> 00:56:47.480
+24/7.
+
+1818
+00:56:47.480 --> 00:56:49.380
+Nosso objetivo é Preparar um plano de
+
+1819
+00:56:49.380 --> 00:56:50.420
+implantação,
+
+1820
+00:56:50.420 --> 00:56:53.660
+supervisão, backup e verificação do serviço.
+
+1821
+00:56:54.100 --> 00:56:55.140
+Ao final,
+
+1822
+00:56:55.140 --> 00:56:56.640
+vamos fazer o exercício:
+
+1823
+00:56:56.640 --> 00:56:59.440
+Da pasta local a um serviço supervisionado.
+
+1824
+00:56:59.780 --> 00:57:01.580
+Uma VPS é uma máquina sob sua
+
+1825
+00:57:01.580 --> 00:57:02.780
+responsabilidade.
+
+1826
+00:57:03.080 --> 00:57:06.300
+VPS é um servidor virtual alugado:
+
+1827
+00:57:06.300 --> 00:57:08.680
+um computador remoto com memória,
+
+1828
+00:57:08.680 --> 00:57:10.120
+disco e rede.
+
+1829
+00:57:10.120 --> 00:57:11.800
+Você administra usuários,
+
+1830
+00:57:11.800 --> 00:57:13.800
+atualizações e processos.
+
+1831
+00:57:13.800 --> 00:57:15.860
+Comece com uma máquina pequena compatível com
+
+1832
+00:57:15.860 --> 00:57:16.880
+a aplicação;
+
+1833
+00:57:16.880 --> 00:57:18.840
+não contrate GPU apenas para chamar um
+
+1834
+00:57:18.840 --> 00:57:20.000
+modelo por API.
+
+1835
+00:57:20.000 --> 00:57:22.380
+O modelo remoto roda na infraestrutura do
+
+1836
+00:57:22.380 --> 00:57:23.580
+provedor.
+
+1837
+00:57:23.840 --> 00:57:25.200
+Por que isso importa?
+
+1838
+00:57:25.200 --> 00:57:27.700
+Uma máquina ligada não significa um serviço
+
+1839
+00:57:27.700 --> 00:57:28.900
+saudável.
+
+1840
+00:57:29.080 --> 00:57:30.300
+Custos de VPS,
+
+1841
+00:57:30.300 --> 00:57:33.220
+armazenamento e API são separados.
+
+1842
+00:57:33.220 --> 00:57:34.440
+Antes de contratar,
+
+1843
+00:57:34.440 --> 00:57:36.720
+defina o que precisa rodar continuamente
+
+1844
+00:57:36.720 --> 00:57:39.200
+e quem verificará incidentes.
+
+1845
+00:57:39.780 --> 00:57:41.260
+Pontos para lembrar:
+
+1846
+00:57:41.260 --> 00:57:42.680
+Servidor remoto;
+
+1847
+00:57:42.680 --> 00:57:44.040
+recursos; custo
+
+1848
+00:57:44.040 --> 00:57:45.660
+recorrente; responsabilidade
+
+1849
+00:57:45.900 --> 00:57:46.400
+operacional.
+
+1850
+00:57:46.260 --> 00:57:47.240
+Vamos
+
+1851
+00:57:47.240 --> 00:57:47.740
+a um exemplo.
+
+1852
+00:57:47.400 --> 00:57:48.400
+Um
+
+1853
+00:57:48.400 --> 00:57:50.720
+bot pequeno que consulta dados fictícios não
+
+1854
+00:57:50.720 --> 00:57:52.840
+precisa da mesma infraestrutura que um modelo
+
+1855
+00:57:52.840 --> 00:57:54.040
+local.
+
+1856
+00:57:54.120 --> 00:57:55.920
+A gestora estima carga,
+
+1857
+00:57:55.920 --> 00:57:58.800
+orçamento e disponibilidade antes de escolher o
+
+1858
+00:57:58.800 --> 00:58:00.000
+plano.
+
+1859
+00:58:00.200 --> 00:58:00.720
+Agora é sua vez.
+
+1860
+00:58:00.720 --> 00:58:01.920
+Preencha
+
+1861
+00:58:02.800 --> 00:58:03.680
+materiais/plano-vps.md.
+
+1862
+00:58:03.680 --> 00:58:04.620
+Registre
+
+1863
+00:58:04.620 --> 00:58:05.800
+sistema
+
+1864
+00:58:05.800 --> 00:58:08.040
+operacional, forma de acesso,
+
+1865
+00:58:08.040 --> 00:58:11.380
+limite mensal, responsável e forma de desligar
+
+1866
+00:58:11.380 --> 00:58:12.700
+o recurso.
+
+1867
+00:58:12.980 --> 00:58:15.920
+Entre por SSH e preserve acesso.
+
+1868
+00:58:15.920 --> 00:58:19.440
+SSH cria uma conexão protegida para administrar
+
+1869
+00:58:19.440 --> 00:58:20.480
+a máquina.
+
+1870
+00:58:20.480 --> 00:58:23.220
+Use a chave pública cadastrada conforme
+
+1871
+00:58:23.800 --> 00:58:26.040
+o provedor e confira a identidade do
+
+1872
+00:58:26.040 --> 00:58:27.240
+servidor.
+
+1873
+00:58:27.240 --> 00:58:29.060
+Crie um usuário de trabalho com permissões
+
+1874
+00:58:29.060 --> 00:58:30.160
+administrativas
+
+1875
+00:58:30.160 --> 00:58:32.040
+quando necessário.
+
+1876
+00:58:32.260 --> 00:58:34.920
+Mantenha a sessão original aberta enquanto testa
+
+1877
+00:58:34.920 --> 00:58:36.500
+uma segunda conexão.
+
+1878
+00:58:36.500 --> 00:58:37.800
+Por que isso importa?
+
+1879
+00:58:37.800 --> 00:58:40.640
+Mudar firewall ou autenticação sem testar uma
+
+1880
+00:58:40.640 --> 00:58:42.720
+rota de recuperação pode bloquear seu próprio
+
+1881
+00:58:42.720 --> 00:58:43.920
+acesso.
+
+1882
+00:58:44.260 --> 00:58:46.340
+O console do provedor é a alternativa
+
+1883
+00:58:46.340 --> 00:58:48.600
+quando a conexão normal falha;
+
+1884
+00:58:48.600 --> 00:58:50.680
+confira que ele funciona antes de restringir
+
+1885
+00:58:50.680 --> 00:58:51.580
+a rede.
+
+1886
+00:58:51.580 --> 00:58:53.120
+Pontos para lembrar:
+
+1887
+00:58:53.180 --> 00:58:54.480
+Chave pública;
+
+1888
+00:58:54.480 --> 00:58:55.940
+impressão digital;
+
+1889
+00:58:55.960 --> 00:58:56.867
+usuário;
+
+1890
+00:58:56.867 --> 00:58:57.367
+sudo; recuperação.
+
+1891
+00:58:56.867 --> 00:58:57.900
+Vamos
+
+1892
+00:58:57.900 --> 00:58:59.100
+a
+
+1893
+00:58:59.240 --> 00:59:00.220
+um exemplo.
+
+1894
+00:59:00.220 --> 00:59:01.840
+O comando ssh
+
+1895
+00:59:02.190 --> 00:59:03.160
+usuario@ip-da-vps
+
+1896
+00:59:03.160 --> 00:59:04.900
+abre a sessão.
+
+1897
+00:59:05.340 --> 00:59:08.900
+usuario e ip-da-vps são campos para substituir,
+
+1898
+00:59:08.900 --> 00:59:10.200
+não valores reais.
+
+1899
+00:59:10.200 --> 00:59:12.900
+O nome do prompt e pwd ajudam
+
+1900
+00:59:12.900 --> 00:59:15.840
+a confirmar em qual máquina você está.
+
+1901
+00:59:15.900 --> 00:59:17.440
+Agora é sua vez.
+
+1902
+00:59:17.440 --> 00:59:19.520
+Teste a segunda sessão antes de encerrar
+
+1903
+00:59:19.520 --> 00:59:20.820
+a primeira.
+
+1904
+00:59:20.820 --> 00:59:23.540
+Não desative login ou altere porta SSH
+
+1905
+00:59:23.540 --> 00:59:26.380
+seguindo um comando sem saber como recuperar
+
+1906
+00:59:26.380 --> 00:59:26.980
+acesso.
+
+1907
+00:59:27.380 --> 00:59:28.920
+Instale só o necessário.
+
+1908
+00:59:28.920 --> 00:59:32.040
+Os exemplos do laboratório usam Ubuntu com
+
+1909
+00:59:32.040 --> 00:59:32.680
+apt.
+
+1910
+00:59:32.680 --> 00:59:34.740
+Atualize a lista de pacotes e revise
+
+1911
+00:59:34.740 --> 00:59:36.380
+a atualização proposta.
+
+1912
+00:59:36.380 --> 00:59:38.920
+O bot base precisa de Python 3;
+
+1913
+00:59:38.920 --> 00:59:41.180
+Git ajuda a transferir o projeto.
+
+1914
+00:59:41.180 --> 00:59:43.720
+Node, Docker e Codex
+
+1915
+00:59:43.760 --> 00:59:46.520
+são opcionais conforme a aplicação,
+
+1916
+00:59:46.520 --> 00:59:49.120
+não uma lista obrigatória para qualquer VPS.
+
+1917
+00:59:49.120 --> 00:59:50.380
+Por que isso importa?
+
+1918
+00:59:50.380 --> 00:59:52.660
+Cada dependência acrescenta manutenção.
+
+1919
+00:59:52.660 --> 00:59:54.400
+Um serviço simples,
+
+1920
+00:59:54.400 --> 00:59:55.640
+com poucas peças,
+
+1921
+00:59:55.640 --> 00:59:57.160
+é mais fácil de explicar,
+
+1922
+00:59:57.160 --> 00:59:59.000
+atualizar e recuperar.
+
+1923
+00:59:59.000 --> 01:00:01.560
+Instalar ferramentas por hábito cria trabalho sem
+
+1924
+01:00:01.560 --> 01:00:03.940
+aumentar a capacidade necessária.
+
+1925
+01:00:04.020 --> 01:00:05.500
+Pontos para lembrar:
+
+1926
+01:00:05.500 --> 01:00:07.060
+apt update;
+
+1927
+01:00:07.060 --> 01:00:08.740
+apt upgrade;
+
+1928
+01:00:08.740 --> 01:00:09.940
+dependência;
+
+1929
+01:00:10.000 --> 01:00:11.200
+ambiente virtual
+
+1930
+01:00:11.200 --> 01:00:12.340
+quando necessário.
+
+1931
+01:00:12.340 --> 01:00:13.640
+Vamos a um exemplo.
+
+1932
+01:00:13.640 --> 01:00:15.220
+Sequência de referência:
+
+1933
+01:00:15.220 --> 01:00:16.880
+sudo apt update,
+
+1934
+01:00:16.880 --> 01:00:18.920
+sudo apt upgrade,
+
+1935
+01:00:18.920 --> 01:00:20.048
+sudo
+
+1936
+01:00:20.048 --> 01:00:21.680
+apt install git python3.
+
+1937
+01:00:21.680 --> 01:00:24.200
+O bot do kit usa somente a
+
+1938
+01:00:24.200 --> 01:00:27.800
+biblioteca padrão, sem instalar pacotes Python externos.
+
+1939
+01:00:27.800 --> 01:00:28.440
+Agora é sua vez.
+
+1940
+01:00:28.440 --> 01:00:30.900
+Antes de confirmar a atualização,
+
+1941
+01:00:31.000 --> 01:00:32.740
+leia os pacotes envolvidos.
+
+1942
+01:00:32.740 --> 01:00:35.673
+Confira python3 --version e
+
+1943
+01:00:35.673 --> 01:00:38.320
+git --version, depois crie ~/projetos na conta
+
+1944
+01:00:38.320 --> 01:00:39.600
+de trabalho.
+
+1945
+01:00:39.600 --> 01:00:41.780
+Proteja a rede e as credenciais.
+
+1946
+01:00:41.900 --> 01:00:44.024
+Firewall filtra conexões de rede.
+
+1947
+01:00:44.024 --> 01:00:45.264
+Para long polling,
+
+1948
+01:00:45.264 --> 01:00:47.764
+o bot precisa sair para HTTPS;
+
+1949
+01:00:48.464 --> 01:00:49.964
+não precisa expor uma porta de bot
+
+1950
+01:00:49.964 --> 01:00:51.404
+à internet.
+
+1951
+01:00:51.424 --> 01:00:52.824
+Antes de ativar UFW,
+
+1952
+01:00:52.824 --> 01:00:55.584
+libere a porta SSH realmente usada e
+
+1953
+01:00:55.584 --> 01:00:57.994
+confira regras locais e do provedor.
+
+1954
+01:00:57.994 --> 01:01:01.264
+Restrinja o .env com chmod 600 e
+
+1955
+01:01:01.264 --> 01:01:03.444
+deixe-o fora do Git.
+
+1956
+01:01:03.444 --> 01:01:04.964
+Por que isso importa?
+
+1957
+01:01:04.964 --> 01:01:07.144
+Abrir todas as portas para “fazer funcionar”
+
+1958
+01:01:07.144 --> 01:01:10.324
+amplia o risco sem diagnosticar a causa.
+
+1959
+01:01:10.324 --> 01:01:12.044
+Se o processo não responde,
+
+1960
+01:01:12.044 --> 01:01:13.244
+rede de saída,
+
+1961
+01:01:13.244 --> 01:01:16.804
+token e execução merecem checagens distintas.
+
+1962
+01:01:16.804 --> 01:01:18.264
+Pontos para lembrar:
+
+1963
+01:01:18.264 --> 01:01:19.604
+Entrada e saída;
+
+1964
+01:01:19.604 --> 01:01:21.084
+porta SSH;
+
+1965
+01:01:21.304 --> 01:01:22.644
+regra de firewall;
+
+1966
+01:01:22.644 --> 01:01:24.004
+permissões de arquivo.
+
+1967
+01:01:24.004 --> 01:01:25.344
+Vamos a um exemplo.
+
+1968
+01:01:25.344 --> 01:01:27.624
+Se SSH usa a porta 22,
+
+1969
+01:01:27.624 --> 01:01:28.809
+sudo
+
+1970
+01:01:28.809 --> 01:01:29.754
+ufw
+
+1971
+01:01:29.754 --> 01:01:30.699
+allow
+
+1972
+01:01:30.699 --> 01:01:31.644
+22/tcp
+
+1973
+01:01:31.644 --> 01:01:32.544
+pode ser apropriado.
+
+1974
+01:01:32.544 --> 01:01:34.624
+Se usa outra porta,
+
+1975
+01:01:34.624 --> 01:01:36.264
+a regra precisa mudar.
+
+1976
+01:01:36.264 --> 01:01:39.624
+Só execute sudo ufw enable após testar
+
+1977
+01:01:39.624 --> 01:01:42.664
+a configuração e o acesso de recuperação.
+
+1978
+01:01:42.664 --> 01:01:43.964
+Agora é sua vez.
+
+1979
+01:01:43.964 --> 01:01:46.484
+Liste portas realmente necessárias no plano.
+
+1980
+01:01:46.484 --> 01:01:49.604
+Registre quais comandos variam por provedor
+
+1981
+01:01:50.144 --> 01:01:52.224
+e nunca trate o exemplo de porta
+
+1982
+01:01:52.224 --> 01:01:53.964
+como universal.
+
+1983
+01:01:54.044 --> 01:01:55.764
+Systemd supervisiona
+
+1984
+01:01:55.824 --> 01:01:57.244
+o processo.
+
+1985
+01:01:57.244 --> 01:02:00.088
+systemd é o gerenciador de serviços de
+
+1986
+01:02:00.088 --> 01:02:01.188
+muitas distribuições
+
+1987
+01:02:01.188 --> 01:02:02.008
+Linux.
+
+1988
+01:02:02.008 --> 01:02:04.588
+Uma unidade descreve qual programa iniciar,
+
+1989
+01:02:04.588 --> 01:02:07.588
+com qual usuário e em qual pasta.
+
+1990
+01:02:09.088 --> 01:02:10.288
+Restart=on-failure
+
+1991
+01:02:11.328 --> 01:02:12.668
+reinicia após
+
+1992
+01:02:12.668 --> 01:02:14.508
+uma falha, mas não corrige um erro
+
+1993
+01:02:14.508 --> 01:02:15.708
+persistente.
+
+1994
+01:02:15.768 --> 01:02:18.248
+O kit fornece uma unidade parametrizada para
+
+1995
+01:02:18.248 --> 01:02:19.788
+o usuário oswork.
+
+1996
+01:02:19.788 --> 01:02:21.468
+Por que isso importa?
+
+1997
+01:02:21.568 --> 01:02:24.088
+Executar o bot numa sessão SSH pode
+
+1998
+01:02:24.088 --> 01:02:27.068
+encerrar o trabalho ao fechar a conexão.
+
+1999
+01:02:27.128 --> 01:02:29.708
+Supervisão permite reiniciar com a máquina e
+
+2000
+01:02:29.708 --> 01:02:31.128
+centralizar logs.
+
+2001
+01:02:31.128 --> 01:02:32.828
+Ela não substitui alertas,
+
+2002
+01:02:32.828 --> 01:02:34.908
+limites ou análise da causa.
+
+2003
+01:02:34.908 --> 01:02:36.288
+Pontos para lembrar:
+
+2004
+01:02:36.328 --> 01:02:38.308
+Unidade; usuário de serviço;
+
+2005
+01:02:38.308 --> 01:02:39.348
+diretório;
+
+2006
+01:02:39.348 --> 01:02:41.128
+reinício; journal.
+
+2007
+01:02:41.128 --> 01:02:42.748
+Vamos a um exemplo.
+
+2008
+01:02:42.908 --> 01:02:44.688
+Depois de adaptar caminhos,
+
+2009
+01:02:44.688 --> 01:02:45.968
+use sudo
+
+2010
+01:02:46.295 --> 01:02:47.301
+systemctl
+
+2011
+01:02:47.301 --> 01:02:48.308
+daemon-reload
+
+2012
+01:02:48.308 --> 01:02:52.608
+e sudo systemctl enable --now oswork-bot.
+
+2013
+01:02:52.788 --> 01:02:53.738
+Consulte
+
+2014
+01:02:53.738 --> 01:02:55.938
+systemctl status e journalctl
+
+2015
+01:02:55.938 --> 01:02:57.408
+-u oswork-bot
+
+2016
+01:02:58.348 --> 01:02:59.918
+-n 50
+
+2017
+01:02:59.918 --> 01:03:00.508
+--no-pager.
+
+2018
+01:03:00.508 --> 01:03:01.688
+Agora é sua vez.
+
+2019
+01:03:01.688 --> 01:03:05.148
+Faça um reinício controlado com systemctl restart,
+
+2020
+01:03:05.148 --> 01:03:06.088
+confira
+
+2021
+01:03:06.088 --> 01:03:08.548
+/status e registre o horário.
+
+2022
+01:03:08.548 --> 01:03:10.348
+Se falhar, pare o serviço antes de
+
+2023
+01:03:10.348 --> 01:03:13.372
+ficar repetindo tentativas sem diagnóstico.
+
+2024
+01:03:13.412 --> 01:03:16.152
+Disponibilidade exige rotina de cuidado.
+
+2025
+01:03:16.152 --> 01:03:18.572
+Operação contínua combina supervisão,
+
+2026
+01:03:18.572 --> 01:03:20.332
+atualização, monitoramento,
+
+2027
+01:03:20.332 --> 01:03:22.692
+backups e restauração testada.
+
+2028
+01:03:22.692 --> 01:03:25.392
+Faça cópias dos dados fora da máquina,
+
+2029
+01:03:25.392 --> 01:03:28.052
+proteja credenciais e defina retenção.
+
+2030
+01:03:28.052 --> 01:03:30.132
+Um backup só foi validado quando você
+
+2031
+01:03:30.132 --> 01:03:32.932
+restaurou uma cópia e verificou o conteúdo.
+
+2032
+01:03:32.932 --> 01:03:34.112
+Por que isso importa?
+
+2033
+01:03:34.112 --> 01:03:35.152
+Sem monitoramento,
+
+2034
+01:03:35.152 --> 01:03:38.092
+um serviço pode ficar parado durante dias.
+
+2035
+01:03:38.092 --> 01:03:39.732
+Sem teste de restauração,
+
+2036
+01:03:39.732 --> 01:03:41.832
+a cópia pode estar incompleta.
+
+2037
+01:03:41.872 --> 01:03:44.552
+A promessa real é uma rotina recuperável,
+
+2038
+01:03:44.552 --> 01:03:46.292
+não uma máquina infalível.
+
+2039
+01:03:46.292 --> 01:03:47.932
+Pontos para lembrar:
+
+2040
+01:03:48.392 --> 01:03:49.672
+Checagem externa;
+
+2041
+01:03:49.672 --> 01:03:50.572
+logs;
+
+2042
+01:03:50.572 --> 01:03:52.432
+backup fora da VPS;
+
+2043
+01:03:52.432 --> 01:03:53.632
+restauração;
+
+2044
+01:03:53.772 --> 01:03:55.352
+limite de gasto.
+
+2045
+01:03:55.852 --> 01:03:57.032
+Vamos a um exemplo.
+
+2046
+01:03:57.032 --> 01:03:59.812
+Uma verificação diária registra resposta do bot
+
+2047
+01:03:59.812 --> 01:04:01.932
+e espaço em disco.
+
+2048
+01:04:01.932 --> 01:04:03.252
+Um teste mensal
+
+2049
+01:04:03.252 --> 01:04:04.452
+restaura
+
+2050
+01:04:04.622 --> 01:04:05.572
+vendas.csv
+
+2051
+01:04:05.572 --> 01:04:07.612
+em uma pasta separada e compara o
+
+2052
+01:04:07.612 --> 01:04:08.812
+total.
+
+2053
+01:04:08.992 --> 01:04:10.192
+Credenciais
+
+2054
+01:04:10.272 --> 01:04:11.652
+seguem tratamento privado,
+
+2055
+01:04:11.652 --> 01:04:13.272
+sem entrar no backup público.
+
+2056
+01:04:13.272 --> 01:04:14.352
+Agora é sua vez.
+
+2057
+01:04:14.352 --> 01:04:16.972
+Finalize o projeto com cinco evidências:
+
+2058
+01:04:16.972 --> 01:04:18.472
+resposta autorizada,
+
+2059
+01:04:19.172 --> 01:04:20.832
+bloqueio de desconhecido,
+
+2060
+01:04:20.832 --> 01:04:21.852
+reinício,
+
+2061
+01:04:21.852 --> 01:04:24.952
+log sem token e restauração conferida.
+
+2062
+01:04:24.952 --> 01:04:27.272
+Declare qualquer etapa não executada.
+
+2063
+01:04:27.540 --> 01:04:29.340
+Vamos ao laboratório.
+
+2064
+01:04:29.340 --> 01:04:32.260
+Da pasta local a um serviço supervisionado.
+
+2065
+01:04:32.640 --> 01:04:33.240
+Passo 1.
+
+2066
+01:04:33.240 --> 01:04:34.180
+Escolha
+
+2067
+01:04:34.180 --> 01:04:36.200
+uma VPS Ubuntu suportada,
+
+2068
+01:04:36.260 --> 01:04:39.100
+defina orçamento e confirme acesso ao console
+
+2069
+01:04:39.100 --> 01:04:40.480
+de recuperação.
+
+2070
+01:04:40.520 --> 01:04:41.620
+Passo 2.
+
+2071
+01:04:41.620 --> 01:04:43.220
+Crie usuário de trabalho,
+
+2072
+01:04:43.220 --> 01:04:45.480
+teste acesso SSH em uma segunda sessão
+
+2073
+01:04:45.480 --> 01:04:47.760
+e só então configure o firewall.
+
+2074
+01:04:47.760 --> 01:04:48.800
+Passo 3.
+
+2075
+01:04:48.800 --> 01:04:50.720
+Transfira o projeto sem credenciais pelo Git
+
+2076
+01:04:50.720 --> 01:04:53.520
+e configure o .env privado na VPS.
+
+2077
+01:04:53.580 --> 01:04:54.620
+Passo 4.
+
+2078
+01:04:54.620 --> 01:04:56.380
+Adapte a unidade systemd,
+
+2079
+01:04:56.380 --> 01:04:59.260
+inicie o serviço e teste resposta,
+
+2080
+01:04:59.260 --> 01:05:00.820
+reinício controlado,
+
+2081
+01:05:00.820 --> 01:05:02.880
+logs e restauração de backup.
+
+2082
+01:05:02.880 --> 01:05:04.120
+Antes de avançar,
+
+2083
+01:05:04.120 --> 01:05:05.660
+pense nesta pergunta.
+
+2084
+01:05:05.660 --> 01:05:07.760
+Instalar Codex numa VPS garante um agente
+
+2085
+01:05:07.760 --> 01:05:09.420
+ativo 24 horas?
+
+2086
+01:05:09.420 --> 01:05:10.020
+A resposta é:
+
+2087
+01:05:10.020 --> 01:05:11.120
+Não.
+
+2088
+01:05:11.120 --> 01:05:13.660
+É preciso um serviço ou agendador,
+
+2089
+01:05:13.760 --> 01:05:15.280
+processo supervisionado,
+
+2090
+01:05:15.400 --> 01:05:17.060
+credenciais válidas,
+
+2091
+01:05:17.060 --> 01:05:18.880
+rede e monitoramento.
+
+2092
+01:05:19.140 --> 01:05:20.760
+Se você consegue explicar isso com suas
+
+2093
+01:05:20.760 --> 01:05:23.280
+palavras e mostrar o resultado do exercício,
+
+2094
+01:05:23.280 --> 01:05:25.560
+pode seguir para a próxima etapa.
+
+2095
+01:05:25.660 --> 01:05:26.920
+Concluímos os oito módulos.
+
+2096
+01:05:26.920 --> 01:05:29.100
+Você percorreu modelos,
+
+2097
+01:05:29.100 --> 01:05:30.180
+interfaces,
+
+2098
+01:05:30.180 --> 01:05:31.120
+terminal,
+
+2099
+01:05:31.120 --> 01:05:32.880
+organização de arquivos,
+
+2100
+01:05:32.880 --> 01:05:33.940
+instruções,
+
+2101
+01:05:33.940 --> 01:05:35.940
+habilidades, memória, Git,
+
+2102
+01:05:35.940 --> 01:05:39.200
+GitHub, Telegram e operação em servidor.
+
+2103
+01:05:39.200 --> 01:05:41.180
+O próximo passo é escolher uma tarefa
+
+2104
+01:05:41.180 --> 01:05:42.140
+pequena,
+
+2105
+01:05:42.140 --> 01:05:43.740
+definir entrada e saída,
+
+2106
+01:05:43.740 --> 01:05:47.120
+executar, conferir e registrar o que aprendeu.
+
+2107
+01:05:47.740 --> 01:05:49.920
+Volte aos módulos e aos materiais sempre
+
+2108
+01:05:49.920 --> 01:05:51.220
+que precisar.
+
+2109
+01:05:51.240 --> 01:05:53.440
+O sistema melhora quando você registra as
+
+2110
+01:05:53.440 --> 01:05:55.420
+decisões e corrige o ponto certo.

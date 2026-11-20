@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<script>(function(){try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}'),d=document.documentElement;d.classList.toggle('dark',p.theme?p.theme!=='claro':true);if(p.theme)d.dataset.theme=p.theme;if(p.fontScale)d.style.setProperty('--fs-root',p.fontScale+'%');if(p.font)d.dataset.font=p.font;if(p.accent)d.dataset.accent=p.accent;if(p.lineWidth)d.style.setProperty('--measure',p.lineWidth+'ch');if(p.leading)d.style.setProperty('--lh-body',p.leading);}catch(e){document.documentElement.classList.add('dark')}})();</script>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="oswork-v2" name="inema-course"/>
+<meta content="https://inematds.github.io/oswork/capa/capa.png" property="og:image"/>
+<meta content="OSWork v2 — IA como sistema de trabalho" property="og:title"/>
+<meta content="OSWork: IA como sistema de trabalho. Oito módulos práticos, do chat à operação supervisionada." name="description"/><title>Fundamentos | OSWork v2</title>
+<script data-inema-manifest="" type="application/json">{"course": "oswork-v2", "tracks": [{"n": "1", "title": "Fundamentos", "modules": [{"id": "1-1", "title": "Modelos: escolha pela tarefa", "topics": 6, "href": "../../curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Chat, Work e Desktop", "topics": 6, "href": "../../curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Ambiente", "modules": [{"id": "2-1", "title": "Terminal e Codex na prática", "topics": 6, "href": "../../curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Pastas, Markdown e segredos", "topics": 6, "href": "../../curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Continuidade", "modules": [{"id": "3-1", "title": "AGENTS, Skills e memória", "topics": 6, "href": "../../curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Git e GitHub sem perder trabalho", "topics": 6, "href": "../../curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "Operação", "modules": [{"id": "4-1", "title": "Telegram como interface de trabalho", "topics": 6, "href": "../../curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "VPS do zero e operação 24/7", "topics": 6, "href": "../../curso/trilha4/modulo-4-2.html"}]}]}</script>
+<link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../../assets/site.css" rel="stylesheet"/>
+<link href="../../assets/learn.css" rel="stylesheet"/>
+<style>:root{--track:#34d399}html:not(.dark){--track:#047857}</style>
+<link href="https://inematds.github.io/oswork/curso/trilha1/index.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/oswork/es/curso/trilha1/index.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/oswork/en/curso/trilha1/index.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/oswork/curso/trilha1/index.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/oswork/curso/trilha1/index.html" rel="canonical"/></head>
+<body>
+<a class="skip" href="#conteudo">Pular para conteúdo</a>
+<nav aria-label="Navegação principal" class="topnav">
+<div class="wrap">
+<div class="nav-main">
+<a class="brand" href="../../index.html">OSWork v2<span aria-hidden="true">_</span>
+</a>
+<span aria-hidden="true">/</span>
+<a class="text-sky-400" href="https://inema.club">INEMA.CLUB</a>
+<span class="spacer">
+</span>
+<button data-inema-journey-open="">Minha jornada</button>
+<button aria-expanded="false" data-inema-appearance-toggle="#aparencia">Aa · Aparência</button>
+<button aria-label="Alternar tema claro e escuro" onclick="toggleTheme()">◐ Tema</button>
+</div>
+<div class="nav-tracks">
+<a aria-current="page" href="../../curso/trilha1/index.html">T1<span class="long"> · Fundamentos</span>
+</a>
+<a href="../../curso/trilha2/index.html">T2<span class="long"> · Ambiente</span>
+</a>
+<a href="../../curso/trilha3/index.html">T3<span class="long"> · Continuidade</span>
+</a>
+<a href="../../curso/trilha4/index.html">T4<span class="long"> · Operação</span>
+</a>
+<a href="../../materiais/index.html">Materiais</a>
+</div><div aria-label="Idioma do curso" class="language-nav" data-os-languages=""><a aria-current="page" href="index.html" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../../es/curso/trilha1/index.html" hreflang="es" lang="es">Español</a><a href="../../en/curso/trilha1/index.html" hreflang="en" lang="en">English</a></div>
+<div class="appearance" data-inema-appearance="" hidden="" id="aparencia">
+<div class="row">
+<button data-inema-set-theme="inema-dark" type="button">Escuro</button>
+<button data-inema-set-theme="claro" type="button">Claro</button>
+<button data-inema-set-theme="sepia" type="button">Sépia</button>
+<button data-inema-set-theme="foco" type="button">Foco</button>
+<button data-inema-set-theme="contraste" type="button">Alto contraste</button>
+</div>
+<div class="row">
+<span>Tamanho</span>
+<button data-inema-set-fontscale="100">100%</button>
+<button data-inema-set-fontscale="112">112%</button>
+<button data-inema-set-fontscale="125">125%</button>
+<button data-inema-set-font="inter">Sem serifa</button>
+<button data-inema-set-font="leitura">Serifa</button>
+<button data-inema-set-linewidth="60">Coluna estreita</button>
+<button data-inema-set-linewidth="75">Coluna ampla</button>
+<button data-inema-set-leading="1.7">Entrelinha confortável</button>
+</div>
+</div>
+</div>
+</nav>
+<main class="wrap" id="conteudo">
+<header class="hero">
+<div>
+<p class="kicker">
+TRILHA 01 / OSWORK
+</p>
+<h1>Fundamentos</h1>
+<p>
+Entenda o sistema antes de escolher a ferramenta.
+</p>
+<div aria-label="Progresso" aria-valuemax="100" aria-valuemin="0" class="meter" data-inema-meter="trilha:1" role="progressbar">
+<span class="inema-meter-pct" data-inema-meter-pct="">0%</span>
+<span class="inema-meter-count" data-inema-meter-frac="">0 de 0</span>
+</div>
+</div>
+<figure class="hero-panel"><svg aria-label="Modelos: escolha pela tarefa → Chat, Work e Desktop → PRATICAR → CONFERIR" class="w-full h-auto" role="img" viewbox="0 0 490 230"><defs><filter id="glow"><fegaussianblur stddeviation="1"></fegaussianblur></filter></defs><path d="M10 10H480V215H10Z" fill="none" stroke="#334155" stroke-dasharray="3 7"></path><rect fill="#152234" height="65" rx="10" stroke="#34d399" width="215" x="20" y="25"></rect><text fill="#cbd5e1" font-family="monospace" font-size="10" x="36" y="50">01 / OSWORK</text><text fill="#f1f5f9" font-family="sans-serif" font-size="11" x="36" y="72"><tspan x="36" y="62.0">Modelos: escolha pela tarefa</tspan></text><path d="M120 90v25" stroke="#34d399" stroke-width="2"></path><rect fill="#152234" height="65" rx="10" stroke="#38bdf8" width="215" x="255" y="25"></rect><text fill="#cbd5e1" font-family="monospace" font-size="10" x="271" y="50">02 / OSWORK</text><text fill="#f1f5f9" font-family="sans-serif" font-size="14" x="271" y="72">Chat, Work e Desktop</text><path d="M355 90v25" stroke="#34d399" stroke-width="2"></path><rect fill="#152234" height="65" rx="10" stroke="#34d399" width="215" x="20" y="115"></rect><text fill="#cbd5e1" font-family="monospace" font-size="10" x="36" y="140">03 / OSWORK</text><text fill="#f1f5f9" font-family="sans-serif" font-size="14" x="36" y="162">PRATICAR</text><rect fill="#152234" height="65" rx="10" stroke="#38bdf8" width="215" x="255" y="115"></rect><text fill="#cbd5e1" font-family="monospace" font-size="10" x="271" y="140">04 / OSWORK</text><text fill="#f1f5f9" font-family="sans-serif" font-size="14" x="271" y="162">CONFERIR</text></svg>
+<figcaption class="help-note">Leia, aplique numa tarefa pequena e confira o resultado antes de avançar.</figcaption>
+</figure>
+</header>
+<div class="stats">
+<div><strong>2</strong>
+<span>módulos</span>
+</div>
+<div><strong>12</strong>
+<span>tópicos</span>
+</div>
+<div><strong>60 min</strong>
+<span>com prática</span>
+</div>
+<div><strong>Guiado</strong>
+<span>passo a passo</span>
+</div>
+</div>
+<h2>Mapa da trilha</h2>
+<div class="grid">
+<a class="card" href="#modulo-1-1">
+<div class="overline">
+<span>1.1</span>
+<span>~30 min</span>
+</div>
+<h3>🧭 Modelos: escolha pela tarefa</h3>
+<p>
+Comparar modelos com uma tarefa real e um critério de qualidade.
+</p>
+</a>
+<a class="card" href="#modulo-1-2">
+<div class="overline">
+<span>1.2</span>
+<span>~30 min</span>
+</div>
+<h3>🧭 Chat, Work e Desktop</h3>
+<p>
+Redigir uma encomenda de trabalho com entradas, saída e revisão.
+</p>
+</a>
+</div>
+<section class="band">
+<h2 class="text-2xl font-bold">Conteúdo detalhado</h2>
+<article class="module-card" data-inema-module="1-1" data-inema-track="1" id="modulo-1-1">
+<p class="kicker">
+MÓDULO 1.1
+</p>
+<h2 class="text-2xl font-bold">Modelos: escolha pela tarefa</h2>
+<p>
+Comparar modelos com uma tarefa real e um critério de qualidade.
+</p>
+<div aria-label="Progresso" aria-valuemax="100" aria-valuemin="0" class="meter" data-inema-meter="modulo:1-1" role="progressbar">
+<span class="inema-meter-pct" data-inema-meter-pct="">0%</span>
+<span class="inema-meter-count" data-inema-meter-frac="">0 de 0</span>
+</div>
+<div class="topic-item">
+<button aria-controls="p-1-1-1" aria-expanded="false" onclick="toggleTopic(this)">
+<span class="number">1</span>
+<span>IA como sistema de trabalho</span>
+</button>
+<div class="topic-explanation" id="p-1-1-1">
+<h4>O que é</h4>
+<p>
+Quando este curso fala em IA, fala em modelos de linguagem, as LLMs. Um modelo é um mecanismo
+treinado para produzir texto a partir do que você entrega. Existem vários, com nomes, tamanhos e
+custos diferentes, e a primeira pergunta costuma ser qual é o melhor. Essa pergunta não tem resposta
+útil: não existe melhor modelo, existe o modelo adequado à tarefa, ao prazo, ao custo e ao nível de
+conferência que aquele trabalho exige. Por isso o módulo compara modelos com uma tarefa real, e não
+com opinião. Um modelo produz respostas; um sistema organiza como essas respostas viram trabalho. O
+OSWork combina modelo, interface, arquivos, instruções, ferramentas, memória e automações. Pense em
+uma pequena oficina: a habilidade do profissional importa, mas ferramentas, materiais e critérios de
+qualidade também determinam o resultado. Não estamos instalando um novo sistema operacional de
+computador: usamos essa expressão como uma metáfora de organização.
+</p>
+<h4>Por que aprender</h4>
+<p>
+Sem essa distinção, toda falha vira tentativa de escrever um prompt maior. Às vezes falta apenas o
+arquivo de entrada, uma permissão ou a forma de conferir a saída. Separar as peças permite corrigir
+o ponto certo.
+</p>
+<h4>Conceitos-chave</h4>
+<p>
+Modelo raciocina; interface recebe o objetivo; arquivos dão evidência; ferramentas executam; você
+confere.
+</p>
+</div>
+</div>
+<div class="topic-item">
+<button aria-controls="p-1-1-2" aria-expanded="false" onclick="toggleTopic(this)">
+<span class="number">2</span>
+<span>Tipos de IA e para que servem</span>
+</button>
+<div class="topic-explanation" id="p-1-1-2">
+<h4>O que é</h4>
+<p>
+Antes de comparar nomes, separe por função. Modelos de linguagem, as LLMs, escrevem, resumem,
+explicam e programam: aí entram famílias como GPT, com Sol, Terra e Luna, o GPT-6 Astra, e a família
+Claude, com Opus e Fable. Modelos de imagem e de vídeo geram ou editam material visual. E existem
+modelos de classificação, como o Jev, que não conversam: recebem alternativas e devolvem uma
+escolha, um sim ou não, ou uma nota. Há ainda as centrais, que dão acesso a vários provedores por um
+único ponto: o OpenRouter para modelos de linguagem e o Kie para imagem e vídeo. Nomes, versões e
+disponibilidade mudam; esta consulta é de 20/09/2026.
+</p>
+<h4>Por que aprender</h4>
+<p>
+Adotar um modelo como o melhor fecha a porta para tudo que ele não faz. Uma LLM excelente não gera
+um vídeo, e um classificador não escreve o seu relatório. Entender para que cada tipo serve vem
+antes de escolher, e a escolha acontece quando a tarefa aparece, podendo ser outra na semana
+seguinte. Disponibilidade também varia por conta, cliente, autenticação e liberação.
+</p>
+<h4>Conceitos-chave</h4>
+<p>
+Texto; imagem; vídeo; classificação; centrais de acesso; disponibilidade.
+</p>
+</div>
+</div>
+<div class="topic-item">
+<button aria-controls="p-1-1-3" aria-expanded="false" onclick="toggleTopic(this)">
+<span class="number">3</span>
+<span>Modelo não é esforço de raciocínio</span>
+</button>
+<div class="topic-explanation" id="p-1-1-3">
+<h4>O que é</h4>
+<p>
+O modelo é o mecanismo escolhido. O esforço de raciocínio é uma configuração desse mecanismo. Níveis
+mais altos podem gastar mais tempo e tokens, unidades de processamento de texto. Os nomes do seletor
+mudam entre Chat, Work e Codex; não existe uma lista única de Instant, Medium, High e Pro que
+represente todos os produtos.
+</p>
+<h4>Por que aprender</h4>
+<p>
+Pedir o máximo em toda tarefa pode aumentar consumo sem melhorar o resultado. Aumentar esforço
+também não fornece um documento que estava faltando. Primeiro complete as entradas, depois avalie se
+o problema pede mais análise.
+</p>
+<h4>Conceitos-chave</h4>
+<p>
+Modelo e esforço são eixos diferentes; comece pelo padrão; compare em condições iguais.
+</p>
+</div>
+</div>
+<div class="topic-item">
+<button aria-controls="p-1-1-4" aria-expanded="false" onclick="toggleTopic(this)">
+<span class="number">4</span>
+<span>Crie uma régua de qualidade</span>
+</button>
+<div class="topic-explanation" id="p-1-1-4">
+<h4>O que é</h4>
+<p>
+Uma régua transforma opinião em observação. Defina antes do pedido quais fatos precisam aparecer,
+quais erros são inaceitáveis e como a saída será usada. Use três critérios pequenos: fidelidade aos
+dados, formato combinado e possibilidade de verificar as conclusões.
+</p>
+<h4>Por que aprender</h4>
+<p>
+Sem critério, você escolhe a resposta mais bonita. Um relatório pode soar convincente e alterar
+valores. O teste deve refletir o trabalho que você precisa entregar, não uma demonstração feita para
+impressionar.
+</p>
+<h4>Conceitos-chave</h4>
+<p>
+Aceitação; evidência; amostra representativa; comparação controlada.
+</p>
+</div>
+</div>
+<div class="topic-item">
+<button aria-controls="p-1-1-5" aria-expanded="false" onclick="toggleTopic(this)">
+<span class="number">5</span>
+<span>Entenda acesso e cobrança</span>
+</button>
+<div class="topic-explanation" id="p-1-1-5">
+<h4>O que é</h4>
+<p>
+Login com ChatGPT usa os direitos e limites associados à conta e ao espaço de trabalho. Uma chave de
+API usa cobrança por consumo na plataforma. Assinar ChatGPT não significa receber saldo livre para
+qualquer programa que chame a API. Centrais como OpenRouter e Kie têm crédito próprio, cobrado por
+consumo e separado de qualquer assinatura. Confira o método ativo antes de uma execução longa.
+</p>
+<h4>Por que aprender</h4>
+<p>
+Esse cuidado evita descobrir depois que um experimento está consumindo uma conta diferente. Limites
+de uso, acesso a modelos e regras de dados podem mudar; a fonte de verdade é a configuração atual da
+sua conta.
+</p>
+<h4>Conceitos-chave</h4>
+<p>
+Assinatura; autenticação; API; consumo; limite de gasto.
+</p>
+</div>
+</div>
+<div class="topic-item">
+<button aria-controls="p-1-1-6" aria-expanded="false" onclick="toggleTopic(this)">
+<span class="number">6</span>
+<span>Delimite a autonomia</span>
+</button>
+<div class="topic-explanation" id="p-1-1-6">
+<h4>O que é</h4>
+<p>
+Autonomia é uma autorização com escopo, não um convite para fazer qualquer coisa. Combine objetivo,
+arquivos permitidos, ações autorizadas, limite de tempo e condição de parada. A saída deve incluir o
+que foi feito e como foi verificado.
+</p>
+<h4>Por que aprender</h4>
+<p>
+Um agente pode executar mais etapas que um chat, inclusive errar em várias delas. Um limite simples
+protege tempo, orçamento e arquivos sem impedir o trabalho útil. Permissão técnica e instrução
+escrita se complementam.
+</p>
+<h4>Conceitos-chave</h4>
+<p>
+Escopo; aprovação de ações externas; teto de execução; resultado revisável.
+</p>
+</div>
+</div>
+<div class="actions">
+<a class="button primary" href="modulo-1-1.html">Ver completo →</a>
+<button data-modal-src="modulo-1-1.html">Ver em modal</button>
+</div>
+</article>
+<article class="module-card" data-inema-module="1-2" data-inema-track="1" id="modulo-1-2">
+<p class="kicker">
+MÓDULO 1.2
+</p>
+<h2 class="text-2xl font-bold">Chat, Work e Desktop</h2>
+<p>
+Redigir uma encomenda de trabalho com entradas, saída e revisão.
+</p>
+<div aria-label="Progresso" aria-valuemax="100" aria-valuemin="0" class="meter" data-inema-meter="modulo:1-2" role="progressbar">
+<span class="inema-meter-pct" data-inema-meter-pct="">0%</span>
+<span class="inema-meter-count" data-inema-meter-frac="">0 de 0</span>
+</div>
+<div class="topic-item">
+<button aria-controls="p-1-2-1" aria-expanded="false" onclick="toggleTopic(this)">
+<span class="number">1</span>
+<span>Chat resolve uma conversa</span>
+</button>
+<div class="topic-explanation" id="p-1-2-1">
+<h4>O que é</h4>
+<p>
+Chat é uma interface de conversa. Você apresenta uma pergunta, recebe uma resposta e pode ajustar o
+pedido. Funciona bem para esclarecer um conceito ou rascunhar uma mensagem. Recursos adicionais
+variam: um chat também pode trabalhar com arquivos e ferramentas quando disponíveis. A distinção
+didática é a intenção da tarefa, não uma proibição técnica.
+</p>
+<h4>Por que aprender</h4>
+<p>
+Reconhecer uma necessidade pequena evita montar uma automação para algo que precisa apenas de uma
+resposta. O melhor ambiente é o que permite conferir a entrega com menos atrito.
+</p>
+<h4>Conceitos-chave</h4>
+<p>
+Conversa; esclarecimento; rascunho; revisão humana.
+</p>
+</div>
+</div>
+<div class="topic-item">
+<button aria-controls="p-1-2-2" aria-expanded="false" onclick="toggleTopic(this)">
+<span class="number">2</span>
+<span>Work recebe uma encomenda</span>
+</button>
+<div class="topic-explanation" id="p-1-2-2">
+<h4>O que é</h4>
+<p>
+Work permite delegar uma tarefa com resultado revisável, por exemplo uma análise ou um documento.
+Pode usar arquivos e ferramentas aprovadas. Em vez de acompanhar cada frase, você define o que deve
+existir no final e acompanha as etapas relevantes. A disponibilidade depende da conta e do ambiente.
+</p>
+<h4>Por que aprender</h4>
+<p>
+Trabalhos com várias entradas precisam de uma definição de pronto. Sem isso, o agente pode continuar
+pesquisando quando você só precisava de uma comparação de três opções.
+</p>
+<h4>Conceitos-chave</h4>
+<p>
+Objetivo; fontes; entrega; limites; condição de parada.
+</p>
+</div>
+</div>
+<div class="topic-item">
+<button aria-controls="p-1-2-3" aria-expanded="false" onclick="toggleTopic(this)">
+<span class="number">3</span>
+<span>Desktop aproxima os arquivos</span>
+</button>
+<div class="topic-explanation" id="p-1-2-3">
+<h4>O que é</h4>
+<p>
+Desktop significa aplicativo instalado no computador. Em ambientes compatíveis, ele pode acessar
+pastas e aplicativos mediante permissões. A presença do aplicativo não dá acesso universal aos seus
+documentos. Se uma ferramenta estiver indisponível, ofereça os arquivos por um caminho suportado.
+</p>
+<h4>Por que aprender</h4>
+<p>
+Muitas falhas de tarefa são falhas de acesso: o aluno imagina que o agente vê uma pasta, mas ela não
+foi compartilhada. Verificar o contexto antes da execução evita conclusões sobre documentos que o
+modelo nunca leu.
+</p>
+<h4>Conceitos-chave</h4>
+<p>
+Pasta autorizada; acesso local; ferramenta disponível; confirmação de leitura.
+</p>
+</div>
+</div>
+<div class="topic-item">
+<button aria-controls="p-1-2-4" aria-expanded="false" onclick="toggleTopic(this)">
+<span class="number">4</span>
+<span>Local e nuvem são escolhas de execução</span>
+</button>
+<div class="topic-explanation" id="p-1-2-4">
+<h4>O que é</h4>
+<p>
+Local é a execução na sua máquina. Nuvem é a execução em infraestrutura remota. Um trabalho local
+depende de energia, rede e permissões do computador. Alguns ambientes oferecem execução na nuvem que
+continua sem a máquina ligada; isso depende da funcionalidade, não apenas do nome Work.
+</p>
+<h4>Por que aprender</h4>
+<p>
+Uma automação não fica permanente porque foi iniciada numa interface moderna. Você precisa saber
+onde o processo vive, onde os arquivos ficam e de quais conexões ele depende.
+</p>
+<h4>Conceitos-chave</h4>
+<p>
+Localização da execução; persistência; acesso aos arquivos; continuidade.
+</p>
+</div>
+</div>
+<div class="topic-item">
+<button aria-controls="p-1-2-5" aria-expanded="false" onclick="toggleTopic(this)">
+<span class="number">5</span>
+<span>Escreva um contrato de entrega</span>
+</button>
+<div class="topic-explanation" id="p-1-2-5">
+<h4>O que é</h4>
+<p>
+Um bom pedido contém objetivo, contexto, entradas, restrições, resultado e verificação. São campos
+de uma encomenda, não palavras mágicas. Quanto mais fácil for inspecionar a saída, mais fácil será
+detectar um desvio antes que vire retrabalho.
+</p>
+<h4>Por que aprender</h4>
+<p>
+O agente não precisa adivinhar se você quer uma explicação, um arquivo editável ou uma publicação.
+Nomear o artefato e a condição de pronto encurta a distância entre intenção e execução.
+</p>
+<h4>Conceitos-chave</h4>
+<p>
+Artefato; formato; fontes autorizadas; critério observável.
+</p>
+</div>
+</div>
+<div class="topic-item">
+<button aria-controls="p-1-2-6" aria-expanded="false" onclick="toggleTopic(this)">
+<span class="number">6</span>
+<span>Revise o trabalho recebido</span>
+</button>
+<div class="topic-explanation" id="p-1-2-6">
+<h4>O que é</h4>
+<p>
+Uma entrega só termina depois da conferência. Abra o arquivo, compare números com as fontes e teste
+os links ou fórmulas relevantes. Peça ao agente evidências do que verificou, distinguindo teste
+executado de sugestão de teste.
+</p>
+<h4>Por que aprender</h4>
+<p>
+A frase “pronto” não demonstra que o arquivo abre ou que todos os dados foram preservados. Uma
+verificação independente pequena costuma achar mais problemas que um novo pedido genérico de
+melhora.
+</p>
+<h4>Conceitos-chave</h4>
+<p>
+Abrir; comparar; testar; registrar limites.
+</p>
+</div>
+</div>
+<div class="actions">
+<a class="button primary" href="modulo-1-2.html">Ver completo →</a>
+<button data-modal-src="modulo-1-2.html">Ver em modal</button>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="wrap">OSWork v2 · IA como sistema de trabalho · INEMA.CLUB · Edição v2 · v1.3.1<br/>Conteúdo revisado em 20/09/2026. Progresso e notas ficam neste navegador; exporte na sua jornada. Em file://, o compartilhamento entre páginas depende do navegador. Use HTTP local para continuidade garantida.<br/>
+<a href="../../FONTES.md">Fontes e revisão técnica</a>
+</div>
+</footer>
+<dialog aria-labelledby="modal-title" id="module-dialog">
+<div class="actions"><strong id="modal-title">Módulo completo</strong>
+<button onclick="document.getElementById('module-dialog').close()">Fechar módulo</button>
+</div>
+<iframe title="Conteúdo completo do módulo">
+</iframe>
+</dialog>
+<script src="../../assets/learn.js">
+</script>
+<script src="../../assets/site.js">
+</script>
+</body>
+</html>
