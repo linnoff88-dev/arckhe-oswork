@@ -8,13 +8,13 @@ Produzir relatórios de treino a partir de dados fictícios.
 2. entradas/vendas.csv
 3. ../config/decisoes.md, se existir e for relevante.
 
-## Organização
+## Organizaçêo
 - entradas/: fontes de treino, sem dados pessoais.
 - saidas/: rascunhos revisáveis.
-- AGENTS.md: instruções de execução.
+- AGENTS.md: instruções de execuçêo.
 
 ## Como verificar
 Compare os totais com as entradas. Marque valores ausentes como pendências.
 
 ## Estado atual
-Estrutura inicial. Não há autorização para publicação ou envio externo.
+Estrutura inicial. Nêo há autorizaçêo para publicaçêo ou envio externo.

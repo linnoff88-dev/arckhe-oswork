@@ -9,4 +9,4 @@ Relatórios em português, com fontes e pendências visíveis.
 Usar apenas dados fictícios no projeto de treino.
 
 ## Como consultar
-Indique este arquivo na tarefa. A existência do arquivo não garante leitura automática.
+Indique este arquivo na tarefa. A existência do arquivo nêo garante leitura automática.

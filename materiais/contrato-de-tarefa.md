@@ -11,10 +11,10 @@ Preparar um rascunho de relatório semanal com dados fictícios.
 saidas/relatorio.md: total conhecido, quantidade de registros, pendências e fontes.
 
 ## Limites
-Não enviar mensagens, não publicar, não ler credenciais, não inventar números ausentes.
+Nêo enviar mensagens, nêo publicar, nêo ler credenciais, nêo inventar números ausentes.
 
-## Verificação
+## Verificaçêo
 Comparar total com a soma dos valores; preservar todas as linhas válidas; explicar as inválidas.
 
-## Condição de parada
-Entregar o rascunho, o resultado da conferência e o que não foi possível verificar.
+## Condiçêo de parada
+Entregar o rascunho, o resultado da conferência e o que nêo foi possível verificar.

@@ -1,7 +1,7 @@
 # Dicas verificadas
 
 ## Inspecionar alterações
-Use git status para ver arquivos modificados e git diff para diferenças não preparadas.
+Use git status para ver arquivos modificados e git diff para diferenças nêo preparadas.
 
 ## Consultar logs de um serviço
 Use journalctl -u NOME-DO-SERVICO -n 50 --no-pager em sistemas com systemd.

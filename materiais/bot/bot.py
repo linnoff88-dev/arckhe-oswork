@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bot didático restrito. Biblioteca padrão; nenhum shell ou modelo de IA."""
+"""Bot didático restrito. Biblioteca padrêo; nenhum shell ou modelo de IA."""
 import argparse,csv,json,os,time,logging,urllib.request,urllib.error
 from decimal import Decimal,InvalidOperation
 from pathlib import Path
@@ -34,17 +34,17 @@ def handle_message(message,allowed,data_path=BASE/'vendas.csv'):
     if message.get('chat',{}).get('type')!='private':return None
     if message.get('from',{}).get('id') not in allowed:return None
     command=message.get('text','').strip()
-    if command in ('/start','/help'):return 'OSWork: comandos permitidos /status e /relatorio. Dados fictícios; não executa mensagens como comandos.'
+    if command in ('/start','/help'):return 'OSWork: comandos permitidos /status e /relatorio. Dados fictícios; nêo executa mensagens como comandos.'
     if command=='/status':return 'OSWork ativo. Acesso restrito. Bot determinístico de treino.'
     if command=='/relatorio':
         try:return report(data_path)
-        except (OSError,ValueError,InvalidOperation):return 'Não foi possível validar vendas.csv. Confira o arquivo local; nenhum total foi inventado.'
+        except (OSError,ValueError,InvalidOperation):return 'Nêo foi possível validar vendas.csv. Confira o arquivo local; nenhum total foi inventado.'
     return 'Comando desconhecido. Use /status ou /relatorio.'
 
 def api(token,method,data):
     req=urllib.request.Request(f'https://api.telegram.org/bot{token}/{method}',data=json.dumps(data).encode(),headers={'Content-Type':'application/json'})
     with urllib.request.urlopen(req,timeout=35) as response:result=json.load(response)
-    if not result.get('ok'):raise RuntimeError('Telegram recusou operação')
+    if not result.get('ok'):raise RuntimeError('Telegram recusou operaçêo')
     return result['result']
 
 def self_test():
@@ -57,10 +57,10 @@ def self_test():
     assert '100.00' in handle_message(msg('/relatorio'),{42})
     with tempfile.TemporaryDirectory() as d:
         p=Path(d)/'vendas.csv'
-        assert 'Não foi possível' in handle_message(msg('/relatorio'),{42},p)
+        assert 'Nêo foi possível' in handle_message(msg('/relatorio'),{42},p)
         for value in ('produto,valor\n','produto,valor\nA,NaN\n','produto,valor\nA,-1\n','produto,valor\nA,texto\n','produto,valor\nA,1.001\n'):
             p.write_text(value)
-            assert 'Não foi possível' in handle_message(msg('/relatorio'),{42},p)
+            assert 'Nêo foi possível' in handle_message(msg('/relatorio'),{42},p)
     print('OK: 11 cenários offline — acesso, grupo, comando, soma e arquivos inválidos.')
 
 def main():
@@ -76,7 +76,7 @@ def main():
     if not allowed and not args.identify:parser.error('Configure pelo menos um ID permitido.')
     logging.basicConfig(level=logging.INFO,format='%(asctime)s %(levelname)s %(message)s')
     offset=0;delay=2
-    if args.identify:print('Identificação apenas: envie /start em privado; confira seu ID abaixo e encerre com Ctrl+C. Nenhuma função operacional ativa.',flush=True)
+    if args.identify:print('Identificaçêo apenas: envie /start em privado; confira seu ID abaixo e encerre com Ctrl+C. Nenhuma funçêo operacional ativa.',flush=True)
     while True:
         try:
             updates=api(token,'getUpdates',{'offset':offset,'timeout':25,'allowed_updates':['message']})
@@ -85,7 +85,7 @@ def main():
                 m=update.get('message',{})
                 if args.identify:
                     if m.get('text')=='/start' and m.get('chat',{}).get('type')=='private':
-                        print('ID recebido na identificação:',m.get('from',{}).get('id'),flush=True)
+                        print('ID recebido na identificaçêo:',m.get('from',{}).get('id'),flush=True)
                     continue
                 reply=handle_message(m,allowed)
                 if reply:api(token,'sendMessage',{'chat_id':m['chat']['id'],'text':reply})
