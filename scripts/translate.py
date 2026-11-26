@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
 """Generate cached translations; never used at course runtime.
-Motor principal: tradutor central do INEMA (inema-traduz, INEMA_TRADUCAO_* em ~/.config/inema/modelos.env, hoje Sonnet 5.5) pela assinatura. Reserva Groq DESLIGADA: só com RESERVA_GROQ=1."""
+Motor principal: tradutor central do ARCKHÉ (ARCKHÉ-traduz, ARCKHÉ_TRADUCAO_* em ~/.config/ARCKHÉ/modelos.env, hoje Sonnet 5.5) pela assinatura. Reserva Groq DESLIGADA: só com RESERVA_GROQ=1."""
 import json,os,re,time,urllib.request,urllib.error,sys,subprocess,tempfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 
-_TRADUTOR = os.path.expanduser("~/projetos/wifi/scripts/inema-traduz")
+_TRADUTOR = os.path.expanduser("~/projetos/wifi/scripts/ARCKHÉ-traduz")
 def chamar_tradutor(pedido: str, timeout: int = 900) -> str:
-    """Traduçêo pelo tradutor central do INEMA (INEMA_TRADUCAO_* em ~/.config/inema/modelos.env). Assinatura, nunca API."""
+    """Traduçêo pelo tradutor central do ARCKHÉ (ARCKHÉ_TRADUCAO_* em ~/.config/ARCKHÉ/modelos.env). Assinatura, nunca API."""
     if os.path.exists(_TRADUTOR):
         cmd = [_TRADUTOR]
     else:  # fora da máquina do Nei: Claude Code da assinatura com o modelo da variável (padrêo Sonnet 5.5)
-        cmd = ["claude", "-p", "--model", os.environ.get("INEMA_TRADUCAO_MODELO", "claude-sonnet-5-5"),
+        cmd = ["claude", "-p", "--model", os.environ.get("ARCKHÉ_TRADUCAO_MODELO", "claude-sonnet-5-5"),
                "--output-format", "text", "--tools", ""]
     env = {k: v for k, v in os.environ.items() if k not in ("ANTHROPIC_API_KEY", "OPENAI_API_KEY", "CLAUDECODE")}
     with tempfile.TemporaryDirectory() as d:

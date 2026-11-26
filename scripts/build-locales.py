@@ -2,7 +2,7 @@
 """Render cached English/Spanish editions offline. Run build.py first."""
 from localization import *
 import shutil,os,zipfile,textwrap
-BASE='https://inematds.github.io/oswork/'
+BASE='https://linnoff88-dev.github.io/arckhe-/'
 LANGS={'pt':('pt-BR','Português'),'es':('es','Español'),'en':('en','English')}
 
 def language_links(soup,rel,lang):
@@ -61,9 +61,9 @@ def render(lang):
    content=pre.get_text()
    for a,b in comments.items():content=content.replace(a,b)
    pre.clear();pre.string=content
-  soup.html['lang']=lang;soup.select_one('meta[name="inema-course"]')['content']='oswork-v2-'+lang
+  soup.html['lang']=lang;soup.select_one('meta[name="ARCKHÉ-course"]')['content']='oswork-v2-'+lang
   soup.select_one('meta[property="og:image"]')['content']=BASE+lang+'/capa/capa.png'
-  manifest_tag=soup.select_one('[data-inema-manifest]');manifest=json.loads(manifest_tag.string);manifest['course']='oswork-v2-'+lang
+  manifest_tag=soup.select_one('[data-ARCKHÉ-manifest]');manifest=json.loads(manifest_tag.string);manifest['course']='oswork-v2-'+lang
   for track in manifest['tracks']:
    track['title']=tr(track['title'])
    for mod in track['modules']:mod['title']=tr(mod['title'])
@@ -81,11 +81,11 @@ def render(lang):
    if len(literal)<2 or literal[0] not in ('\"',"'",'`') or literal[-1]!=literal[0]:raise ValueError('JS token cache is stale; run node scripts/extract-js-strings.cjs')
   for token in sorted(items,key=lambda t:t['start'],reverse=True):
    if token['value'] in ui:src=src[:token['start']]+json.dumps(ui[token['value']],ensure_ascii=False)+src[token['end']:]
-  src=src.replace('inema.oswork-v2.meta','inema.oswork-v2-'+lang+'.meta').replace('oswork.task.','oswork.'+lang+'.task.')
+  src=src.replace('ARCKHÉ.oswork-v2.meta','ARCKHÉ.oswork-v2-'+lang+'.meta').replace('oswork.task.','oswork.'+lang+'.task.')
   labels={'en':{'todas':'all','yellow':'yellow','green':'green','blue':'blue','pink':'pink','doubt':'question'},'es':{'todas':'todos','yellow':'amarillo','green':'verde','blue':'azul','pink':'rosa','doubt':'duda'}}[lang]
   src=src.replace(json.dumps(ui['Marcar com cor '],ensure_ascii=False)+' + c',json.dumps(ui['Marcar com cor '],ensure_ascii=False)+' + '+json.dumps(labels,ensure_ascii=False)+'[c]')
   src=src.replace('o.textContent = c;', 'o.textContent = '+json.dumps(labels,ensure_ascii=False)+'[c];')
-  src=src.replace("'inema-journey__tag', 'duvida'","'inema-journey__tag', "+json.dumps('question' if lang=='en' else 'duda'))
+  src=src.replace("'ARCKHÉ-journey__tag', 'duvida'","'ARCKHÉ-journey__tag', "+json.dumps('question' if lang=='en' else 'duda'))
   (dest/file).write_text(src)
  for p in (ROOT/'materiais').rglob('*'):
   if not p.is_file() or p.suffix in ('.html','.zip','.pyc') or '__pycache__' in p.parts:continue

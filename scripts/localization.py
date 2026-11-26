@@ -8,7 +8,7 @@ ATTRS=('aria-label','title','alt')
 def norm(s):return re.sub(r'\s+',' ',str(s)).strip()
 def ident(s):return hashlib.sha256(s.encode()).hexdigest()[:16]
 def pages():return [ROOT/'index.html',*sorted((ROOT/'curso').rglob('*.html')),ROOT/'materiais/index.html']
-def eligible(s):return bool(re.search(r'[A-Za-zÀ-ÿ]',s)) and s not in ('OSWork','OSWork_','OSWork v2','INEMA.CLUB','OSWORK','PT','EN','ES')
+def eligible(s):return bool(re.search(r'[A-Za-zÀ-ÿ]',s)) and s not in ('OSWork','OSWork_','OSWork v2','ARCKHÉ AI','OSWORK','PT','EN','ES')
 def text_nodes(soup):
  for n in soup.find_all(string=True):
   if isinstance(n,(Comment,Doctype)) or n.parent.name in ('script','style','noscript'):continue
@@ -37,7 +37,7 @@ def catalog():
    for a in ATTRS:
     if tag.get(a):add(tag[a])
    if tag.name=='meta' and (tag.get('name')=='description' or tag.get('property')=='og:title'):add(tag['content'])
-  manifest=json.loads(soup.select_one('[data-inema-manifest]').string)
+  manifest=json.loads(soup.select_one('[data-ARCKHÉ-manifest]').string)
   for tr in manifest['tracks']:
    add(tr['title'])
    for m in tr['modules']:add(m['title'])

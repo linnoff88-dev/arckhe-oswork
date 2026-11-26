@@ -12,10 +12,10 @@ class Parse(HTMLParser):
   if tag in ('a','link','script','iframe'):
    v=a.get('href',a.get('src'))
    if v:self.links.append(v)
-  if 'data-inema-topic' in a:self.topics.append(a['data-inema-topic'])
+  if 'data-ARCKHÉ-topic' in a:self.topics.append(a['data-ARCKHÉ-topic'])
   if tag=='svg':self.svg+=1
   if tag=='meta':self.meta[a.get('name')]=a.get('content')
-  if tag=='script' and 'data-inema-manifest' in a:self.cur=''
+  if tag=='script' and 'data-ARCKHÉ-manifest' in a:self.cur=''
  def handle_data(self,s):
   if self.cur is not None:self.cur+=s
  def handle_endtag(self,tag):
@@ -28,7 +28,7 @@ errors=[]
 for path,p in pages.items():
  if len(p.ids)!=len(set(p.ids)):errors.append(f'IDs duplicados: {path}')
  locale=path.relative_to(ROOT).parts[0]
- if p.meta.get('inema-course')!=('oswork-v2-'+locale if locale in ('en','es') else 'oswork-v2'):errors.append(f'Meta ausente: {path}')
+ if p.meta.get('ARCKHÉ-course')!=('oswork-v2-'+locale if locale in ('en','es') else 'oswork-v2'):errors.append(f'Meta ausente: {path}')
  if len(p.scripts)!=1:errors.append(f'Manifesto ausente: {path}')
  for link in p.links:
   u=urlsplit(link)

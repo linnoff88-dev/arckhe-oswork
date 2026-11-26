@@ -19,12 +19,12 @@ for lang in ('en','es'):
   if not target.exists():errors.append(f'{lang}: missing page {rel}');continue
   original=BeautifulSoup(path.read_text(),'html.parser');soup=BeautifulSoup(target.read_text(),'html.parser')
   assert soup.html['lang']==lang
-  assert len(soup.select('[data-inema-topic]'))==len(original.select('[data-inema-topic]'))
+  assert len(soup.select('[data-ARCKHÉ-topic]'))==len(original.select('[data-ARCKHÉ-topic]'))
   assert len(soup.select('[data-os-languages] a'))==3
   for a in soup.select('[data-os-languages] a'):
    dest=(target.parent/a['href']).resolve();assert dest.exists(),str(dest)
    assert dest.relative_to(ROOT).as_posix().endswith(rel.as_posix())
-  assert soup.select_one('link[rel="canonical"]')['href']=='https://inematds.github.io/oswork/'+lang+'/'+rel.as_posix()
+  assert soup.select_one('link[rel="canonical"]')['href']=='https://linnoff88-dev.github.io/arckhe-/'+lang+'/'+rel.as_posix()
   assert len(soup.select('link[rel="alternate"][hreflang]'))==4
   # Pure command lines are deliberately identical across all languages.
   def commands(s):

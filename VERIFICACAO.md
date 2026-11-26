@@ -26,7 +26,7 @@ Os testes do bot usam dados fictícios e nêo fazem chamadas reais ao Telegram. 
 
 ## Capa
 
-Skill capa-inema, engine local inemaimg, modelo flux2-klein. Cena: uma mesa profissional organizada com notebook, pastas, caderno, calendário e pequeno servidor. Saída: capa/capa.png; base: capa/base.png. Nenhuma geraçêo de imagem acontece no navegador do aluno.
+Skill capa-ARCKHÉ, engine local ARCKHÉimg, modelo flux2-klein. Cena: uma mesa profissional organizada com notebook, pastas, caderno, calendário e pequeno servidor. Saída: capa/capa.png; base: capa/base.png. Nenhuma geraçêo de imagem acontece no navegador do aluno.
 
 ## Publicaçêo
 

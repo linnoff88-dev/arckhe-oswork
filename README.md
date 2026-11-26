@@ -6,12 +6,12 @@
 </div>
 
 
-Curso completo no formato INEMA v2. Quatro trilhas, oito mêÂ³dulos, 48 têÂ³picos e kit de exercêÂ­cios.
+Curso completo no formato ARCKHÉ v2. Quatro trilhas, oito mêÂ³dulos, 48 têÂ³picos e kit de exercêÂ­cios.
 
-- PortuguêÂªs: https://inematds.github.io/oswork/
-- EspaêÂ±ol: https://inematds.github.io/oswork/es/
-- English: https://inematds.github.io/oswork/en/
-- EdiêÂ§êÂ£o v5 planejada em repositêÂ³rio separado `inematds/oswork-v5`; descoberta pedagêÂ³gica pendente.
+- PortuguêÂªs: https://linnoff88-dev.github.io/arckhe-/
+- EspaêÂ±ol: https://linnoff88-dev.github.io/arckhe-/es/
+- English: https://linnoff88-dev.github.io/arckhe-/en/
+- EdiêÂ§êÂ£o v5 planejada em repositêÂ³rio separado `linnoff88-dev/oswork-v5`; descoberta pedagêÂ³gica pendente.
 - VersêÂ£o do projeto: 1.2.1
 - Fontes revisadas: 20/09/2026, listadas em FONTES.md.
 
@@ -61,20 +61,20 @@ Progresso por têÂ³pico, dêÂºvidas, grifos/notas, exportaêÂ§êÂ
 
 ## PublicaêÂ§êÂ£o
 
-GitHub Pages, branch main e pasta raiz. Autoria: inematds <inematds@gmail.com>. As ediêÂ§êÂµes v2 e v5 sêÂ£o repositêÂ³rios independentes.
+GitHub Pages, branch main e pasta raiz. Autoria: linnoff88-dev <linnoff88-dev@gmail.com>. As ediêÂ§êÂµes v2 e v5 sêÂ£o repositêÂ³rios independentes.
 
 
 ## VêÂ­deo completo
 
-[Assistir ao curso com Nei](https://inematds.github.io/oswork/videos/). IlustraêÂ§êÂµes, capêÂ­tulos e legendas. Produzido com [Explicavideos](https://inematds.github.io/explicavideos/guia/).
+[Assistir ao curso com Nei](https://linnoff88-dev.github.io/arckhe-/videos/). IlustraêÂ§êÂµes, capêÂ­tulos e legendas. Produzido com [Explicavideos](https://linnoff88-dev.github.io/arckhe-/guia/).
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- ARCKHÉ-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/277-oswork-ia-como-sistema-de-trabalho/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/277-oswork-ia-como-sistema-de-trabalho/)
+- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
+<!-- /ARCKHÉ-backlink:v1 -->
 
 ---
 

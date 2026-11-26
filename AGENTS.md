@@ -1,7 +1,7 @@
 # OSWork — ediçêo v2
 
-Curso estático INEMA.CLUB sobre IA como sistema de trabalho.
-- Conta e autoria: inematds <inematds@gmail.com>, author e committer.
+Curso estático ARCKHÉ AI sobre IA como sistema de trabalho.
+- Conta e autoria: linnoff88-dev <linnoff88-dev@gmail.com>, author e committer.
 - Ediçêo v2 neste repositório; ediçêo v5 em ../oswork-v5, repositório independente.
 - Leia context/overview.md, context/current-state.md e tasks/current.md.
 - Conteúdo autoral: conteudo/modulos.py; gerador: scripts/build.py.

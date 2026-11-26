@@ -5,18 +5,18 @@ const locales=(process.env.LOCALES||'en,es').split(',');
 (async()=>{
  const browser=await chromium.launch({headless:true}),ctx=await browser.newContext({viewport:{width:1440,height:1000}}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));let ptExport;
- await page.goto(base+'/curso/trilha1/modulo-1-1.html');await page.locator('[data-inema-read-toggle]').first().click();ptExport=await page.evaluate(()=>INEMA.exportJSON());
+ await page.goto(base+'/curso/trilha1/modulo-1-1.html');await page.locator('[data-ARCKHÉ-read-toggle]').first().click();ptExport=await page.evaluate(()=>ARCKHÉ.exportJSON());
  for(const lang of locales){
-  await page.goto(base+'/'+lang+'/');assert.equal(await page.locator('html').getAttribute('lang'),lang);assert.equal(await page.evaluate(()=>INEMA.progress('curso').done),0);
+  await page.goto(base+'/'+lang+'/');assert.equal(await page.locator('html').getAttribute('lang'),lang);assert.equal(await page.evaluate(()=>ARCKHÉ.progress('curso').done),0);
   assert.equal(await page.locator('[data-os-languages] a').count(),3);
   await page.locator('[data-os-resume]').click();await page.waitForURL(new RegExp('/'+lang+'/curso/trilha1/modulo-1-1.html'));
-  assert.equal(await page.evaluate(data=>INEMA.importJSON(data).ok,ptExport),false);
-  await page.locator('[data-inema-read-toggle]').first().click();assert.equal(await page.locator('[data-inema-read-label]').first().innerText(),lang==='en'?'Read':'Leído');
-  await page.locator('[data-inema-doubt-toggle]').first().click();
+  assert.equal(await page.evaluate(data=>ARCKHÉ.importJSON(data).ok,ptExport),false);
+  await page.locator('[data-ARCKHÉ-read-toggle]').first().click();assert.equal(await page.locator('[data-ARCKHÉ-read-label]').first().innerText(),lang==='en'?'Read':'Leído');
+  await page.locator('[data-ARCKHÉ-doubt-toggle]').first().click();
   assert.equal(await page.locator('[data-task]').first().isChecked(),false);await page.locator('[data-task]').first().check();
-  await page.evaluate(()=>{const p=document.querySelector('[data-inema-block]'),r=document.createRange();r.setStart(p.firstChild,0);r.setEnd(p.firstChild,20);INEMA.highlight(r,{note:'locale verification',color:'yellow'})});
-  await page.reload();assert.equal(await page.locator('[data-task]').first().isChecked(),true);assert.equal(await page.evaluate(()=>INEMA.progress('curso').done),1);assert(await page.locator('mark.inema-hl').count()>0);
-  await page.goto(base+'/'+lang+'/');await page.locator('[data-inema-journey-open]').click();assert(await page.getByRole('heading',{name:lang==='en'?'My journey':'Mi recorrido'}).isVisible());
+  await page.evaluate(()=>{const p=document.querySelector('[data-ARCKHÉ-block]'),r=document.createRange();r.setStart(p.firstChild,0);r.setEnd(p.firstChild,20);ARCKHÉ.highlight(r,{note:'locale verification',color:'yellow'})});
+  await page.reload();assert.equal(await page.locator('[data-task]').first().isChecked(),true);assert.equal(await page.evaluate(()=>ARCKHÉ.progress('curso').done),1);assert(await page.locator('mark.ARCKHÉ-hl').count()>0);
+  await page.goto(base+'/'+lang+'/');await page.locator('[data-ARCKHÉ-journey-open]').click();assert(await page.getByRole('heading',{name:lang==='en'?'My journey':'Mi recorrido'}).isVisible());
   await page.getByRole('button',{name:lang==='en'?'Return to last position':'Volver al último punto'}).click();await page.waitForURL(new RegExp('/'+lang+'/curso/trilha1/modulo-1-1.html'));
   const other=lang==='en'?'es':'en';assert((await page.locator('[data-os-languages] a[hreflang="'+other+'"]').getAttribute('href')).endsWith(other+'/curso/trilha1/modulo-1-1.html'));
   for(const route of ['index.html','curso/trilha4/modulo-4-2.html','materiais/index.html']){

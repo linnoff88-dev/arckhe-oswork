@@ -7,7 +7,7 @@
 
 ## Ampliaçêo autorizada em 20/09/2026
 
-- [x] Publicar OSWork v2 no portal inema.club, trilha Agentic OS, busca e catálogo PRO.
+- [x] Publicar OSWork v2 no portal ARCKHÉ AI, trilha Agentic OS, busca e catálogo PRO.
 - [x] Concluir espanhol em `es/`: oito módulos, kit, interface e capa.
 - [x] Concluir inglês em `en/`: oito módulos, kit, interface e capa.
 - [x] Verificar seleçêo de idioma, progresso isolado, comandos preservados e GitHub Pages.
@@ -22,9 +22,9 @@ Entrega v2 trilíngue concluída em 20/09/2026: curso ceb06d9, portal internacio
 Descoberta confirmada pelo usuário: profissionais 40+ iniciantes, profissões-alvo gestora e
 professor, familiaridade baixa, resultado "organizar seu ambiente de IA", sessões de 20 a 25 min.
 
-Curso publicado em https://inematds.github.io/oswork-v5/ (HTTP 200 em 21/09), repo
-`inematds/oswork-v5`, branch `main`, GitHub Pages na raiz. Portal, busca e PRO atualizados
-(portal d7d5168, inemabuscas 43b848c, inemapro-mono e17baa0).
+Curso publicado em https://linnoff88-dev.github.io/arckhe-/ (HTTP 200 em 21/09), repo
+`linnoff88-dev/oswork-v5`, branch `main`, GitHub Pages na raiz. Portal, busca e PRO atualizados
+(portal d7d5168, ARCKHÉbuscas 43b848c, ARCKHÉpro-mono e17baa0).
 
 Mesmo assunto do v2, público diferente: os módulos do v2 feitos de jargêo de plataforma foram
 transformados (Git virou cópia datada; VPS 24/7 virou rotina de conferência semanal) ou

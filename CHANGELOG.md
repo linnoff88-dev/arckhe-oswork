@@ -20,7 +20,7 @@
 - Edições v2 completas em espanhol e inglês, com interface, materiais, bot e capas localizados.
 - Navegaçêo entre idiomas na mesma aula; progresso e notas isolados.
 - Geraçêo offline a partir de traduções versionadas e testes de navegaçêo multilíngue.
-- Cadastro no portal INEMA, trilha Agentic OS e catálogos derivados.
+- Cadastro no portal ARCKHÉ, trilha Agentic OS e catálogos derivados.
 
 ## 1.0.0 — 2026-09-20
 
