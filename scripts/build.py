@@ -17,7 +17,7 @@ def diagram(labels,color='#34d399',hero=False):
  rows=[]
  for i,label in enumerate(labels):
   x=20+(i%2)*235;y=25+(i//2)*90
-  rows.append(f'<rect x="{x}" y="{y}" width="215" height="65" rx="10" fill="#152234" stroke="{color if i%2==0 else "#38bdf8"}"/><text x="{x+16}" y="{y+25}" fill="#cbd5e1" font-size="10" font-family="monospace">0{i+1} / OSWORK</text><text x="{x+16}" y="{y+47}" fill="#f1f5f9" font-size="14" font-family="sans-serif">{E(label)}</text>')
+  rows.append(f'<rect x="{x}" y="{y}" width="215" height="65" rx="10" fill="#152234" stroke="{color if i%2==0 else "#697B93"}"/><text x="{x+16}" y="{y+25}" fill="#cbd5e1" font-size="10" font-family="monospace">0{i+1} / OSWORK</text><text x="{x+16}" y="{y+47}" fill="#f1f5f9" font-size="14" font-family="sans-serif">{E(label)}</text>')
   if i+2<len(labels):rows.append(f'<path d="M{x+100} {y+65}v25" stroke="{color}" stroke-width="2"/>')
  return f'<svg class="w-full h-auto" viewBox="0 0 490 {50+((len(labels)+1)//2)*90}" role="img" aria-label="{E(" → ".join(labels))}"><defs><filter id="glow"><feGaussianBlur stdDeviation="1"/></filter></defs><path d="M10 10H480V{35+((len(labels)+1)//2)*90}H10Z" fill="none" stroke="#334155" stroke-dasharray="3 7"/>{"".join(rows)}</svg>'
 
@@ -29,7 +29,7 @@ def _box(x,y,w,h,color,title,sub=None):
  return out
 
 def figure(spec,color,uid):
- kind=spec['kind'];alt2={'#34d399':'#38bdf8','#60a5fa':'#34d399','#c084fc':'#38bdf8','#fbbf24':'#38bdf8'}.get(color,'#38bdf8')
+ kind=spec['kind'];alt2={'#34d399':'#697B93','#60a5fa':'#34d399','#c084fc':'#697B93','#fbbf24':'#697B93'}.get(color,'#697B93')
  if kind=='grid':
   items=spec['items'];per=4;w=110;gap=10;rows=(len(items)+per-1)//per;h=44
   svg=''
@@ -77,7 +77,7 @@ def figure(spec,color,uid):
   items=spec['items'];svg=f'<path d="M30 40h430" stroke="#475569" stroke-width="2"/>';n=len(items)
   for k,it in enumerate(items):
    t,sub=(it,None) if isinstance(it,str) else it;x=30+k*(430/max(n-1,1))
-   svg+=f'<circle cx="{x}" cy="40" r="9" fill="#152234" stroke="{color if k%2==0 else "#38bdf8"}" stroke-width="3"/>'
+   svg+=f'<circle cx="{x}" cy="40" r="9" fill="#152234" stroke="{color if k%2==0 else "#697B93"}" stroke-width="3"/>'
    anchor='start' if k==0 else ('end' if k==n-1 else 'middle')
    svg+=f'<text x="{x}" y="72" text-anchor="{anchor}" fill="#f1f5f9" font-size="14" font-family="sans-serif">{E(t)}</text>'
    if sub:svg+=f'<text x="{x}" y="22" text-anchor="{anchor}" fill="#94a3b8" font-size="11" font-family="monospace">{E(sub)}</text>'
@@ -96,7 +96,7 @@ def page(title,body,dest,track=1):
  anti="""(function(){try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}'),d=document.documentElement;d.classList.toggle('dark',p.theme?p.theme!=='claro':true);if(p.theme)d.dataset.theme=p.theme;if(p.fontScale)d.style.setProperty('--fs-root',p.fontScale+'%');if(p.font)d.dataset.font=p.font;if(p.accent)d.dataset.accent=p.accent;if(p.lineWidth)d.style.setProperty('--measure',p.lineWidth+'ch');if(p.leading)d.style.setProperty('--lh-body',p.leading);}catch(e){document.documentElement.classList.add('dark')}})();"""
  appearance=''.join(f'<button type="button" data-ARCKHÉ-set-theme="{value}">{label}</button>' for value,label in [('ARCKHÉ-dark','Escuro'),('claro','Claro'),('sepia','Sépia'),('foco','Foco'),('contraste','Alto contraste')])
  out=f'''<!doctype html><html lang="pt-BR" class="dark"><head><meta charset="utf-8"><script>{anti}</script>
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="ARCKHÉ-course" content="oswork-v2"><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/capa/capa.png"><meta property="og:title" content="OSWork v2 — IA como sistema de trabalho"><meta name="description" content="OSWork: IA como sistema de trabalho. Oito módulos práticos, do chat à operaçêo supervisionada."><title>{E(title)} | OSWork v2</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="ARCKHÉ-course" content="oswork-v2"><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-oswork/arckhe-/capa/capa.png"><meta property="og:title" content="OSWork v2 — IA como sistema de trabalho"><meta name="description" content="OSWork: IA como sistema de trabalho. Oito módulos práticos, do chat à operaçêo supervisionada."><title>{E(title)} | OSWork v2</title>
 <script type="application/json" data-ARCKHÉ-manifest>{json.dumps(manifest,ensure_ascii=False)}</script>
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{root}assets/site.css"><link rel="stylesheet" href="{root}assets/learn.css">
 <style>:root{{--track:{COLORS[track-1]}}}html:not(.dark){{--track:{['#047857','#1d4ed8','#7e22ce','#92400e'][track-1]}}}</style></head><body>
@@ -114,7 +114,7 @@ def page(title,body,dest,track=1):
 def sourcebox(indices):return '<div class="sources"><h3>Consulte a fonte</h3><p>Ferramentas verificadas em 20/09/2026; nomes de telas e disponibilidade podem mudar.</p><ul>'+''.join(f'<li><a href="{SOURCES[i][1]}" target="_blank" rel="noopener">{SOURCES[i][0]}</a></li>' for i in indices)+'</ul></div>'
 def trackcard(i):
  tr=TRACKS[i];return f'<a class="card" href="curso/trilha{i+1}/index.html"><div class="overline"><span>TRILHA 0{i+1}</span><span>2 MÓDULOS · 12 TÓPICOS</span></div><h2>{E(tr[0])}</h2><p>{E(tr[2])}</p><span class="accent">Explorar trilha →</span></a>'
-hero=f'''<header class="hero"><div><p class="kicker">ARCKHÉ · FORMAÇêO PRÁTICA / V2</p><h1>Sua IA precisa de um <span class="accent">sistema.</span></h1><p>Do chat ao seu ambiente de agentes. Organize arquivos, ensine procedimentos e construa rotinas que você consegue verificar.</p><div class="actions"><a class="button primary" href="{MODULES[0]['href']}">Começar pelo primeiro módulo →</a><button data-os-resume>Continuar de onde parei</button><a class="button" href="https://linnoff88-dev.github.io/arckhe-/videos/">▶ Assistir ao vídeo do curso (1h06)</a></div>{meter('curso')}<p class="help-note">Sem pré-requisito de programaçêo. Laboratórios técnicos explicados passo a passo.</p></div><figure class="hero-panel">{diagram(['MODELO','INTERFACE','ARQUIVOS','INSTRUÇÕES','FERRAMENTAS','MEMÓRIA','AUTOMAÇÕES','REVISêO'])}<figcaption class="help-note">O resultado depende das conexões entre as peças, nêo só do modelo.</figcaption></figure></header>'''
+hero=f'''<header class="hero"><div><p class="kicker">ARCKHÉ · FORMAÇêO PRÁTICA / V2</p><h1>Sua IA precisa de um <span class="accent">sistema.</span></h1><p>Do chat ao seu ambiente de agentes. Organize arquivos, ensine procedimentos e construa rotinas que você consegue verificar.</p><div class="actions"><a class="button primary" href="{MODULES[0]['href']}">Começar pelo primeiro módulo →</a><button data-os-resume>Continuar de onde parei</button><a class="button" href="https://linnoff88-dev.github.io/arckhe-oswork/arckhe-/videos/">▶ Assistir ao vídeo do curso (1h06)</a></div>{meter('curso')}<p class="help-note">Sem pré-requisito de programaçêo. Laboratórios técnicos explicados passo a passo.</p></div><figure class="hero-panel">{diagram(['MODELO','INTERFACE','ARQUIVOS','INSTRUÇÕES','FERRAMENTAS','MEMÓRIA','AUTOMAÇÕES','REVISêO'])}<figcaption class="help-note">O resultado depende das conexões entre as peças, nêo só do modelo.</figcaption></figure></header>'''
 body=hero+'<div class="stats"><div><strong>4</strong><span>trilhas de aprendizagem</span></div><div><strong>8</strong><span>módulos completos</span></div><div><strong>48</strong><span>tópicos para estudar</span></div><div><strong>5h30</strong><span>com práticas · estimativa</span></div></div><section class="band"><p class="kicker">SEU PERCURSO</p><h2>Uma bancada de trabalho, peça por peça.</h2><div class="grid">'+''.join(trackcard(i) for i in range(4))+'</div></section><section class="band grid"><div><p class="kicker">O QUE VOCÊ CONSTRÓI</p><h2>Um projeto que continua depois da conversa.</h2><p>Você termina com uma estrutura de pastas, instruções próprias, uma Skill, histórico Git e um bot de consulta restrito. A última trilha ensina a planejar e operar esse serviço numa VPS.</p><p>O bot de laboratório usa regras e dados fictícios. A extensêo com IA é apresentada separadamente, com critérios de integraçêo.</p></div><div class="card"><h3>Estude do seu jeito</h3><p>Marque tópicos lidos, registre dúvidas e selecione trechos para anotar. Ajuste tema e tamanho da leitura em Aa. Exporte seu progresso em Minha jornada.</p><a class="button" href="materiais/index.html">Abrir kit de trabalho →</a><p class="help-note">Você pode ler tudo sem conta. Instalações, Telegram e VPS sêo práticas feitas no seu próprio ambiente.</p></div></section>'
 page('IA como sistema de trabalho',body,'index.html')
 for t,tr in enumerate(TRACKS,1):

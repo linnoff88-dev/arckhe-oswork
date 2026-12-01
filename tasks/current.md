@@ -22,7 +22,7 @@ Entrega v2 trilíngue concluída em 20/09/2026: curso ceb06d9, portal internacio
 Descoberta confirmada pelo usuário: profissionais 40+ iniciantes, profissões-alvo gestora e
 professor, familiaridade baixa, resultado "organizar seu ambiente de IA", sessões de 20 a 25 min.
 
-Curso publicado em https://linnoff88-dev.github.io/arckhe-/ (HTTP 200 em 21/09), repo
+Curso publicado em https://linnoff88-dev.github.io/arckhe-oswork/arckhe-/ (HTTP 200 em 21/09), repo
 `linnoff88-dev/oswork-v5`, branch `main`, GitHub Pages na raiz. Portal, busca e PRO atualizados
 (portal d7d5168, ARCKHÉbuscas 43b848c, ARCKHÉpro-mono e17baa0).
 

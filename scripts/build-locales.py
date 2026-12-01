@@ -2,7 +2,7 @@
 """Render cached English/Spanish editions offline. Run build.py first."""
 from localization import *
 import shutil,os,zipfile,textwrap
-BASE='https://linnoff88-dev.github.io/arckhe-/'
+BASE='https://linnoff88-dev.github.io/arckhe-oswork/arckhe-/'
 LANGS={'pt':('pt-BR','Português'),'es':('es','Español'),'en':('en','English')}
 
 def language_links(soup,rel,lang):

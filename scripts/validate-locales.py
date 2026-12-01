@@ -24,7 +24,7 @@ for lang in ('en','es'):
   for a in soup.select('[data-os-languages] a'):
    dest=(target.parent/a['href']).resolve();assert dest.exists(),str(dest)
    assert dest.relative_to(ROOT).as_posix().endswith(rel.as_posix())
-  assert soup.select_one('link[rel="canonical"]')['href']=='https://linnoff88-dev.github.io/arckhe-/'+lang+'/'+rel.as_posix()
+  assert soup.select_one('link[rel="canonical"]')['href']=='https://linnoff88-dev.github.io/arckhe-oswork/arckhe-/'+lang+'/'+rel.as_posix()
   assert len(soup.select('link[rel="alternate"][hreflang]'))==4
   # Pure command lines are deliberately identical across all languages.
   def commands(s):
