@@ -24,7 +24,7 @@ professor, familiaridade baixa, resultado "organizar seu ambiente de IA", sessõ
 
 Curso publicado em https://linnoff88-dev.github.io/arckhe-oswork/arckhe-/ (HTTP 200 em 21/09), repo
 `linnoff88-dev/oswork-v5`, branch `main`, GitHub Pages na raiz. Portal, busca e PRO atualizados
-(portal d7d5168, ARCKHÉbuscas 43b848c, ARCKHÉpro-mono e17baa0).
+(portal d7d5168, ARCKHÉbuscas 43b848c, ARCKHÉ AI-mono e17baa0).
 
 Mesmo assunto do v2, público diferente: os módulos do v2 feitos de jargêo de plataforma foram
 transformados (Git virou cópia datada; VPS 24/7 virou rotina de conferência semanal) ou
