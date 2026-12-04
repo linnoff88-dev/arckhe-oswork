@@ -62,12 +62,12 @@ GitHub Pages, branch main e pasta raiz. Autoria: linnoff88-dev <linnoff88-dev@gm
 
 ## Vídeo completo
 
-[Assistir ao curso com Nei](https://linnoff88-dev.github.io/arckhe-oswork/videos/). Ilustrações, capítulos e legendas. Produzido com [Explicavideos](https://linnoff88-dev.github.io/arckhe-oswork/guia/).
+[Assistir ao curso com Nei](https://linnoff88-dev.github.io/arckhe-oswork/videos/). Ilustrações, capítulos e legendas. Produzido com [Explicavideos](https://linnoff88-dev.github.io/arckhe-oswork/).
 
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-oswork/cursos/277-oswork-ia-como-sistema-de-trabalho/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-oswork/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-oswork/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-oswork/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-oswork/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-oswork/)
 <!-- /arckhe-backlink:v1 -->
