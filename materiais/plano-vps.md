@@ -1,4 +1,4 @@
-# Plano de operaçêo OSWork
+# Plano de operação OSWork
 
 ## Antes de contratar
 - Trabalho que precisa continuar sem o notebook:
@@ -12,19 +12,19 @@
 - Usuário de trabalho:
 - Porta SSH real:
 - Chave pública cadastrada (nunca cole chave privada):
-- Segunda sessêo SSH testada:
-- Console de recuperaçêo disponível:
+- Segunda sessão SSH testada:
+- Console de recuperação disponível:
 
 ## Serviço
 - Caminho de trabalho:
-- Comando de execuçêo:
+- Comando de execução:
 - Nome da unidade systemd:
 - Arquivo privado de variáveis:
 - Política de reinício:
 - Instância única do bot confirmada:
 
 ## Verificações observadas
-| Verificaçêo | Quando | Resultado | Evidência sem segredos |
+| Verificação | Quando | Resultado | Evidência sem segredos |
 |---|---|---|---|
 | Resposta autorizada | | | |
 | Bloqueio de desconhecido | | | |
@@ -34,10 +34,10 @@
 
 ## Rotina
 - Checagem externa e frequência:
-- Atualizaçêo do sistema e responsável:
+- Atualização do sistema e responsável:
 - Dados incluídos no backup:
 - Destino externo e protegido:
-- Retençêo:
-- Próximo teste de restauraçêo:
+- Retenção:
+- Próximo teste de restauração:
 
-Nêo confunda um plano preenchido com um serviço realmente implantado.
+Não confunda um plano preenchido com um serviço realmente implantado.
